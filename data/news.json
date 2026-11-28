@@ -1,8 +1,36 @@
 {
- "generated_at": "2026-11-28T16:23:59Z",
- "count": 69,
+ "generated_at": "2026-11-28T22:35:17Z",
+ "count": 68,
  "errors": [],
  "stories": [
+  {
+   "title": "Tesla Update 2026.38 — The Undocumented Changes",
+   "url": "https://www.notateslaapp.com/news/5103/tesla-update-2026-38-the-undocumented-changes",
+   "source": "Not a Tesla App",
+   "published": "2026-11-28T21:47:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission",
+   "url": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/",
+   "source": "NASASpaceflight",
+   "published": "2026-11-28T21:44:33Z",
+   "category": "spacex"
+  },
+  {
+   "title": "Live coverage: NASA, SpaceX to launch Northrop Grumman Cygnus spacecraft to the International Space Station",
+   "url": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
+   "source": "Spaceflight Now",
+   "published": "2026-11-28T19:17:04Z",
+   "category": "spacex"
+  },
+  {
+   "title": "Google wants more of SpaceX, reveals Elon Musk",
+   "url": "https://www.teslarati.com/google-wants-more-of-spacex-reveals-elon-musk/",
+   "source": "Teslarati",
+   "published": "2026-11-28T18:52:34Z",
+   "category": "spacex"
+  },
   {
    "title": "Live coverage: SpaceX to launch satellites for U.S. Space Force’s data network",
    "url": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/",
@@ -431,13 +459,6 @@
    "category": "both"
   },
   {
-   "title": "Tesla Full Self-Driving v15: Reality View review, new features explained",
-   "url": "https://www.teslarati.com/tesla-full-self-driving-v15-first-hand-look-at-reality-view-new-features/",
-   "source": "Teslarati",
-   "published": "2026-11-22T19:43:58Z",
-   "category": "tesla"
-  },
-  {
    "title": "Tesla FSD v15 Rolls Out With Incredible New Reality View and 25x Better Safety [VIDEO]",
    "url": "https://www.notateslaapp.com/news/5065/tesla-fsd-v15-rolls-out-with-incredible-new-reality-view-and-25x-better-safety-video",
    "source": "Not a Tesla App",
@@ -456,34 +477,6 @@
    "url": "https://www.notateslaapp.com/software-updates/version/2026.38.6.11/release-notes",
    "source": "Not a Tesla App",
    "published": "2026-11-21T22:38:45Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla launches FSD v15, targets its biggest weaknesses, from signs to potholes",
-   "url": "https://electrek.co/2026/11/21/tesla-fsd-v15-rollout-25x-safety-reality-view/",
-   "source": "Electrek",
-   "published": "2026-11-21T19:56:56Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla Cybertruck’s already impressive turning radius gets even tighter",
-   "url": "https://electrek.co/2026/11/21/tesla-cybertruck-tighter-turning-radius-update/",
-   "source": "Electrek",
-   "published": "2026-11-21T19:14:57Z",
-   "category": "tesla"
-  },
-  {
-   "title": "SpaceX launches intelligence-gathering satellites for the National Reconnaissance Office",
-   "url": "https://spaceflightnow.com/2026/11/21/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-national-reconnaissance-office-3/",
-   "source": "Spaceflight Now",
-   "published": "2026-11-21T16:50:51Z",
-   "category": "spacex"
-  },
-  {
-   "title": "Tesla's Updated Cybercab Manual Hints at Owner Robotaxis, Highway Access & More",
-   "url": "https://www.notateslaapp.com/news/5061/teslas-updated-cybercab-manual-hints-at-owner-robotaxis-highway-access-more",
-   "source": "Not a Tesla App",
-   "published": "2026-11-21T16:25:00Z",
    "category": "tesla"
   }
  ]
