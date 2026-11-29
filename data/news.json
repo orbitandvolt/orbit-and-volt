@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-28T22:35:17Z",
- "count": 68,
+ "generated_at": "2026-11-29T03:15:06Z",
+ "count": 67,
  "errors": [],
  "stories": [
   {
@@ -32,7 +32,7 @@
    "category": "spacex"
   },
   {
-   "title": "Live coverage: SpaceX to launch satellites for U.S. Space Force’s data network",
+   "title": "SpaceX scrubs launch for U.S. Space Force’s data network",
    "url": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/",
    "source": "Spaceflight Now",
    "published": "2026-11-28T14:05:09Z",
@@ -470,13 +470,6 @@
    "url": "https://insideevs.com/news/816351/tesla-fsd-v15-new-features/",
    "source": "InsideEVs",
    "published": "2026-11-22T08:33:49Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla FSD v15 Release Notes",
-   "url": "https://www.notateslaapp.com/software-updates/version/2026.38.6.11/release-notes",
-   "source": "Not a Tesla App",
-   "published": "2026-11-21T22:38:45Z",
    "category": "tesla"
   }
  ]

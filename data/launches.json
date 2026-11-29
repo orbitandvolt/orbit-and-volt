@@ -1,17 +1,7 @@
 {
- "generated_at": "2026-11-28T22:35:17Z",
+ "generated_at": "2026-11-29T03:15:06Z",
  "source": "Launch Library 2 (The Space Devs)",
  "launches": [
-  {
-   "name": "Falcon 9 Block 5 | USSF-380",
-   "mission": "USSF-380",
-   "net": "2026-11-29T06:26:45Z",
-   "precision": "SEC",
-   "status": "Go",
-   "status_name": "Go for Launch",
-   "pad": "Space Launch Complex 4E",
-   "location": "Vandenberg SFB, CA, USA"
-  },
   {
    "name": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25",
    "mission": "Cygnus CRS-2 NG-25",
@@ -21,6 +11,16 @@
    "status_name": "Go for Launch",
    "pad": "Space Launch Complex 40",
    "location": "Cape Canaveral SFS, FL, USA"
+  },
+  {
+   "name": "Falcon 9 Block 5 | USSF-380",
+   "mission": "USSF-380",
+   "net": "2026-11-30T02:26:00Z",
+   "precision": "MIN",
+   "status": "Go",
+   "status_name": "Go for Launch",
+   "pad": "Space Launch Complex 4E",
+   "location": "Vandenberg SFB, CA, USA"
   },
   {
    "name": "Falcon 9 Block 5 | NROL-132",
