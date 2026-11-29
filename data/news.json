@@ -1,10 +1,24 @@
 {
- "generated_at": "2026-11-29T12:29:45Z",
+ "generated_at": "2026-11-29T20:51:16Z",
  "count": 67,
  "errors": [],
  "stories": [
   {
-   "title": "SpaceX Falcon 9 rocket launching private Cygnus XL cargo craft to the ISS today: Watch it live",
+   "title": "What Happens If You Cut in Front of Someone at a Supercharger Queue",
+   "url": "https://www.notateslaapp.com/news/5105/what-happens-if-you-cut-in-front-of-someone-at-a-supercharger-queue",
+   "source": "Not a Tesla App",
+   "published": "2026-11-29T20:02:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Already Ate Up 90% Of Canada's Chinese EV Import Quota",
+   "url": "https://insideevs.com/news/816536/tesla-china-ev-import-canada/",
+   "source": "InsideEVs",
+   "published": "2026-11-29T13:00:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "SpaceX Falcon 9 rocket launches private Cygnus XL cargo craft to the ISS (video, photos)",
    "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
    "source": "Space.com",
    "published": "2026-11-29T11:00:00Z",
@@ -18,14 +32,14 @@
    "category": "tesla"
   },
   {
-   "title": "Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission",
+   "title": "Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission",
    "url": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/",
    "source": "NASASpaceflight",
    "published": "2026-11-28T21:44:33Z",
    "category": "spacex"
   },
   {
-   "title": "Live coverage: NASA, SpaceX to launch Northrop Grumman Cygnus spacecraft to the International Space Station",
+   "title": "NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station",
    "url": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
    "source": "Spaceflight Now",
    "published": "2026-11-28T19:17:04Z",
@@ -319,13 +333,6 @@
    "category": "tesla"
   },
   {
-   "title": "SpaceX launches secretive spy satellites from California for US Space Force (video)",
-   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-secretive-spy-satellites-from-california-for-us-space-force-video",
-   "source": "Space.com",
-   "published": "2026-11-24T22:37:19Z",
-   "category": "spacex"
-  },
-  {
    "title": "New York Bans Car Subscriptions, Tesla FSD Likely Exempt",
    "url": "https://www.notateslaapp.com/news/5077/new-yorks-car-subscription-ban-likely-leaves-tesla-fsd-untouched",
    "source": "Not a Tesla App",
@@ -464,13 +471,6 @@
    "source": "Teslarati",
    "published": "2026-11-23T06:20:59Z",
    "category": "both"
-  },
-  {
-   "title": "Tesla FSD v15 Rolls Out With Incredible New Reality View and 25x Better Safety [VIDEO]",
-   "url": "https://www.notateslaapp.com/news/5065/tesla-fsd-v15-rolls-out-with-incredible-new-reality-view-and-25x-better-safety-video",
-   "source": "Not a Tesla App",
-   "published": "2026-11-22T14:33:00Z",
-   "category": "tesla"
   }
  ]
 }

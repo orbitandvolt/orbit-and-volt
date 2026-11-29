@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-11-29T12:29:45Z",
+ "generated_at": "2026-11-29T20:51:16Z",
  "source": "Launch Library 2 (The Space Devs)",
  "launches": [
   {
-   "name": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25",
-   "mission": "Cygnus CRS-2 NG-25",
+   "name": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)",
+   "mission": "Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)",
    "net": "2026-11-29T15:47:23Z",
    "precision": "SEC",
-   "status": "Go",
-   "status_name": "Go for Launch",
+   "status": "In Flight",
+   "status_name": "Launch in Flight",
    "pad": "Space Launch Complex 40",
    "location": "Cape Canaveral SFS, FL, USA"
   },
   {
    "name": "Falcon 9 Block 5 | USSF-380",
    "mission": "USSF-380",
-   "net": "2026-11-30T02:26:00Z",
-   "precision": "MIN",
+   "net": "2026-11-30T04:22:05Z",
+   "precision": "SEC",
    "status": "Go",
    "status_name": "Go for Launch",
    "pad": "Space Launch Complex 4E",
@@ -113,14 +113,14 @@
    "location": "Vandenberg SFB, CA, USA"
   },
   {
-   "name": "Falcon 9 Block 5 | BlueBird 14-16 (Block 2 #9-11)",
-   "mission": "BlueBird 14-16 (Block 2 #9-11)",
+   "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer A",
+   "mission": "SDA Tranche 1 Tracking Layer A",
    "net": "2026-12-31T00:00:00Z",
    "precision": "Q4",
    "status": "TBD",
    "status_name": "To Be Determined",
-   "pad": "Space Launch Complex 40",
-   "location": "Cape Canaveral SFS, FL, USA"
+   "pad": "Space Launch Complex 4E",
+   "location": "Vandenberg SFB, CA, USA"
   }
  ]
 }
