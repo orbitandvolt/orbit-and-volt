@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T02:39:08Z",
+ "generated_at": "2026-11-30T13:23:29Z",
  "source": "Launch Library 2 (The Space Devs)",
  "launches": [
   {
@@ -17,8 +17,8 @@
    "mission": "USSF-380",
    "net": "2026-11-30T04:22:05Z",
    "precision": "SEC",
-   "status": "Go",
-   "status_name": "Go for Launch",
+   "status": "Success",
+   "status_name": "Launch Successful",
    "pad": "Space Launch Complex 4E",
    "location": "Vandenberg SFB, CA, USA"
   },
