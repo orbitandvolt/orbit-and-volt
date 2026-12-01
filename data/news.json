@@ -1,8 +1,99 @@
 {
- "generated_at": "2026-11-30T13:23:29Z",
+ "generated_at": "2026-12-01T04:10:27Z",
  "count": 69,
  "errors": [],
  "stories": [
+  {
+   "title": "More Charging, Less Waiting: Tesla’s Record Thanksgiving",
+   "url": "https://www.notateslaapp.com/news/5111/more-charging-less-waiting-teslas-record-thanksgiving",
+   "source": "Not a Tesla App",
+   "published": "2026-11-30T22:36:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Cybercab Spotted With FSD V15 Reality View for the First Time",
+   "url": "https://www.notateslaapp.com/news/5110/tesla-cybercab-spotted-with-fsd-v15-reality-view-for-the-first-time",
+   "source": "Not a Tesla App",
+   "published": "2026-11-30T21:58:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla and SpaceX Close In on $3.4 Trillion Merger: Report",
+   "url": "https://www.notateslaapp.com/news/5109/tesla-and-spacex-close-in-on-34-trillion-merger-report",
+   "source": "Not a Tesla App",
+   "published": "2026-11-30T21:18:00Z",
+   "category": "both"
+  },
+  {
+   "title": "Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week",
+   "url": "https://www.nasaspaceflight.com/2026/11/launch-preview-113026/",
+   "source": "NASASpaceflight",
+   "published": "2026-11-30T21:17:30Z",
+   "category": "spacex"
+  },
+  {
+   "title": "Tesla Update 2026.44.3.1 Now Leaves Climate On If Other Passengers Remain in the Vehicle",
+   "url": "https://www.notateslaapp.com/news/5108/tesla-update-20264431-now-leaves-climate-on-if-other-passengers-remain-in-the-vehicle",
+   "source": "Not a Tesla App",
+   "published": "2026-11-30T19:34:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "SpaceX says it has 'no evidence' Iran used Starlink to attack US military bases",
+   "url": "https://www.space.com/space-exploration/satellites/spacex-says-it-has-no-evidence-iran-used-starlink-to-attack-us-military-bases",
+   "source": "Space.com",
+   "published": "2026-11-30T19:31:59Z",
+   "category": "spacex"
+  },
+  {
+   "title": "The EV Charging Speed War Is Heating Up In America",
+   "url": "https://insideevs.com/news/817264/ev-charging-speed-war-heating-up/",
+   "source": "InsideEVs",
+   "published": "2026-11-30T19:15:36Z",
+   "category": "tesla"
+  },
+  {
+   "title": "EU Says Tesla FSD Approval Vote ‘Likely’ in December",
+   "url": "https://www.notateslaapp.com/news/5107/eu-says-tesla-fsd-approval-vote-likely-in-december",
+   "source": "Not a Tesla App",
+   "published": "2026-11-30T18:55:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Semi charging receipt highlights major energy cost edge over diesel",
+   "url": "https://www.teslarati.com/tesla-semi-charging-major-energy-cost-edge-over-diesel/",
+   "source": "Teslarati",
+   "published": "2026-11-30T18:51:56Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Model Y Maintenance Guide: What Needs Servicing And What Doesn't",
+   "url": "https://insideevs.com/news/816475/tesla-model-y-maintenance-guide-schedule/",
+   "source": "InsideEVs",
+   "published": "2026-11-30T17:00:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Full Self-Driving v15.0.1: the good and the bad",
+   "url": "https://www.teslarati.com/tesla-full-self-driving-v15-good-bad-review/",
+   "source": "Teslarati",
+   "published": "2026-11-30T16:55:52Z",
+   "category": "tesla"
+  },
+  {
+   "title": "SpaceX launches classified Space Force mission on 2nd leg of spaceflight doubleheader (video)",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-space-force-mission-on-2nd-leg-of-spaceflight-doubleheader-video",
+   "source": "Space.com",
+   "published": "2026-11-30T16:01:35Z",
+   "category": "spacex"
+  },
+  {
+   "title": "Tesla (TSLA) jumps 16% as SpaceX merger rushes toward January",
+   "url": "https://electrek.co/2026/11/30/tesla-tsla-stock-spacex-merger-january-rush/",
+   "source": "Electrek",
+   "published": "2026-11-30T14:42:41Z",
+   "category": "both"
+  },
   {
    "title": "Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy",
    "url": "https://www.nasaspaceflight.com/2026/11/isar-50-ton-reusable-spectrum-super-heavy/",
@@ -277,25 +368,11 @@
    "category": "tesla"
   },
   {
-   "title": "SpaceX Starship debris becomes art in Ashley Zelinskie's 'The Weight of Space' (video, photos)",
-   "url": "https://www.space.com/entertainment/spacex-starship-debris-becomes-art-in-ashley-zelinskies-the-weight-of-space-video-photos",
-   "source": "Space.com",
-   "published": "2026-11-25T19:00:00Z",
-   "category": "spacex"
-  },
-  {
    "title": "Tesla Nearly Doubles Dallas Robotaxi Service Area",
    "url": "https://www.notateslaapp.com/news/5081/tesla-nearly-doubles-dallas-robotaxi-service-area",
    "source": "Not a Tesla App",
    "published": "2026-11-25T18:54:00Z",
    "category": "tesla"
-  },
-  {
-   "title": "Green light for Starmind: SpaceX gets approval to deploy 1 million AI satellites",
-   "url": "https://www.space.com/space-exploration/launches-spacecraft/green-light-for-starmind-spacex-gets-approval-to-deploy-1-million-ai-satellites",
-   "source": "Space.com",
-   "published": "2026-11-25T18:49:15Z",
-   "category": "spacex"
   },
   {
    "title": "Europe Delays Tesla FSD Approval Vote, Again",
@@ -407,83 +484,6 @@
    "url": "https://www.teslarati.com/tesla-eyes-ai5-chip-exclusive-optimus-trait-not-needed-self-driving/",
    "source": "Teslarati",
    "published": "2026-11-24T14:05:09Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Northrop books sixth Falcon 9 for Cygnus as Antares 330 waits",
-   "url": "https://www.nasaspaceflight.com/2026/11/northrop-sixth-f9-cygnus-antares-waits/",
-   "source": "NASASpaceflight",
-   "published": "2026-11-23T23:28:00Z",
-   "category": "spacex"
-  },
-  {
-   "title": "Tesla FSD V15’s Reality View Breaks Santa Mode and Halloween Mode",
-   "url": "https://www.notateslaapp.com/news/5070/tesla-fsd-v15s-reality-view-breaks-santa-mode-and-halloween-mode",
-   "source": "Not a Tesla App",
-   "published": "2026-11-23T22:25:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "SpaceX launches classified payload for the U.S. Space Force",
-   "url": "https://spaceflightnow.com/2026/11/23/live-coverage-spacex-to-launch-classified-payload-for-the-u-s-space-force-3/",
-   "source": "Spaceflight Now",
-   "published": "2026-11-23T22:21:32Z",
-   "category": "spacex"
-  },
-  {
-   "title": "Tesla FSD V15 Finally Removes the Disengagement Menu",
-   "url": "https://www.notateslaapp.com/news/5069/tesla-fsd-v15-finally-removes-the-disengagement-menu",
-   "source": "Not a Tesla App",
-   "published": "2026-11-23T19:06:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla's EVs Could Get One Big Upgrade Next Year",
-   "url": "https://insideevs.com/news/816501/tesla-starlink-unsupervised-fsd/",
-   "source": "InsideEVs",
-   "published": "2026-11-23T18:32:07Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla FSD v15’s ‘Reality View’ has one complaint and Musk has the solution",
-   "url": "https://www.teslarati.com/tesla-fsd-v15s-reality-drive-one-complaint-musk-solution/",
-   "source": "Teslarati",
-   "published": "2026-11-23T18:17:44Z",
-   "category": "tesla"
-  },
-  {
-   "title": "How Tesla's FSD V15 Reality View Actually Works [VIDEO]",
-   "url": "https://www.notateslaapp.com/news/5068/how-teslas-fsd-v15-reality-view-actually-works-video",
-   "source": "Not a Tesla App",
-   "published": "2026-11-23T17:21:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla and SpaceXAI CEO Elon Musk reacts to Jensen Huang’s NVIDIA return",
-   "url": "https://www.teslarati.com/tesla-spacexai-ceo-elon-musk-reacts-jensen-huangs-nvidia-return/",
-   "source": "Teslarati",
-   "published": "2026-11-23T16:35:14Z",
-   "category": "both"
-  },
-  {
-   "title": "Tesla Is Looking to Add Starlink to Its Vehicles Next Year",
-   "url": "https://www.notateslaapp.com/news/5067/tesla-is-looking-to-add-starlink-to-its-vehicles-next-year",
-   "source": "Not a Tesla App",
-   "published": "2026-11-23T16:15:00Z",
-   "category": "both"
-  },
-  {
-   "title": "Tesla FSD v15 is AI4’s last shot as Musk reveals how little compute is left",
-   "url": "https://electrek.co/2026/11/23/tesla-fsd-v15-ai4-last-shot-compute-limit/",
-   "source": "Electrek",
-   "published": "2026-11-23T16:00:53Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla Confirms Its Next-Gen FSD Computer (AI4.5) Will Now Include Less Ram Than Planned",
-   "url": "https://www.notateslaapp.com/news/5066/tesla-confirms-its-next-gen-fsd-computer-ai45-will-now-include-less-ram-than-planned",
-   "source": "Not a Tesla App",
-   "published": "2026-11-23T15:24:00Z",
    "category": "tesla"
   }
  ]
