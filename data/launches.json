@@ -1,17 +1,7 @@
 {
- "generated_at": "2026-12-01T04:10:27Z",
+ "generated_at": "2026-12-01T23:04:20Z",
  "source": "Launch Library 2 (The Space Devs)",
  "launches": [
-  {
-   "name": "Falcon 9 Block 5 | USSF-380",
-   "mission": "USSF-380",
-   "net": "2026-11-30T04:22:05Z",
-   "precision": "SEC",
-   "status": "Success",
-   "status_name": "Launch Successful",
-   "pad": "Space Launch Complex 4E",
-   "location": "Vandenberg SFB, CA, USA"
-  },
   {
    "name": "Falcon 9 Block 5 | NROL-132",
    "mission": "NROL-132",
@@ -115,6 +105,16 @@
   {
    "name": "Falcon 9 Block 5 | SDA Tranche 1 Transport Layer D",
    "mission": "SDA Tranche 1 Transport Layer D",
+   "net": "2026-12-31T00:00:00Z",
+   "precision": "Q4",
+   "status": "TBD",
+   "status_name": "To Be Determined",
+   "pad": "Space Launch Complex 4E",
+   "location": "Vandenberg SFB, CA, USA"
+  },
+  {
+   "name": "Falcon 9 Block 5 | SDA Tranche 1 Transport Layer F",
+   "mission": "SDA Tranche 1 Transport Layer F",
    "net": "2026-12-31T00:00:00Z",
    "precision": "Q4",
    "status": "TBD",

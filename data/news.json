@@ -1,8 +1,113 @@
 {
- "generated_at": "2026-12-01T04:10:27Z",
- "count": 69,
+ "generated_at": "2026-12-01T23:04:20Z",
+ "count": 73,
  "errors": [],
  "stories": [
+  {
+   "title": "Tesla’s Fremont Factory Builds Its 4 Millionth Vehicle",
+   "url": "https://www.notateslaapp.com/news/5116/teslas-fremont-factory-builds-its-4-millionth-vehicle",
+   "source": "Not a Tesla App",
+   "published": "2026-12-01T22:11:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "The heart of Starmind: NVIDIA announces new computing platform for SpaceX AI satellites",
+   "url": "https://www.space.com/space-exploration/satellites/the-heart-of-starmind-nvidia-announces-new-computing-platform-for-spacex-ai-satellites",
+   "source": "Space.com",
+   "published": "2026-12-01T21:00:00Z",
+   "category": "spacex"
+  },
+  {
+   "title": "More FSD V15 Parking Improvements Coming in Next Release",
+   "url": "https://www.notateslaapp.com/news/5115/more-fsd-v15-parking-improvements-coming-in-next-release",
+   "source": "Not a Tesla App",
+   "published": "2026-12-01T20:54:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Cybertruck Is the Fastest-Selling Used Truck in the U.S.",
+   "url": "https://www.notateslaapp.com/news/5114/tesla-cybertruck-is-the-fastest-selling-used-truck-in-the-us",
+   "source": "Not a Tesla App",
+   "published": "2026-12-01T20:18:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Meet Spectrum Super Heavy: Isar Aerospace announces powerful new reusable rocket",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/meet-spectrum-super-heavy-isar-aerospace-announces-powerful-new-reusable-rocket",
+   "source": "Space.com",
+   "published": "2026-12-01T20:00:00Z",
+   "category": "spacex"
+  },
+  {
+   "title": "Tesla FSD’s Reality View will get a ‘point and go’ feature soon",
+   "url": "https://www.teslarati.com/tesla-fsd-reality-view-point-and-go-feature-soon/",
+   "source": "Teslarati",
+   "published": "2026-12-01T19:33:53Z",
+   "category": "tesla"
+  },
+  {
+   "title": "SpaceX just had its first month without a Falcon 9 Starlink launch in four years",
+   "url": "https://www.teslarati.com/spacex-first-month-without-falcon-9-starlink-launch-in-four-years/",
+   "source": "Teslarati",
+   "published": "2026-12-01T19:04:38Z",
+   "category": "spacex"
+  },
+  {
+   "title": "The Top 3 Features Tesla Owners Want Most for November 2026",
+   "url": "https://www.notateslaapp.com/news/5113/the-top-3-features-tesla-owners-want-most-for-november-2026",
+   "source": "Not a Tesla App",
+   "published": "2026-12-01T16:58:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Patents Brake-by-Wire System That Eliminates Hydraulics",
+   "url": "https://www.notateslaapp.com/news/5112/tesla-patents-brake-by-wire-system-that-eliminates-hydraulics",
+   "source": "Not a Tesla App",
+   "published": "2026-12-01T16:34:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Starship V3 build and test timelines point toward rapid cadence",
+   "url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+   "source": "NASASpaceflight",
+   "published": "2026-12-01T15:44:49Z",
+   "category": "spacex"
+  },
+  {
+   "title": "Tesla registration figures in Europe will shock you",
+   "url": "https://www.teslarati.com/tesla-registration-figures-europe-will-shock-you-november-2026/",
+   "source": "Teslarati",
+   "published": "2026-12-01T15:21:10Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla delivers 4 Semis to RoadEx, an 80-truck LA port drayage fleet",
+   "url": "https://electrek.co/2026/12/01/tesla-semi-delivery-roadex-america-port-drayage/",
+   "source": "Electrek",
+   "published": "2026-12-01T14:26:42Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla's 2026 Holiday Update: What to Expect This Christmas — Part 2",
+   "url": "https://www.notateslaapp.com/news/5090/teslas-2026-holiday-update-what-to-expect-this-christmas-part-2",
+   "source": "Not a Tesla App",
+   "published": "2026-12-01T13:00:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "A vision of the future: SpaceX goes a full month without a Falcon 9 Starlink launch",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/a-vision-of-the-future-spacex-goes-a-full-month-without-a-falcon-9-starlink-launch",
+   "source": "Space.com",
+   "published": "2026-12-01T13:00:00Z",
+   "category": "spacex"
+  },
+  {
+   "title": "Kimbal Musk drops hint on Tesla and SpaceX’s future together",
+   "url": "https://www.teslarati.com/kimbal-musk-drops-hint-on-tesla-and-spacexs-future-together/",
+   "source": "Teslarati",
+   "published": "2026-12-01T06:31:58Z",
+   "category": "both"
+  },
   {
    "title": "More Charging, Less Waiting: Tesla’s Record Thanksgiving",
    "url": "https://www.notateslaapp.com/news/5111/more-charging-less-waiting-teslas-record-thanksgiving",
@@ -249,13 +354,6 @@
    "category": "tesla"
   },
   {
-   "title": "Elon Musk will give every American kid a SpaceX share every year",
-   "url": "https://www.teslarati.com/elon-musk-gift-spacex-share-kid/",
-   "source": "Teslarati",
-   "published": "2026-11-27T08:58:23Z",
-   "category": "spacex"
-  },
-  {
    "title": "FCC authorizes SpaceX to deploy up to 1 million Starmind AI satellites by 2040",
    "url": "https://www.nasaspaceflight.com/2026/11/fcc-authorizes-spacex-1-million-starmind-2040/",
    "source": "NASASpaceflight",
@@ -298,7 +396,7 @@
    "category": "tesla"
   },
   {
-   "title": "Tesla's 2026 Holiday Update: What to Expect This Christmas",
+   "title": "Tesla's 2026 Holiday Update: What to Expect This Christmas — Part 1",
    "url": "https://www.notateslaapp.com/news/5072/teslas-2026-holiday-update-what-to-expect-this-christmas",
    "source": "Not a Tesla App",
    "published": "2026-11-26T16:36:00Z",
@@ -389,13 +487,6 @@
    "category": "tesla"
   },
   {
-   "title": "Tesla removed the most annoying part of Full Self-Driving",
-   "url": "https://www.teslarati.com/tesla-removed-most-annoying-part-full-self-driving/",
-   "source": "Teslarati",
-   "published": "2026-11-25T15:06:13Z",
-   "category": "tesla"
-  },
-  {
    "title": "Winter Weather Hits EV Range Hard. One Automaker Handles It Better Than Tesla",
    "url": "https://insideevs.com/news/816753/ev-winter-range-loss-2026-ranking/",
    "source": "InsideEVs",
@@ -410,13 +501,6 @@
    "category": "tesla"
   },
   {
-   "title": "SpaceX rejects $738M fed subsidy, betting on Starlink alone",
-   "url": "https://www.teslarati.com/spacex-starlink-rejects-fed-subsidy/",
-   "source": "Teslarati",
-   "published": "2026-11-25T08:05:48Z",
-   "category": "spacex"
-  },
-  {
    "title": "Launch Preview: Russian, Chinese, and SpaceX rockets to launch space station missions",
    "url": "https://www.nasaspaceflight.com/2026/11/launch-preview-112426/",
    "source": "NASASpaceflight",
@@ -428,62 +512,6 @@
    "url": "https://www.notateslaapp.com/news/5078/improvements-coming-to-fsd-v15-lower-latency-for-reality-view-santa-mode-more",
    "source": "Not a Tesla App",
    "published": "2026-11-24T23:34:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "New York Bans Car Subscriptions, Tesla FSD Likely Exempt",
-   "url": "https://www.notateslaapp.com/news/5077/new-yorks-car-subscription-ban-likely-leaves-tesla-fsd-untouched",
-   "source": "Not a Tesla App",
-   "published": "2026-11-24T22:32:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla FSD V15 Finally Lets You Hide FSD Visuals and Use Maps Full Screen",
-   "url": "https://www.notateslaapp.com/news/5076/tesla-fsd-v15-lets-you-hide-fsd-visuals-with-map-view-and-calm-mode",
-   "source": "Not a Tesla App",
-   "published": "2026-11-24T21:25:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla App to Add Supercharger Voting, Code Reveals",
-   "url": "https://www.notateslaapp.com/news/5074/tesla-app-to-add-supercharger-voting-code-reveals",
-   "source": "Not a Tesla App",
-   "published": "2026-11-24T20:03:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Most Impressive FSD V15 Visualizations: Garage, Parking Lot, Weather & More [VIDEOS]",
-   "url": "https://www.notateslaapp.com/news/5073/most-impressive-fsd-v15-visualizations-garage-parking-lot-weather-more-videos",
-   "source": "Not a Tesla App",
-   "published": "2026-11-24T19:39:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla Updates Robotaxi App: Add Extra Wait Time and Scheduled Pickups Coming Soon",
-   "url": "https://www.notateslaapp.com/news/5071/tesla-updates-robotaxi-app-add-extra-wait-time-and-scheduled-pickups-coming-soon",
-   "source": "Not a Tesla App",
-   "published": "2026-11-24T16:39:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Trump says he ‘protected’ Musk in first term after ‘a tough incident’ – what could it be?",
-   "url": "https://electrek.co/2026/11/24/trump-protected-elon-musk-first-term-tough-incident/",
-   "source": "Electrek",
-   "published": "2026-11-24T16:24:11Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla (TSLA), SpaceX race for year-end merger deal before new Congress",
-   "url": "https://electrek.co/2026/11/24/tesla-spacex-merger-year-end-deadline-new-congress/",
-   "source": "Electrek",
-   "published": "2026-11-24T14:43:50Z",
-   "category": "both"
-  },
-  {
-   "title": "Tesla eyes AI5 chip as exclusive Optimus trait, not needed for self-driving",
-   "url": "https://www.teslarati.com/tesla-eyes-ai5-chip-exclusive-optimus-trait-not-needed-self-driving/",
-   "source": "Teslarati",
-   "published": "2026-11-24T14:05:09Z",
    "category": "tesla"
   }
  ]
