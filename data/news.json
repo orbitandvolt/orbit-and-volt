@@ -1,8 +1,57 @@
 {
- "generated_at": "2026-12-01T23:04:20Z",
- "count": 73,
+ "generated_at": "2026-12-02T18:10:19Z",
+ "count": 72,
  "errors": [],
  "stories": [
+  {
+   "title": "Elon Musk says SpaceX will make another Starship process autonomous",
+   "url": "https://www.teslarati.com/elon-musk-spacex-make-another-starship-process-autonomous/",
+   "source": "Teslarati",
+   "published": "2026-12-02T18:03:57Z",
+   "category": "spacex"
+  },
+  {
+   "title": "Tesla Cybertruck gets a big upgrade ahead of its unfortunate ending",
+   "url": "https://www.teslarati.com/tesla-cybertruck-big-upgrade-ahead-unfortunate-ending/",
+   "source": "Teslarati",
+   "published": "2026-12-02T17:07:55Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla FSD could let you pick your parking spot as soon as this weekend",
+   "url": "https://www.teslarati.com/tesla-fsd-pick-your-parking-spot-this-weekend/",
+   "source": "Teslarati",
+   "published": "2026-12-02T15:59:14Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla (TSLA) meeting puts SpaceX merger negotiator Denholm to a vote",
+   "url": "https://electrek.co/2026/12/02/tesla-tsla-annual-meeting-denholm-iss-glass-lewis-spacex-merger/",
+   "source": "Electrek",
+   "published": "2026-12-02T14:59:13Z",
+   "category": "both"
+  },
+  {
+   "title": "Tesla’s 2026 Shareholder Meeting: When and How to Watch",
+   "url": "https://www.notateslaapp.com/news/5118/how-to-watch-teslas-2026-shareholder-meeting",
+   "source": "Not a Tesla App",
+   "published": "2026-12-02T13:00:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Welcome to Vice City: Tesla Cybercab gets a Miami launch date",
+   "url": "https://www.teslarati.com/welcome-to-vice-city-tesla-cybercab-gets-a-miami-launch-date/",
+   "source": "Teslarati",
+   "published": "2026-12-02T06:29:40Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla's Next FSD V15 Update Could Arrive This Weekend, Says Musk",
+   "url": "https://www.notateslaapp.com/news/5117/teslas-next-fsd-v15-update-could-arrive-this-weekend-says-musk",
+   "source": "Not a Tesla App",
+   "published": "2026-12-02T04:34:00Z",
+   "category": "tesla"
+  },
   {
    "title": "Tesla’s Fremont Factory Builds Its 4 Millionth Vehicle",
    "url": "https://www.notateslaapp.com/news/5116/teslas-fremont-factory-builds-its-4-millionth-vehicle",
@@ -102,11 +151,25 @@
    "category": "spacex"
   },
   {
+   "title": "Tesla Superchargers Set A Thanksgiving Record, Yet Drivers Waited Less Than Ever",
+   "url": "https://insideevs.com/news/817295/tesla-supercharger-thanksgiving-record-wait-times/",
+   "source": "InsideEVs",
+   "published": "2026-12-01T07:19:25Z",
+   "category": "tesla"
+  },
+  {
    "title": "Kimbal Musk drops hint on Tesla and SpaceX’s future together",
    "url": "https://www.teslarati.com/kimbal-musk-drops-hint-on-tesla-and-spacexs-future-together/",
    "source": "Teslarati",
    "published": "2026-12-01T06:31:58Z",
    "category": "both"
+  },
+  {
+   "title": "Forget Tesla’s Megacharger. This Mining Company Is Using 6-MW Chargers",
+   "url": "https://insideevs.com/news/816998/mining-dump-truck-6-mw-charger-fortescue-australia/",
+   "source": "InsideEVs",
+   "published": "2026-12-01T06:07:54Z",
+   "category": "tesla"
   },
   {
    "title": "More Charging, Less Waiting: Tesla’s Record Thanksgiving",
@@ -207,13 +270,6 @@
    "category": "spacex"
   },
   {
-   "title": "FCC chief makes bold SpaceX prediction after historic approval",
-   "url": "https://www.teslarati.com/fcc-chief-makes-bold-spacex-prediction-after-historic-approval/",
-   "source": "Teslarati",
-   "published": "2026-11-30T08:20:00Z",
-   "category": "spacex"
-  },
-  {
    "title": "Cybertruck All-Time Sales Revealed as Production Nears End",
    "url": "https://www.notateslaapp.com/news/5106/cybertruck-all-time-sales-revealed-as-production-nears-end",
    "source": "Not a Tesla App",
@@ -263,13 +319,6 @@
    "category": "spacex"
   },
   {
-   "title": "Google wants more of SpaceX, reveals Elon Musk",
-   "url": "https://www.teslarati.com/google-wants-more-of-spacex-reveals-elon-musk/",
-   "source": "Teslarati",
-   "published": "2026-11-28T18:52:34Z",
-   "category": "spacex"
-  },
-  {
    "title": "SpaceX launches Falcon 9 rocket with satellites for U.S. Space Force’s data network",
    "url": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/",
    "source": "Spaceflight Now",
@@ -316,20 +365,6 @@
    "url": "https://electrek.co/2026/11/27/used-cybertruck-prices-jump-after-tesla-kills-it/",
    "source": "Electrek",
    "published": "2026-11-27T17:06:53Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla aims to bolster Optimus with newest company acquisition",
-   "url": "https://www.teslarati.com/tesla-bolster-optimus-company-acquisition-emag-germany/",
-   "source": "Teslarati",
-   "published": "2026-11-27T16:37:01Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla is rolling out its biggest battery upgrade through a software update",
-   "url": "https://www.teslarati.com/tesla-rolling-out-biggest-battery-upgrade-software-update/",
-   "source": "Teslarati",
-   "published": "2026-11-27T15:18:29Z",
    "category": "tesla"
   },
   {
@@ -470,48 +505,6 @@
    "url": "https://www.notateslaapp.com/news/5081/tesla-nearly-doubles-dallas-robotaxi-service-area",
    "source": "Not a Tesla App",
    "published": "2026-11-25T18:54:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Europe Delays Tesla FSD Approval Vote, Again",
-   "url": "https://www.notateslaapp.com/news/5080/europe-delays-tesla-fsd-approval-vote-again",
-   "source": "Not a Tesla App",
-   "published": "2026-11-25T17:46:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "EU pushes back Tesla ‘Full Self-Driving’ vote meeting again, now set for December 15",
-   "url": "https://electrek.co/2026/11/25/eu-delays-tesla-fsd-vote-december-15-tcmv/",
-   "source": "Electrek",
-   "published": "2026-11-25T15:45:37Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Winter Weather Hits EV Range Hard. One Automaker Handles It Better Than Tesla",
-   "url": "https://insideevs.com/news/816753/ev-winter-range-loss-2026-ranking/",
-   "source": "InsideEVs",
-   "published": "2026-11-25T13:09:37Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla Raises Cyberbeast Price Again, Ends Cybertruck Leases",
-   "url": "https://www.notateslaapp.com/news/5079/tesla-raises-cyberbeast-price-again-ends-cybertruck-leases",
-   "source": "Not a Tesla App",
-   "published": "2026-11-25T12:00:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Launch Preview: Russian, Chinese, and SpaceX rockets to launch space station missions",
-   "url": "https://www.nasaspaceflight.com/2026/11/launch-preview-112426/",
-   "source": "NASASpaceflight",
-   "published": "2026-11-25T01:06:02Z",
-   "category": "spacex"
-  },
-  {
-   "title": "Tesla FSD V15 Improvements Coming: Faster Reality View, Purple Tint Fix, Santa Mode & More",
-   "url": "https://www.notateslaapp.com/news/5078/improvements-coming-to-fsd-v15-lower-latency-for-reality-view-santa-mode-more",
-   "source": "Not a Tesla App",
-   "published": "2026-11-24T23:34:00Z",
    "category": "tesla"
   }
  ]
