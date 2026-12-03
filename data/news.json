@@ -1,8 +1,106 @@
 {
- "generated_at": "2026-12-02T18:10:19Z",
- "count": 72,
+ "generated_at": "2026-12-03T19:56:13Z",
+ "count": 71,
  "errors": [],
  "stories": [
+  {
+   "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
+   "source": "CNBC",
+   "published": "2026-12-03T19:14:35Z",
+   "category": "both"
+  },
+  {
+   "title": "Musk: Tesla Cybercabs to Start Driving on Highways Soon",
+   "url": "https://www.notateslaapp.com/news/5125/musk-tesla-cybercabs-to-start-driving-on-highways-soon",
+   "source": "Not a Tesla App",
+   "published": "2026-12-03T18:49:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Reportedly Cancels Next-Gen AI4.5 FSD Computer",
+   "url": "https://www.notateslaapp.com/news/5124/tesla-reportedly-cancels-next-gen-ai45-fsd-computer",
+   "source": "Not a Tesla App",
+   "published": "2026-12-03T17:48:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla reportedly kills AI4.5 chip, leaving cars with no next computer",
+   "url": "https://electrek.co/2026/12/03/tesla-ai4-5-chip-cancelled-no-next-car-computer/",
+   "source": "Electrek",
+   "published": "2026-12-03T16:10:26Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Musk’s bitcoin bet at Tesla and SpaceX is starting to look like a bad idea",
+   "url": "https://electrek.co/2026/12/03/musk-bitcoin-tesla-spacex-crash-bad-idea/",
+   "source": "Electrek",
+   "published": "2026-12-03T14:25:45Z",
+   "category": "both"
+  },
+  {
+   "title": "Tesla firebomber pleads guilty as US Justice Dept. publishes full details",
+   "url": "https://www.teslarati.com/tesla-firebomber-guilty-us-justice/",
+   "source": "Teslarati",
+   "published": "2026-12-03T05:48:47Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla FSD v15.0.2 Release Notes",
+   "url": "https://www.notateslaapp.com/software-updates/version/2026.38.6.12/release-notes",
+   "source": "Not a Tesla App",
+   "published": "2026-12-03T03:11:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Adds Supercharger Voting to the Tesla App",
+   "url": "https://www.notateslaapp.com/news/5123/you-can-now-vote-for-superchargers-in-the-tesla-app",
+   "source": "Not a Tesla App",
+   "published": "2026-12-03T02:17:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Robotaxis Have Surpassed 10 Million Autonomous Miles",
+   "url": "https://insideevs.com/news/817581/tesla-robotaxi-10-million-miles/",
+   "source": "InsideEVs",
+   "published": "2026-12-03T00:03:37Z",
+   "category": "tesla"
+  },
+  {
+   "title": "NHTSA: New Rules and Driving Test for Driverless Cars Coming Soon",
+   "url": "https://www.notateslaapp.com/news/5122/nhtsa-new-rules-and-driving-test-for-driverless-cars-coming-soon",
+   "source": "Not a Tesla App",
+   "published": "2026-12-02T23:35:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla to Launch Cybercab Rides in Miami on December 10",
+   "url": "https://www.notateslaapp.com/news/5121/tesla-to-launch-cybercab-rides-in-miami-on-december-10",
+   "source": "Not a Tesla App",
+   "published": "2026-12-02T23:12:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Expands Austin Robotaxi Service Area by More Than 50%",
+   "url": "https://www.notateslaapp.com/news/5120/tesla-expands-austin-robotaxi-service-area-by-more-than-50",
+   "source": "Not a Tesla App",
+   "published": "2026-12-02T21:51:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Edmunds Names Tesla Model 3 Its Top Rated Electric Car for 2027",
+   "url": "https://www.notateslaapp.com/news/5119/edmunds-names-tesla-model-3-its-top-rated-electric-car-for-2027",
+   "source": "Not a Tesla App",
+   "published": "2026-12-02T20:55:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Terafab, Musk’s case for a Tesla-SpaceX merger, is already slipping",
+   "url": "https://electrek.co/2026/12/02/tesla-spacex-terafab-merger-delay-asml-intel/",
+   "source": "Electrek",
+   "published": "2026-12-02T20:11:09Z",
+   "category": "both"
+  },
   {
    "title": "Elon Musk says SpaceX will make another Starship process autonomous",
    "url": "https://www.teslarati.com/elon-musk-spacex-make-another-starship-process-autonomous/",
@@ -242,13 +340,6 @@
    "category": "tesla"
   },
   {
-   "title": "Tesla Full Self-Driving v15.0.1: the good and the bad",
-   "url": "https://www.teslarati.com/tesla-full-self-driving-v15-good-bad-review/",
-   "source": "Teslarati",
-   "published": "2026-11-30T16:55:52Z",
-   "category": "tesla"
-  },
-  {
    "title": "SpaceX launches classified Space Force mission on 2nd leg of spaceflight doubleheader (video)",
    "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-space-force-mission-on-2nd-leg-of-spaceflight-doubleheader-video",
    "source": "Space.com",
@@ -289,13 +380,6 @@
    "source": "InsideEVs",
    "published": "2026-11-29T13:00:00Z",
    "category": "tesla"
-  },
-  {
-   "title": "SpaceX Falcon 9 rocket launches private Cygnus XL cargo craft to the ISS (video, photos)",
-   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
-   "source": "Space.com",
-   "published": "2026-11-29T11:00:00Z",
-   "category": "spacex"
   },
   {
    "title": "Tesla Update 2026.38 — The Undocumented Changes",
@@ -414,97 +498,6 @@
    "url": "https://www.notateslaapp.com/news/5094/tesla-owner-adds-massaging-seats-with-custom-ui",
    "source": "Not a Tesla App",
    "published": "2026-11-26T21:40:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla FSD V15 Rolls Out to Model Ys Without Front Bumper Cameras",
-   "url": "https://www.notateslaapp.com/news/5092/tesla-fsd-v15-rolls-out-to-model-ys-without-front-bumper-cameras",
-   "source": "Not a Tesla App",
-   "published": "2026-11-26T19:47:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla deploys 29 mobile Supercharger stalls for Thanksgiving travel rush",
-   "url": "https://electrek.co/2026/11/26/tesla-deploys-mobile-superchargers-thanksgiving-travel/",
-   "source": "Electrek",
-   "published": "2026-11-26T17:33:21Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla's 2026 Holiday Update: What to Expect This Christmas — Part 1",
-   "url": "https://www.notateslaapp.com/news/5072/teslas-2026-holiday-update-what-to-expect-this-christmas",
-   "source": "Not a Tesla App",
-   "published": "2026-11-26T16:36:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "SpaceX Will Match Musk's Gift, Giving Every U.S. Kid Two Shares",
-   "url": "https://www.notateslaapp.com/news/5088/spacex-will-match-musks-gift-giving-every-us-kid-two-shares",
-   "source": "Not a Tesla App",
-   "published": "2026-11-26T13:30:00Z",
-   "category": "spacex"
-  },
-  {
-   "title": "A Used Cybertruck Is Selling A Month Faster Than A Ford F-150",
-   "url": "https://insideevs.com/news/816892/tesla-fastest-selling-used-october/",
-   "source": "InsideEVs",
-   "published": "2026-11-26T13:03:53Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla Update 2026.44.3.1 Release Notes",
-   "url": "https://www.notateslaapp.com/software-updates/version/2026.44.3.1/release-notes",
-   "source": "Not a Tesla App",
-   "published": "2026-11-26T10:06:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "SpaceX wins FCC approval to deploy 1 million orbital data center satellites",
-   "url": "https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html",
-   "source": "CNBC",
-   "published": "2026-11-26T02:35:39Z",
-   "category": "spacex"
-  },
-  {
-   "title": "FCC green lights SpaceX’s plan to launch 1 million ‘Starmind’ data center satellites",
-   "url": "https://spaceflightnow.com/2026/11/26/fcc-green-lights-spacexs-plan-to-launch-1-million-starmind-data-center-satellites/",
-   "source": "Spaceflight Now",
-   "published": "2026-11-26T01:27:58Z",
-   "category": "spacex"
-  },
-  {
-   "title": "Tesla Adds 1,000+ Superchargers & More Ahead of Thanksgiving Rush",
-   "url": "https://www.notateslaapp.com/news/5086/tesla-adds-1000-superchargers-more-ahead-of-thanksgiving-rush",
-   "source": "Not a Tesla App",
-   "published": "2026-11-25T23:51:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla quietly sets up a company at German machine maker EMAG’s HQ",
-   "url": "https://electrek.co/2026/11/25/tesla-emag-germany-machining-company-optimus/",
-   "source": "Electrek",
-   "published": "2026-11-25T21:00:40Z",
-   "category": "tesla"
-  },
-  {
-   "title": "MKBHD Will Honor Tesla Cybercab Bet, Plans to Take Delivery",
-   "url": "https://www.notateslaapp.com/news/5085/mkbhd-will-honor-tesla-cybercab-bet-plans-to-take-delivery",
-   "source": "Not a Tesla App",
-   "published": "2026-11-25T20:37:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla FSD V15's New Parking Features [VIDEOS]",
-   "url": "https://www.notateslaapp.com/news/5084/tesla-fsd-v15s-new-parking-features-explained-videos",
-   "source": "Not a Tesla App",
-   "published": "2026-11-25T19:59:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla Nearly Doubles Dallas Robotaxi Service Area",
-   "url": "https://www.notateslaapp.com/news/5081/tesla-nearly-doubles-dallas-robotaxi-service-area",
-   "source": "Not a Tesla App",
-   "published": "2026-11-25T18:54:00Z",
    "category": "tesla"
   }
  ]

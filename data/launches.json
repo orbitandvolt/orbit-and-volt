@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T18:10:19Z",
+ "generated_at": "2026-12-03T19:56:13Z",
  "source": "Launch Library 2 (The Space Devs)",
  "launches": [
   {
@@ -25,7 +25,27 @@
   {
    "name": "Falcon 9 Block 5 | OneWeb 21",
    "mission": "OneWeb 21",
-   "net": "2026-12-06T15:44:00Z",
+   "net": "2026-12-06T15:54:00Z",
+   "precision": "MIN",
+   "status": "Go",
+   "status_name": "Go for Launch",
+   "pad": "Space Launch Complex 4E",
+   "location": "Vandenberg SFB, CA, USA"
+  },
+  {
+   "name": "Falcon 9 Block 5 | NROL-53",
+   "mission": "NROL-53",
+   "net": "2026-12-10T14:01:00Z",
+   "precision": "MIN",
+   "status": "Go",
+   "status_name": "Go for Launch",
+   "pad": "Space Launch Complex 4E",
+   "location": "Vandenberg SFB, CA, USA"
+  },
+  {
+   "name": "Falcon 9 Block 5 | USSF-xxx (\"TH-4\")",
+   "mission": "USSF-xxx (\"TH-4\")",
+   "net": "2026-12-13T00:20:00Z",
    "precision": "MIN",
    "status": "TBC",
    "status_name": "To Be Confirmed",
@@ -95,26 +115,6 @@
   {
    "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer D",
    "mission": "SDA Tranche 1 Tracking Layer D",
-   "net": "2026-12-31T00:00:00Z",
-   "precision": "Q4",
-   "status": "TBD",
-   "status_name": "To Be Determined",
-   "pad": "Space Launch Complex 4E",
-   "location": "Vandenberg SFB, CA, USA"
-  },
-  {
-   "name": "Falcon 9 Block 5 | SDA Tranche 1 Transport Layer D",
-   "mission": "SDA Tranche 1 Transport Layer D",
-   "net": "2026-12-31T00:00:00Z",
-   "precision": "Q4",
-   "status": "TBD",
-   "status_name": "To Be Determined",
-   "pad": "Space Launch Complex 4E",
-   "location": "Vandenberg SFB, CA, USA"
-  },
-  {
-   "name": "Falcon 9 Block 5 | SDA Tranche 1 Transport Layer F",
-   "mission": "SDA Tranche 1 Transport Layer F",
    "net": "2026-12-31T00:00:00Z",
    "precision": "Q4",
    "status": "TBD",
