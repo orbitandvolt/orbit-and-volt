@@ -1,8 +1,57 @@
 {
- "generated_at": "2026-12-04T10:13:35Z",
- "count": 78,
+ "generated_at": "2026-12-04T19:25:08Z",
+ "count": 76,
  "errors": [],
  "stories": [
+  {
+   "title": "Elon Musk confirms Tesla Cybertruck v2, but it isn’t what you think",
+   "url": "https://www.teslarati.com/elon-musk-confirms-tesla-cybertruck-v2-isnt-what-you-think/",
+   "source": "Teslarati",
+   "published": "2026-12-04T19:21:40Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Assisted Driving gets partial approval in China, but it’s still hands-on",
+   "url": "https://www.teslarati.com/tesla-assisted-driving-china-partial-approval-hands-on/",
+   "source": "Teslarati",
+   "published": "2026-12-04T17:13:34Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Elon Musk admits millions of Tesla HW3 cars shipped with a defective chip",
+   "url": "https://electrek.co/2026/12/04/musk-admits-tesla-hw3-chip-defect-millions/",
+   "source": "Electrek",
+   "published": "2026-12-04T17:01:33Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla’s ‘partial’ China approval: $9,600 for hands-on, older FSD v14",
+   "url": "https://electrek.co/2026/12/04/tesla-china-partial-approval-assisted-driving-vs-fsd/",
+   "source": "Electrek",
+   "published": "2026-12-04T15:04:42Z",
+   "category": "tesla"
+  },
+  {
+   "title": "SpaceX launches 4 Earth-observing radar satellites, and 1 mystery spacecraft, to orbit from Florida (video)",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-4-earth-observing-radar-satellites-and-1-mystery-spacecraft-to-orbit-from-florida-video",
+   "source": "Space.com",
+   "published": "2026-12-04T13:41:46Z",
+   "category": "spacex"
+  },
+  {
+   "title": "Tesla expands Austin Robotaxi geofence to include major suburbs",
+   "url": "https://www.teslarati.com/tesla-expands-austin-robotaxi-geofence-to-include-major-suburbs/",
+   "source": "Teslarati",
+   "published": "2026-12-04T13:24:35Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’",
+   "url": "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html",
+   "source": "CNBC",
+   "published": "2026-12-04T12:21:01Z",
+   "category": "tesla"
+  },
   {
    "title": "SpaceX breaks its silence as Texas revives Boca Chica park sale",
    "url": "https://www.teslarati.com/spacex-breaks-its-silence-as-texas-revives-boca-chica-park-sale/",
@@ -43,13 +92,6 @@
    "url": "https://electrek.co/2026/12/03/musk-tesla-cybercab-sales-mkbhd-bet-shareholder-meeting/",
    "source": "Electrek",
    "published": "2026-12-04T00:41:14Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’",
-   "url": "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html",
-   "source": "CNBC",
-   "published": "2026-12-04T00:38:44Z",
    "category": "tesla"
   },
   {
@@ -235,13 +277,6 @@
    "category": "both"
   },
   {
-   "title": "Welcome to Vice City: Tesla Cybercab gets a Miami launch date",
-   "url": "https://www.teslarati.com/welcome-to-vice-city-tesla-cybercab-gets-a-miami-launch-date/",
-   "source": "Teslarati",
-   "published": "2026-12-02T06:29:40Z",
-   "category": "tesla"
-  },
-  {
    "title": "Tesla's Next FSD V15 Update Could Arrive This Weekend, Says Musk",
    "url": "https://www.notateslaapp.com/news/5117/teslas-next-fsd-v15-update-could-arrive-this-weekend-says-musk",
    "source": "Not a Tesla App",
@@ -281,20 +316,6 @@
    "url": "https://www.space.com/space-exploration/launches-spacecraft/meet-spectrum-super-heavy-isar-aerospace-announces-powerful-new-reusable-rocket",
    "source": "Space.com",
    "published": "2026-12-01T20:00:00Z",
-   "category": "spacex"
-  },
-  {
-   "title": "Tesla FSD’s Reality View will get a ‘point and go’ feature soon",
-   "url": "https://www.teslarati.com/tesla-fsd-reality-view-point-and-go-feature-soon/",
-   "source": "Teslarati",
-   "published": "2026-12-01T19:33:53Z",
-   "category": "tesla"
-  },
-  {
-   "title": "SpaceX just had its first month without a Falcon 9 Starlink launch in four years",
-   "url": "https://www.teslarati.com/spacex-first-month-without-falcon-9-starlink-launch-in-four-years/",
-   "source": "Teslarati",
-   "published": "2026-12-01T19:04:38Z",
    "category": "spacex"
   },
   {
@@ -512,41 +533,6 @@
    "url": "https://www.notateslaapp.com/news/5099/tesla-moves-to-buy-german-robotics-manufacturer",
    "source": "Not a Tesla App",
    "published": "2026-11-27T19:33:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "EU Shares Agenda for Tesla FSD Meeting With Possible Vote",
-   "url": "https://www.notateslaapp.com/news/5098/eu-shares-agenda-for-tesla-fsd-meeting-with-possible-vote",
-   "source": "Not a Tesla App",
-   "published": "2026-11-27T18:12:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Used Tesla Cybertruck prices jump after Musk kills it, one asks $150K",
-   "url": "https://electrek.co/2026/11/27/used-cybertruck-prices-jump-after-tesla-kills-it/",
-   "source": "Electrek",
-   "published": "2026-11-27T17:06:53Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Closer Look at Tesla's New Grouped Charger Pins in Update 2026.44 [VIDEO]",
-   "url": "https://www.notateslaapp.com/news/5097/closer-look-at-teslas-new-grouped-charger-pins-in-update-202644",
-   "source": "Not a Tesla App",
-   "published": "2026-11-27T15:00:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "This might be the real reason Elon Musk says Tesla’s AI5 chip is going to Optimus",
-   "url": "https://electrek.co/2026/11/27/tesla-ai5-optimus-real-reason-tsmc-3nm/",
-   "source": "Electrek",
-   "published": "2026-11-27T14:48:15Z",
-   "category": "tesla"
-  },
-  {
-   "title": "First Look at Tesla's 'Manual Battery Preconditioning' in Update 2026.44.3.1 [PHOTOS]",
-   "url": "https://www.notateslaapp.com/news/5089/first-look-at-teslas-manual-battery-preconditioning-in-update-20264431-photos",
-   "source": "Not a Tesla App",
-   "published": "2026-11-27T14:45:00Z",
    "category": "tesla"
   }
  ]
