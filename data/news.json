@@ -1,13 +1,118 @@
 {
- "generated_at": "2026-12-03T19:56:13Z",
- "count": 71,
+ "generated_at": "2026-12-04T10:13:35Z",
+ "count": 78,
  "errors": [],
  "stories": [
+  {
+   "title": "SpaceX breaks its silence as Texas revives Boca Chica park sale",
+   "url": "https://www.teslarati.com/spacex-breaks-its-silence-as-texas-revives-boca-chica-park-sale/",
+   "source": "Teslarati",
+   "published": "2026-12-04T05:40:42Z",
+   "category": "spacex"
+  },
+  {
+   "title": "Tesla FSD HW3 owners got the Elon Musk answer they’ve waited for",
+   "url": "https://www.teslarati.com/elon-musk-fsd-hw3-upgrade/",
+   "source": "Teslarati",
+   "published": "2026-12-04T05:32:25Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Optimus Will Be 80% of Tesla’s Future Revenue, Says Musk",
+   "url": "https://www.notateslaapp.com/news/5129/musk-optimus-will-be-80-of-teslas-future-revenue",
+   "source": "Not a Tesla App",
+   "published": "2026-12-04T01:59:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral",
+   "url": "https://spaceflightnow.com/2026/12/04/spacex-falcon-9-rocket-to-launch-canadian-radar-imaging-satellites-from-cape-canaveral/",
+   "source": "Spaceflight Now",
+   "published": "2026-12-04T01:38:38Z",
+   "category": "spacex"
+  },
+  {
+   "title": "Musk Says FSD Transfers Are Coming Back for HW3 Owners",
+   "url": "https://www.notateslaapp.com/news/5128/musk-says-fsd-transfers-are-coming-back-for-hw3-owners",
+   "source": "Not a Tesla App",
+   "published": "2026-12-04T00:44:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Musk admits Tesla’s first Cybercab sales are partly to win MKBHD bet",
+   "url": "https://electrek.co/2026/12/03/musk-tesla-cybercab-sales-mkbhd-bet-shareholder-meeting/",
+   "source": "Electrek",
+   "published": "2026-12-04T00:41:14Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’",
+   "url": "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html",
+   "source": "CNBC",
+   "published": "2026-12-04T00:38:44Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Will Sell 'A Few' Cybercabs This Month, Elon Musk Says",
+   "url": "https://insideevs.com/news/817725/tesla-cybercab-a-few-sales-this-month/",
+   "source": "InsideEVs",
+   "published": "2026-12-03T23:01:38Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Musk Says No Plans for Tesla App Store, but Screen Mirroring Is Coming",
+   "url": "https://www.notateslaapp.com/news/5127/elon-musk-talks-about-making-a-tesla-app-store",
+   "source": "Not a Tesla App",
+   "published": "2026-12-03T22:54:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Elon Musk weighs Tesla Cybertruck vs. Cybercab argument at Shareholder Meeting",
+   "url": "https://www.teslarati.com/elon-musk-weighs-tesla-cybertruck-vs-cybercab-argument-shareholder-meeting/",
+   "source": "Teslarati",
+   "published": "2026-12-03T22:46:16Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Musk: Tesla Has 1.7M FSD Customers, EU Approval Likely This Month",
+   "url": "https://www.notateslaapp.com/news/5126/musk-tesla-has-17m-fsd-customers-eu-approval-this-month",
+   "source": "Not a Tesla App",
+   "published": "2026-12-03T22:14:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
+   "url": "https://www.cnbc.com/2026/12/03/tesla-sa.html",
+   "source": "CNBC",
+   "published": "2026-12-03T21:37:14Z",
+   "category": "both"
+  },
+  {
+   "title": "Musk leaves door open to saving Tesla Cybertruck after pushback",
+   "url": "https://electrek.co/2026/12/03/musk-cybertruck-door-open-shareholder-meeting/",
+   "source": "Electrek",
+   "published": "2026-12-03T21:34:23Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla’s 2026 Shareholder Meeting: Watch Replay",
+   "url": "https://www.notateslaapp.com/news/5118/how-to-watch-teslas-2026-shareholder-meeting",
+   "source": "Not a Tesla App",
+   "published": "2026-12-03T20:43:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla is losing its Fremont racism trial, and damages are uncapped",
+   "url": "https://electrek.co/2026/12/03/tesla-fremont-racism-trial-tentative-ruling-standard-operating-procedure/",
+   "source": "Electrek",
+   "published": "2026-12-03T20:38:53Z",
+   "category": "tesla"
+  },
   {
    "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
    "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
    "source": "CNBC",
-   "published": "2026-12-03T19:14:35Z",
+   "published": "2026-12-03T19:55:57Z",
    "category": "both"
   },
   {
@@ -130,13 +235,6 @@
    "category": "both"
   },
   {
-   "title": "Tesla’s 2026 Shareholder Meeting: When and How to Watch",
-   "url": "https://www.notateslaapp.com/news/5118/how-to-watch-teslas-2026-shareholder-meeting",
-   "source": "Not a Tesla App",
-   "published": "2026-12-02T13:00:00Z",
-   "category": "tesla"
-  },
-  {
    "title": "Welcome to Vice City: Tesla Cybercab gets a Miami launch date",
    "url": "https://www.teslarati.com/welcome-to-vice-city-tesla-cybercab-gets-a-miami-launch-date/",
    "source": "Teslarati",
@@ -221,13 +319,6 @@
    "category": "spacex"
   },
   {
-   "title": "Tesla registration figures in Europe will shock you",
-   "url": "https://www.teslarati.com/tesla-registration-figures-europe-will-shock-you-november-2026/",
-   "source": "Teslarati",
-   "published": "2026-12-01T15:21:10Z",
-   "category": "tesla"
-  },
-  {
    "title": "Tesla delivers 4 Semis to RoadEx, an 80-truck LA port drayage fleet",
    "url": "https://electrek.co/2026/12/01/tesla-semi-delivery-roadex-america-port-drayage/",
    "source": "Electrek",
@@ -254,13 +345,6 @@
    "source": "InsideEVs",
    "published": "2026-12-01T07:19:25Z",
    "category": "tesla"
-  },
-  {
-   "title": "Kimbal Musk drops hint on Tesla and SpaceX’s future together",
-   "url": "https://www.teslarati.com/kimbal-musk-drops-hint-on-tesla-and-spacexs-future-together/",
-   "source": "Teslarati",
-   "published": "2026-12-01T06:31:58Z",
-   "category": "both"
   },
   {
    "title": "Forget Tesla’s Megacharger. This Mining Company Is Using 6-MW Chargers",
@@ -323,13 +407,6 @@
    "url": "https://www.notateslaapp.com/news/5107/eu-says-tesla-fsd-approval-vote-likely-in-december",
    "source": "Not a Tesla App",
    "published": "2026-11-30T18:55:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla Semi charging receipt highlights major energy cost edge over diesel",
-   "url": "https://www.teslarati.com/tesla-semi-charging-major-energy-cost-edge-over-diesel/",
-   "source": "Teslarati",
-   "published": "2026-11-30T18:51:56Z",
    "category": "tesla"
   },
   {
@@ -470,34 +547,6 @@
    "url": "https://www.notateslaapp.com/news/5089/first-look-at-teslas-manual-battery-preconditioning-in-update-20264431-photos",
    "source": "Not a Tesla App",
    "published": "2026-11-27T14:45:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "FCC authorizes SpaceX to deploy up to 1 million Starmind AI satellites by 2040",
-   "url": "https://www.nasaspaceflight.com/2026/11/fcc-authorizes-spacex-1-million-starmind-2040/",
-   "source": "NASASpaceflight",
-   "published": "2026-11-26T22:40:55Z",
-   "category": "spacex"
-  },
-  {
-   "title": "SpaceX to Build Rooftop Microcell Stations for Starlink Mobile",
-   "url": "https://www.notateslaapp.com/news/5096/spacex-to-build-rooftop-microcell-stations-for-starlink-mobile",
-   "source": "Not a Tesla App",
-   "published": "2026-11-26T22:30:00Z",
-   "category": "spacex"
-  },
-  {
-   "title": "Tesla’s Cybercab Fleet Tops 1,000 Vehicles in Texas",
-   "url": "https://www.notateslaapp.com/news/5095/teslas-cybercab-fleet-tops-1000-vehicles-in-texas",
-   "source": "Not a Tesla App",
-   "published": "2026-11-26T22:10:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla Owner Adds Massaging Seats With Custom UI",
-   "url": "https://www.notateslaapp.com/news/5094/tesla-owner-adds-massaging-seats-with-custom-ui",
-   "source": "Not a Tesla App",
-   "published": "2026-11-26T21:40:00Z",
    "category": "tesla"
   }
  ]
