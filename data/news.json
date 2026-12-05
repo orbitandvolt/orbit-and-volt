@@ -1,8 +1,43 @@
 {
- "generated_at": "2026-12-04T19:25:08Z",
- "count": 76,
+ "generated_at": "2026-12-05T02:02:15Z",
+ "count": 79,
  "errors": [],
  "stories": [
+  {
+   "title": "Tesla Launches $195 Cybertruck Console Bridge",
+   "url": "https://www.notateslaapp.com/news/5134/tesla-launches-195-cybertruck-console-bridge",
+   "source": "Not a Tesla App",
+   "published": "2026-12-04T23:35:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Musk: AI4 Is Now 10x More Efficient, AI5 Can Wait",
+   "url": "https://www.notateslaapp.com/news/5133/musk-ai4-is-now-10x-more-efficient-ai5-can-wait",
+   "source": "Not a Tesla App",
+   "published": "2026-12-04T22:17:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral",
+   "url": "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/",
+   "source": "Spaceflight Now",
+   "published": "2026-12-04T21:48:47Z",
+   "category": "spacex"
+  },
+  {
+   "title": "Tesla FSD V14 Finally Starts Rolling Out in China",
+   "url": "https://www.notateslaapp.com/news/5132/tesla-fsd-v14-finally-starts-rolling-out-in-china",
+   "source": "Not a Tesla App",
+   "published": "2026-12-04T20:56:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "2026 Tesla Shareholder Meeting Recap: Optimus, FSD, Cybercab & More",
+   "url": "https://www.notateslaapp.com/news/5131/2026-tesla-shareholder-meeting-recap-optimus-fsd-cybercab-more",
+   "source": "Not a Tesla App",
+   "published": "2026-12-04T20:00:00Z",
+   "category": "tesla"
+  },
   {
    "title": "Elon Musk confirms Tesla Cybertruck v2, but it isn’t what you think",
    "url": "https://www.teslarati.com/elon-musk-confirms-tesla-cybertruck-v2-isnt-what-you-think/",
@@ -29,6 +64,13 @@
    "url": "https://electrek.co/2026/12/04/tesla-china-partial-approval-assisted-driving-vs-fsd/",
    "source": "Electrek",
    "published": "2026-12-04T15:04:42Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Five Electric Sedans Went Head-To-Head On Range. The BMW i3 Won Easily",
+   "url": "https://insideevs.com/news/817826/electric-sedans-group-range-test/",
+   "source": "InsideEVs",
+   "published": "2026-12-04T13:44:52Z",
    "category": "tesla"
   },
   {
@@ -67,14 +109,14 @@
    "category": "tesla"
   },
   {
-   "title": "Optimus Will Be 80% of Tesla’s Future Revenue, Says Musk",
+   "title": "Optimus Will Be 80% of Tesla’s Future Revenue, Consumer Vehicles Less Than 5%, Says Musk",
    "url": "https://www.notateslaapp.com/news/5129/musk-optimus-will-be-80-of-teslas-future-revenue",
    "source": "Not a Tesla App",
    "published": "2026-12-04T01:59:00Z",
    "category": "tesla"
   },
   {
-   "title": "SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral",
+   "title": "Launch preview: SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral",
    "url": "https://spaceflightnow.com/2026/12/04/spacex-falcon-9-rocket-to-launch-canadian-radar-imaging-satellites-from-cape-canaveral/",
    "source": "Spaceflight Now",
    "published": "2026-12-04T01:38:38Z",
@@ -512,27 +554,6 @@
    "url": "https://www.notateslaapp.com/news/5102/tesla-fsd-v15-to-get-point-to-drive-in-upcoming-update",
    "source": "Not a Tesla App",
    "published": "2026-11-28T13:00:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla Files Plans for New Robotaxi Charging Station in Texas",
-   "url": "https://www.notateslaapp.com/news/5101/tesla-files-plans-for-new-robotaxi-charging-station-in-texas",
-   "source": "Not a Tesla App",
-   "published": "2026-11-27T20:46:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Musk Promises Every U.S. Kid a SpaceX Share Every Year",
-   "url": "https://www.notateslaapp.com/news/5100/musk-promises-every-us-kid-a-spacex-share-every-year",
-   "source": "Not a Tesla App",
-   "published": "2026-11-27T20:00:00Z",
-   "category": "spacex"
-  },
-  {
-   "title": "Tesla Moves to Buy German Robotics Manufacturer",
-   "url": "https://www.notateslaapp.com/news/5099/tesla-moves-to-buy-german-robotics-manufacturer",
-   "source": "Not a Tesla App",
-   "published": "2026-11-27T19:33:00Z",
    "category": "tesla"
   }
  ]
