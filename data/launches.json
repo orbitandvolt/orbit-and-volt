@@ -1,21 +1,11 @@
 {
- "generated_at": "2026-12-05T10:33:27Z",
+ "generated_at": "2026-12-05T18:56:11Z",
  "source": "Launch Library 2 (The Space Devs)",
  "launches": [
   {
-   "name": "Falcon 9 Block 5 | CHORUS",
-   "mission": "CHORUS",
-   "net": "2026-12-04T12:55:00Z",
-   "precision": "MIN",
-   "status": "Success",
-   "status_name": "Launch Successful",
-   "pad": "Space Launch Complex 40",
-   "location": "Cape Canaveral SFS, FL, USA"
-  },
-  {
    "name": "Falcon 9 Block 5 | NROL-132",
    "mission": "NROL-132",
-   "net": "2026-12-05T19:48:00Z",
+   "net": "2026-12-05T21:00:00Z",
    "precision": "MIN",
    "status": "Go",
    "status_name": "Go for Launch",
@@ -115,6 +105,16 @@
   {
    "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer C",
    "mission": "SDA Tranche 1 Tracking Layer C",
+   "net": "2026-12-31T00:00:00Z",
+   "precision": "Q4",
+   "status": "TBD",
+   "status_name": "To Be Determined",
+   "pad": "Space Launch Complex 4E",
+   "location": "Vandenberg SFB, CA, USA"
+  },
+  {
+   "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer D",
+   "mission": "SDA Tranche 1 Tracking Layer D",
    "net": "2026-12-31T00:00:00Z",
    "precision": "Q4",
    "status": "TBD",

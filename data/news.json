@@ -1,8 +1,64 @@
 {
- "generated_at": "2026-12-05T10:33:27Z",
- "count": 80,
+ "generated_at": "2026-12-05T18:56:11Z",
+ "count": 83,
  "errors": [],
  "stories": [
+  {
+   "title": "Live coverage: SpaceX to launch intelligence-gathering satellites for the NRO",
+   "url": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
+   "source": "Spaceflight Now",
+   "published": "2026-12-05T18:44:12Z",
+   "category": "spacex"
+  },
+  {
+   "title": "Tesla gets a big win regarding 2.2 million vehicle sudden acceleration recall petition",
+   "url": "https://www.teslarati.com/tesla-big-win-sudden-acceleration-recall-nhtsa/",
+   "source": "Teslarati",
+   "published": "2026-12-05T17:57:59Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla’s Robovan Diner is coming to Superchargers, with one big catch",
+   "url": "https://www.teslarati.com/tesla-robovan-diner-supercharger/",
+   "source": "Teslarati",
+   "published": "2026-12-05T16:34:19Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Musk Reveals HW3 Bug That Crippled Performance: What’s Next for HW3 FSD Owners?",
+   "url": "https://www.notateslaapp.com/news/5139/musk-reveals-hw3-bug-that-crippled-performance-whats-next-for-hw3-fsd-owners",
+   "source": "Not a Tesla App",
+   "published": "2026-12-05T16:23:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Raises Model Y L Price & Cybertruck Order Fee",
+   "url": "https://www.notateslaapp.com/news/5137/tesla-raises-model-y-l-price-cybertruck-order-fee",
+   "source": "Not a Tesla App",
+   "published": "2026-12-05T15:23:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla’s Mobile Robovan Diner Is Coming to Superchargers",
+   "url": "https://www.notateslaapp.com/news/5135/teslas-mobile-robovan-diner-is-coming-to-superchargers",
+   "source": "Not a Tesla App",
+   "published": "2026-12-05T15:00:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Port of Oakland gets a new charging depot – and 300 Tesla Semis to go with it",
+   "url": "https://electrek.co/2026/12/05/port-of-oakland-gets-a-new-charging-depot-and-300-tesla-semis-to-go-with-it/",
+   "source": "Electrek",
+   "published": "2026-12-05T14:31:39Z",
+   "category": "tesla"
+  },
+  {
+   "title": "NHTSA Rejects Petition to Recall 2.2 Million Tesla Vehicles",
+   "url": "https://www.notateslaapp.com/news/5136/nhtsa-rejects-petition-to-recall-22-million-tesla-vehicles",
+   "source": "Not a Tesla App",
+   "published": "2026-12-05T14:21:00Z",
+   "category": "tesla"
+  },
   {
    "title": "Tesla Launches $195 Cybertruck Console Bridge",
    "url": "https://www.notateslaapp.com/news/5134/tesla-launches-195-cybertruck-console-bridge",
@@ -305,20 +361,6 @@
    "category": "spacex"
   },
   {
-   "title": "Tesla Cybertruck gets a big upgrade ahead of its unfortunate ending",
-   "url": "https://www.teslarati.com/tesla-cybertruck-big-upgrade-ahead-unfortunate-ending/",
-   "source": "Teslarati",
-   "published": "2026-12-02T17:07:55Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla FSD could let you pick your parking spot as soon as this weekend",
-   "url": "https://www.teslarati.com/tesla-fsd-pick-your-parking-spot-this-weekend/",
-   "source": "Teslarati",
-   "published": "2026-12-02T15:59:14Z",
-   "category": "tesla"
-  },
-  {
    "title": "Tesla (TSLA) meeting puts SpaceX merger negotiator Denholm to a vote",
    "url": "https://electrek.co/2026/12/02/tesla-tsla-annual-meeting-denholm-iss-glass-lewis-spacex-merger/",
    "source": "Electrek",
@@ -487,13 +529,6 @@
    "category": "tesla"
   },
   {
-   "title": "SpaceX launches classified Space Force mission on 2nd leg of spaceflight doubleheader (video)",
-   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-space-force-mission-on-2nd-leg-of-spaceflight-doubleheader-video",
-   "source": "Space.com",
-   "published": "2026-11-30T16:01:35Z",
-   "category": "spacex"
-  },
-  {
    "title": "Tesla (TSLA) jumps 16% as SpaceX merger rushes toward January",
    "url": "https://electrek.co/2026/11/30/tesla-tsla-stock-spacex-merger-january-rush/",
    "source": "Electrek",
@@ -548,20 +583,6 @@
    "source": "Spaceflight Now",
    "published": "2026-11-28T19:17:04Z",
    "category": "spacex"
-  },
-  {
-   "title": "SpaceX launches Falcon 9 rocket with satellites for U.S. Space Force’s data network",
-   "url": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/",
-   "source": "Spaceflight Now",
-   "published": "2026-11-28T14:05:09Z",
-   "category": "spacex"
-  },
-  {
-   "title": "Tap to Drive, Tap to Park: Tesla FSD V15 Update Coming Soon",
-   "url": "https://www.notateslaapp.com/news/5102/tesla-fsd-v15-to-get-point-to-drive-in-upcoming-update",
-   "source": "Not a Tesla App",
-   "published": "2026-11-28T13:00:00Z",
-   "category": "tesla"
   }
  ]
 }
