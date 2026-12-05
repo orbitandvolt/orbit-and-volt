@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T02:02:15Z",
- "count": 79,
+ "generated_at": "2026-12-05T10:33:27Z",
+ "count": 80,
  "errors": [],
  "stories": [
   {
@@ -15,6 +15,13 @@
    "url": "https://www.notateslaapp.com/news/5133/musk-ai4-is-now-10x-more-efficient-ai5-can-wait",
    "source": "Not a Tesla App",
    "published": "2026-12-04T22:17:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Musk Hints At CarPlay-Like Phone Projection For Teslas",
+   "url": "https://insideevs.com/news/817848/tesla-carplay-screen-mirroring-feature/",
+   "source": "InsideEVs",
+   "published": "2026-12-04T21:56:45Z",
    "category": "tesla"
   },
   {
