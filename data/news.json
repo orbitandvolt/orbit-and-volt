@@ -1,17 +1,24 @@
 {
- "generated_at": "2026-12-06T08:46:24Z",
- "count": 81,
+ "generated_at": "2026-12-06T17:48:40Z",
+ "count": 80,
  "errors": [],
  "stories": [
   {
-   "title": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office (photos)",
+   "title": "Tesla now markets SpaceX’s Starlink to owners with a $99 Mini deal",
+   "url": "https://electrek.co/2026/12/06/tesla-spacex-starlink-mini-owner-offer/",
+   "source": "Electrek",
+   "published": "2026-12-06T17:06:30Z",
+   "category": "both"
+  },
+  {
+   "title": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office (video, photos)",
    "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
    "source": "Space.com",
    "published": "2026-12-06T02:37:57Z",
    "category": "spacex"
   },
   {
-   "title": "Tesla, Zoox, Waymo get clear path for robotaxi airport pickups in California after CPUC vote",
+   "title": "Tesla Robotaxi moves closer to airport pickups",
    "url": "https://www.teslarati.com/tesla-zoox-waymo-get-clear-path-for-robotaxi-airport-pickups-in-california-after-cpuc-vote/",
    "source": "Teslarati",
    "published": "2026-12-05T20:09:08Z",
@@ -305,13 +312,6 @@
    "category": "both"
   },
   {
-   "title": "Tesla firebomber pleads guilty as US Justice Dept. publishes full details",
-   "url": "https://www.teslarati.com/tesla-firebomber-guilty-us-justice/",
-   "source": "Teslarati",
-   "published": "2026-12-03T05:48:47Z",
-   "category": "tesla"
-  },
-  {
    "title": "Tesla FSD v15.0.2 Release Notes",
    "url": "https://www.notateslaapp.com/software-updates/version/2026.38.6.12/release-notes",
    "source": "Not a Tesla App",
@@ -561,13 +561,6 @@
    "url": "https://www.notateslaapp.com/news/5105/what-happens-if-you-cut-in-front-of-someone-at-a-supercharger-queue",
    "source": "Not a Tesla App",
    "published": "2026-11-29T20:02:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla Already Ate Up 90% Of Canada's Chinese EV Import Quota",
-   "url": "https://insideevs.com/news/816536/tesla-china-ev-import-canada/",
-   "source": "InsideEVs",
-   "published": "2026-11-29T13:00:00Z",
    "category": "tesla"
   }
  ]
