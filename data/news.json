@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-05T18:56:11Z",
- "count": 83,
+ "generated_at": "2026-12-06T00:55:11Z",
+ "count": 80,
  "errors": [],
  "stories": [
   {
-   "title": "Live coverage: SpaceX to launch intelligence-gathering satellites for the NRO",
+   "title": "Tesla, Zoox, Waymo get clear path for robotaxi airport pickups in California after CPUC vote",
+   "url": "https://www.teslarati.com/tesla-zoox-waymo-get-clear-path-for-robotaxi-airport-pickups-in-california-after-cpuc-vote/",
+   "source": "Teslarati",
+   "published": "2026-12-05T20:09:08Z",
+   "category": "tesla"
+  },
+  {
+   "title": "SpaceX launches intelligence-gathering satellites for the NRO",
    "url": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
    "source": "Spaceflight Now",
    "published": "2026-12-05T18:44:12Z",
@@ -354,13 +361,6 @@
    "category": "both"
   },
   {
-   "title": "Elon Musk says SpaceX will make another Starship process autonomous",
-   "url": "https://www.teslarati.com/elon-musk-spacex-make-another-starship-process-autonomous/",
-   "source": "Teslarati",
-   "published": "2026-12-02T18:03:57Z",
-   "category": "spacex"
-  },
-  {
    "title": "Tesla (TSLA) meeting puts SpaceX merger negotiator Denholm to a vote",
    "url": "https://electrek.co/2026/12/02/tesla-tsla-annual-meeting-denholm-iss-glass-lewis-spacex-merger/",
    "source": "Electrek",
@@ -562,27 +562,6 @@
    "source": "InsideEVs",
    "published": "2026-11-29T13:00:00Z",
    "category": "tesla"
-  },
-  {
-   "title": "Tesla Update 2026.38 — The Undocumented Changes",
-   "url": "https://www.notateslaapp.com/news/5103/tesla-update-2026-38-the-undocumented-changes",
-   "source": "Not a Tesla App",
-   "published": "2026-11-28T21:47:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission",
-   "url": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/",
-   "source": "NASASpaceflight",
-   "published": "2026-11-28T21:44:33Z",
-   "category": "spacex"
-  },
-  {
-   "title": "NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station",
-   "url": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
-   "source": "Spaceflight Now",
-   "published": "2026-11-28T19:17:04Z",
-   "category": "spacex"
   }
  ]
 }
