@@ -1,14 +1,126 @@
 {
- "generated_at": "2026-12-07T07:58:08Z",
- "count": 78,
+ "generated_at": "2026-12-07T21:45:36Z",
+ "count": 82,
  "errors": [],
  "stories": [
+  {
+   "title": "Elon Musk predicts when SpaceX will land on the Moon and Mars",
+   "url": "https://www.teslarati.com/elon-musk-predicts-spacex-will-land-moon-mars/",
+   "source": "Teslarati",
+   "published": "2026-12-07T20:55:51Z",
+   "category": "spacex"
+  },
+  {
+   "title": "Tesla to Launch Robotaxi in Las Vegas and Arizona Soon",
+   "url": "https://www.notateslaapp.com/news/5149/tesla-to-launch-robotaxi-in-las-vegas-and-arizona-soon",
+   "source": "Not a Tesla App",
+   "published": "2026-12-07T19:56:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Doubles Miami Robotaxi Area, Now Covers Miami Beach",
+   "url": "https://www.notateslaapp.com/news/5148/tesla-doubles-miami-robotaxi-area-now-covers-miami-beach",
+   "source": "Not a Tesla App",
+   "published": "2026-12-07T19:25:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla And SpaceX Aren't Merging After All",
+   "url": "https://insideevs.com/news/817998/tesla-spacex-merger-dead-sec/",
+   "source": "InsideEVs",
+   "published": "2026-12-07T18:56:33Z",
+   "category": "both"
+  },
+  {
+   "title": "Tesla Starts Rolling Out FSD v14.3.13 in Europe",
+   "url": "https://www.notateslaapp.com/news/5147/tesla-starts-rolling-out-fsd-v14313-in-europe",
+   "source": "Not a Tesla App",
+   "published": "2026-12-07T17:46:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla May Build Autonomous Airstream: Franz Says 'Let's Talk'",
+   "url": "https://www.notateslaapp.com/news/5146/tesla-may-build-autonomous-airstream-franz-says-lets-talk",
+   "source": "Not a Tesla App",
+   "published": "2026-12-07T16:15:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "SpaceX launches 32 internet satellites to orbit — but they aren't Starlinks (video)",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-eutelsat-oneweb-internet-satellites-vandenberg",
+   "source": "Space.com",
+   "published": "2026-12-07T16:10:08Z",
+   "category": "spacex"
+  },
+  {
+   "title": "Tesla’s ‘Full Self-Driving’ goes viral in China after launch but for the wrong reasons",
+   "url": "https://electrek.co/2026/12/07/tesla-fsd-china-debut-pillars-red-lights-lawyers/",
+   "source": "Electrek",
+   "published": "2026-12-07T16:07:35Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Live coverage: SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
+   "url": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/",
+   "source": "Spaceflight Now",
+   "published": "2026-12-07T15:08:07Z",
+   "category": "spacex"
+  },
+  {
+   "title": "Tesla and SpaceX call off merger talks officially",
+   "url": "https://www.teslarati.com/tesla-spacex-tsla-spcx-call-off-merger-talks-officially/",
+   "source": "Teslarati",
+   "published": "2026-12-07T14:53:18Z",
+   "category": "both"
+  },
+  {
+   "title": "Tesla and SpaceX Call Off Merger Talks Over Valuation",
+   "url": "https://www.notateslaapp.com/news/5141/tesla-spacex-scrap-merger-talks-after-failing-to-reach-agreement-on-valuation",
+   "source": "Not a Tesla App",
+   "published": "2026-12-07T14:48:00Z",
+   "category": "both"
+  },
+  {
+   "title": "Tesla (TSLA) stock crashes 10% as SpaceX merger talks collapse",
+   "url": "https://electrek.co/2026/12/07/tesla-tsla-stock-crashes-spacex-merger-talks-end/",
+   "source": "Electrek",
+   "published": "2026-12-07T14:27:36Z",
+   "category": "both"
+  },
+  {
+   "title": "Pollution and collision risks: Opponents look to overturn approval of 1 million SpaceX data-center satellites",
+   "url": "https://www.space.com/space-exploration/satellites/pollution-and-collision-risks-opponents-look-to-overturn-approval-of-1-million-spacex-data-center-satellites",
+   "source": "Space.com",
+   "published": "2026-12-07T13:00:00Z",
+   "category": "spacex"
+  },
+  {
+   "title": "FSD 15.0.3 Release Notes (Update 2026.38.6.131)",
+   "url": "https://www.notateslaapp.com/software-updates/version/2026.38.6.13/release-notes",
+   "source": "Not a Tesla App",
+   "published": "2026-12-07T11:50:51Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Half Of All Tesla EVs On The Road Were Made In China",
+   "url": "https://insideevs.com/news/817944/tesla-china-5-million-evs/",
+   "source": "InsideEVs",
+   "published": "2026-12-07T08:29:14Z",
+   "category": "tesla"
+  },
   {
    "title": "SpaceX’s blunt message to FAA draws a hard line between Starlink and Starshield",
    "url": "https://www.teslarati.com/spacex-shotwell-starlink-vs-starshield-faa/",
    "source": "Teslarati",
    "published": "2026-12-06T22:12:52Z",
    "category": "spacex"
+  },
+  {
+   "title": "FSD 14.3.13 Europe Release Notes (Update 2026.45.3.1)",
+   "url": "https://www.notateslaapp.com/software-updates/version/2026.45.3.1/release-notes",
+   "source": "Not a Tesla App",
+   "published": "2026-12-06T18:40:00Z",
+   "category": "tesla"
   },
   {
    "title": "Tesla now markets SpaceX’s Starlink to owners with a $99 Mini deal",
@@ -116,13 +228,6 @@
    "category": "spacex"
   },
   {
-   "title": "FSD 14.3.13 Europe Release Notes (Update 2026.45.3.1)",
-   "url": "https://www.notateslaapp.com/software-updates/version/2026.45.3.1/release-notes",
-   "source": "Not a Tesla App",
-   "published": "2026-12-04T21:45:07Z",
-   "category": "tesla"
-  },
-  {
    "title": "Tesla FSD V14 Finally Starts Rolling Out in China",
    "url": "https://www.notateslaapp.com/news/5132/tesla-fsd-v14-finally-starts-rolling-out-in-china",
    "source": "Not a Tesla App",
@@ -179,25 +284,11 @@
    "category": "spacex"
   },
   {
-   "title": "Tesla expands Austin Robotaxi geofence to include major suburbs",
-   "url": "https://www.teslarati.com/tesla-expands-austin-robotaxi-geofence-to-include-major-suburbs/",
-   "source": "Teslarati",
-   "published": "2026-12-04T13:24:35Z",
-   "category": "tesla"
-  },
-  {
    "title": "Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’",
    "url": "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html",
    "source": "CNBC",
    "published": "2026-12-04T12:21:01Z",
    "category": "tesla"
-  },
-  {
-   "title": "SpaceX breaks its silence as Texas revives Boca Chica park sale",
-   "url": "https://www.teslarati.com/spacex-breaks-its-silence-as-texas-revives-boca-chica-park-sale/",
-   "source": "Teslarati",
-   "published": "2026-12-04T05:40:42Z",
-   "category": "spacex"
   },
   {
    "title": "Optimus Will Be 80% of Tesla’s Future Revenue, Consumer Vehicles Less Than 5%, Says Musk",
@@ -485,69 +576,6 @@
    "source": "Not a Tesla App",
    "published": "2026-11-30T21:58:00Z",
    "category": "tesla"
-  },
-  {
-   "title": "Tesla and SpaceX Close In on $3.4 Trillion Merger: Report",
-   "url": "https://www.notateslaapp.com/news/5109/tesla-and-spacex-close-in-on-34-trillion-merger-report",
-   "source": "Not a Tesla App",
-   "published": "2026-11-30T21:18:00Z",
-   "category": "both"
-  },
-  {
-   "title": "Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week",
-   "url": "https://www.nasaspaceflight.com/2026/11/launch-preview-113026/",
-   "source": "NASASpaceflight",
-   "published": "2026-11-30T21:17:30Z",
-   "category": "spacex"
-  },
-  {
-   "title": "Tesla Update 2026.44.3.1 Now Leaves Climate On If Other Passengers Remain in the Vehicle",
-   "url": "https://www.notateslaapp.com/news/5108/tesla-update-20264431-now-leaves-climate-on-if-other-passengers-remain-in-the-vehicle",
-   "source": "Not a Tesla App",
-   "published": "2026-11-30T19:34:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "SpaceX says it has 'no evidence' Iran used Starlink to attack US military bases",
-   "url": "https://www.space.com/space-exploration/satellites/spacex-says-it-has-no-evidence-iran-used-starlink-to-attack-us-military-bases",
-   "source": "Space.com",
-   "published": "2026-11-30T19:31:59Z",
-   "category": "spacex"
-  },
-  {
-   "title": "The EV Charging Speed War Is Heating Up In America",
-   "url": "https://insideevs.com/news/817264/ev-charging-speed-war-heating-up/",
-   "source": "InsideEVs",
-   "published": "2026-11-30T19:15:36Z",
-   "category": "tesla"
-  },
-  {
-   "title": "EU Says Tesla FSD Approval Vote ‘Likely’ in December",
-   "url": "https://www.notateslaapp.com/news/5107/eu-says-tesla-fsd-approval-vote-likely-in-december",
-   "source": "Not a Tesla App",
-   "published": "2026-11-30T18:55:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla Model Y Maintenance Guide: What Needs Servicing And What Doesn't",
-   "url": "https://insideevs.com/news/816475/tesla-model-y-maintenance-guide-schedule/",
-   "source": "InsideEVs",
-   "published": "2026-11-30T17:00:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla (TSLA) jumps 16% as SpaceX merger rushes toward January",
-   "url": "https://electrek.co/2026/11/30/tesla-tsla-stock-spacex-merger-january-rush/",
-   "source": "Electrek",
-   "published": "2026-11-30T14:42:41Z",
-   "category": "both"
-  },
-  {
-   "title": "Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy",
-   "url": "https://www.nasaspaceflight.com/2026/11/isar-50-ton-reusable-spectrum-super-heavy/",
-   "source": "NASASpaceflight",
-   "published": "2026-11-30T13:04:28Z",
-   "category": "spacex"
   }
  ]
 }
