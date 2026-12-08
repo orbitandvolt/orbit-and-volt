@@ -1,14 +1,16 @@
 {
- "generated_at": "2026-12-07T21:45:36Z",
- "count": 82,
- "errors": [],
+ "generated_at": "2026-12-08T07:36:37Z",
+ "count": 70,
+ "errors": [
+  "Teslarati: The read operation timed out"
+ ],
  "stories": [
   {
-   "title": "Elon Musk predicts when SpaceX will land on the Moon and Mars",
-   "url": "https://www.teslarati.com/elon-musk-predicts-spacex-will-land-moon-mars/",
-   "source": "Teslarati",
-   "published": "2026-12-07T20:55:51Z",
-   "category": "spacex"
+   "title": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall",
+   "url": "https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html",
+   "source": "CNBC",
+   "published": "2026-12-07T23:36:15Z",
+   "category": "both"
   },
   {
    "title": "Tesla to Launch Robotaxi in Las Vegas and Arizona Soon",
@@ -60,18 +62,11 @@
    "category": "tesla"
   },
   {
-   "title": "Live coverage: SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
+   "title": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
    "url": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/",
    "source": "Spaceflight Now",
    "published": "2026-12-07T15:08:07Z",
    "category": "spacex"
-  },
-  {
-   "title": "Tesla and SpaceX call off merger talks officially",
-   "url": "https://www.teslarati.com/tesla-spacex-tsla-spcx-call-off-merger-talks-officially/",
-   "source": "Teslarati",
-   "published": "2026-12-07T14:53:18Z",
-   "category": "both"
   },
   {
    "title": "Tesla and SpaceX Call Off Merger Talks Over Valuation",
@@ -109,13 +104,6 @@
    "category": "tesla"
   },
   {
-   "title": "SpaceX’s blunt message to FAA draws a hard line between Starlink and Starshield",
-   "url": "https://www.teslarati.com/spacex-shotwell-starlink-vs-starshield-faa/",
-   "source": "Teslarati",
-   "published": "2026-12-06T22:12:52Z",
-   "category": "spacex"
-  },
-  {
    "title": "FSD 14.3.13 Europe Release Notes (Update 2026.45.3.1)",
    "url": "https://www.notateslaapp.com/software-updates/version/2026.45.3.1/release-notes",
    "source": "Not a Tesla App",
@@ -137,32 +125,11 @@
    "category": "spacex"
   },
   {
-   "title": "Tesla Robotaxi moves closer to airport pickups",
-   "url": "https://www.teslarati.com/tesla-zoox-waymo-get-clear-path-for-robotaxi-airport-pickups-in-california-after-cpuc-vote/",
-   "source": "Teslarati",
-   "published": "2026-12-05T20:09:08Z",
-   "category": "tesla"
-  },
-  {
    "title": "SpaceX launches intelligence-gathering satellites for the NRO",
    "url": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
    "source": "Spaceflight Now",
    "published": "2026-12-05T18:44:12Z",
    "category": "spacex"
-  },
-  {
-   "title": "Tesla gets a big win regarding 2.2 million vehicle sudden acceleration recall petition",
-   "url": "https://www.teslarati.com/tesla-big-win-sudden-acceleration-recall-nhtsa/",
-   "source": "Teslarati",
-   "published": "2026-12-05T17:57:59Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla’s Robovan Diner is coming to Superchargers, with one big catch",
-   "url": "https://www.teslarati.com/tesla-robovan-diner-supercharger/",
-   "source": "Teslarati",
-   "published": "2026-12-05T16:34:19Z",
-   "category": "tesla"
   },
   {
    "title": "Musk Reveals HW3 Bug That Crippled Performance: What’s Next for HW3 FSD Owners?",
@@ -239,20 +206,6 @@
    "url": "https://www.notateslaapp.com/news/5131/2026-tesla-shareholder-meeting-recap-optimus-fsd-cybercab-more",
    "source": "Not a Tesla App",
    "published": "2026-12-04T20:00:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Elon Musk confirms Tesla Cybertruck v2, but it isn’t what you think",
-   "url": "https://www.teslarati.com/elon-musk-confirms-tesla-cybertruck-v2-isnt-what-you-think/",
-   "source": "Teslarati",
-   "published": "2026-12-04T19:21:40Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla Assisted Driving gets partial approval in China, but it’s still hands-on",
-   "url": "https://www.teslarati.com/tesla-assisted-driving-china-partial-approval-hands-on/",
-   "source": "Teslarati",
-   "published": "2026-12-04T17:13:34Z",
    "category": "tesla"
   },
   {
@@ -540,41 +493,6 @@
    "url": "https://www.notateslaapp.com/news/5090/teslas-2026-holiday-update-what-to-expect-this-christmas-part-2",
    "source": "Not a Tesla App",
    "published": "2026-12-01T13:00:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "A vision of the future: SpaceX goes a full month without a Falcon 9 Starlink launch",
-   "url": "https://www.space.com/space-exploration/launches-spacecraft/a-vision-of-the-future-spacex-goes-a-full-month-without-a-falcon-9-starlink-launch",
-   "source": "Space.com",
-   "published": "2026-12-01T13:00:00Z",
-   "category": "spacex"
-  },
-  {
-   "title": "Tesla Superchargers Set A Thanksgiving Record, Yet Drivers Waited Less Than Ever",
-   "url": "https://insideevs.com/news/817295/tesla-supercharger-thanksgiving-record-wait-times/",
-   "source": "InsideEVs",
-   "published": "2026-12-01T07:19:25Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Forget Tesla’s Megacharger. This Mining Company Is Using 6-MW Chargers",
-   "url": "https://insideevs.com/news/816998/mining-dump-truck-6-mw-charger-fortescue-australia/",
-   "source": "InsideEVs",
-   "published": "2026-12-01T06:07:54Z",
-   "category": "tesla"
-  },
-  {
-   "title": "More Charging, Less Waiting: Tesla’s Record Thanksgiving",
-   "url": "https://www.notateslaapp.com/news/5111/more-charging-less-waiting-teslas-record-thanksgiving",
-   "source": "Not a Tesla App",
-   "published": "2026-11-30T22:36:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla Cybercab Spotted With FSD V15 Reality View for the First Time",
-   "url": "https://www.notateslaapp.com/news/5110/tesla-cybercab-spotted-with-fsd-v15-reality-view-for-the-first-time",
-   "source": "Not a Tesla App",
-   "published": "2026-11-30T21:58:00Z",
    "category": "tesla"
   }
  ]
