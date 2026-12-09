@@ -1,10 +1,50 @@
 {
- "generated_at": "2026-12-09T04:43:16Z",
- "count": 80,
- "errors": [
-  "NASASpaceflight: HTTP Error 403: Forbidden"
- ],
+ "generated_at": "2026-12-09T18:50:36Z",
+ "count": 85,
+ "errors": [],
  "stories": [
+  {
+   "title": "Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
+   "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
+   "source": "CNBC",
+   "published": "2026-12-09T18:31:49Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla just got its biggest hint that Full Self-Driving will get its elusive EU approval",
+   "url": "https://www.teslarati.com/tesla-biggest-hint-full-self-driving-get-elusive-eu-approval/",
+   "source": "Teslarati",
+   "published": "2026-12-09T17:57:33Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Rivian Introduces Its Tesla Cybercab Competitor: The R2 D2",
+   "url": "https://www.notateslaapp.com/news/5163/rivian-introduces-its-tesla-cybercab-competitor-the-r2-d2",
+   "source": "Not a Tesla App",
+   "published": "2026-12-09T17:28:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla is installing 372 Megapacks in a 1.4 GWh Dutch grid battery",
+   "url": "https://electrek.co/2026/12/09/tesla-megapack-netherlands-mufasa-1-4-gwh-battery/",
+   "source": "Electrek",
+   "published": "2026-12-09T15:35:20Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Revamps TIDAL App With 2026 Holiday Update: Unlimited Downloads, Gapless Playback and More",
+   "url": "https://www.notateslaapp.com/news/5158/tesla-revamps-tidal-app-with-2026-holiday-update-unlimited-downloads-gapless-playback-and-more",
+   "source": "Not a Tesla App",
+   "published": "2026-12-09T14:44:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla 2026 Holiday Update adds many new requested features and functions",
+   "url": "https://www.teslarati.com/tesla-2026-holiday-update-adds-many-new-requested-features-functions/",
+   "source": "Teslarati",
+   "published": "2026-12-09T12:28:06Z",
+   "category": "tesla"
+  },
   {
    "title": "Tesla’s 4680 battery chief exits as cells hold back vehicle production",
    "url": "https://electrek.co/2026/12/08/tesla-4680-battery-chief-bonne-eggleston-leaves/",
@@ -46,6 +86,13 @@
    "source": "Not a Tesla App",
    "published": "2026-12-08T20:01:00Z",
    "category": "tesla"
+  },
+  {
+   "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
+   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
+   "source": "NASASpaceflight",
+   "published": "2026-12-08T19:55:38Z",
+   "category": "spacex"
   },
   {
    "title": "Tesla Debuts First FSD Simulator and Grok Booth at Store",
@@ -263,13 +310,6 @@
    "source": "Space.com",
    "published": "2026-12-06T02:37:57Z",
    "category": "spacex"
-  },
-  {
-   "title": "Tesla Robotaxi moves closer to airport pickups",
-   "url": "https://www.teslarati.com/tesla-zoox-waymo-get-clear-path-for-robotaxi-airport-pickups-in-california-after-cpuc-vote/",
-   "source": "Teslarati",
-   "published": "2026-12-05T20:09:08Z",
-   "category": "tesla"
   },
   {
    "title": "SpaceX launches intelligence-gathering satellites for the NRO",
@@ -556,13 +596,6 @@
    "url": "https://electrek.co/2026/12/02/tesla-spacex-terafab-merger-delay-asml-intel/",
    "source": "Electrek",
    "published": "2026-12-02T20:11:09Z",
-   "category": "both"
-  },
-  {
-   "title": "Tesla (TSLA) meeting puts SpaceX merger negotiator Denholm to a vote",
-   "url": "https://electrek.co/2026/12/02/tesla-tsla-annual-meeting-denholm-iss-glass-lewis-spacex-merger/",
-   "source": "Electrek",
-   "published": "2026-12-02T14:59:13Z",
    "category": "both"
   }
  ]
