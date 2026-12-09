@@ -1,16 +1,79 @@
 {
- "generated_at": "2026-12-08T19:46:02Z",
- "count": 70,
+ "generated_at": "2026-12-09T04:43:16Z",
+ "count": 80,
  "errors": [
-  "Teslarati: HTTP Error 502: Bad Gateway"
+  "NASASpaceflight: HTTP Error 403: Forbidden"
  ],
  "stories": [
+  {
+   "title": "Tesla’s 4680 battery chief exits as cells hold back vehicle production",
+   "url": "https://electrek.co/2026/12/08/tesla-4680-battery-chief-bonne-eggleston-leaves/",
+   "source": "Electrek",
+   "published": "2026-12-09T00:34:13Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Announces 2026 Holiday Update: FSD V15, Grok on Intel, Car Decals & More",
+   "url": "https://www.notateslaapp.com/news/5156/tesla-announces-2026-holiday-update-fsd-v15-grok-on-intel-car-decals-more",
+   "source": "Not a Tesla App",
+   "published": "2026-12-08T21:30:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla’s 2026 Holiday Update bundles FSD v15, Grok for older Model 3/Y",
+   "url": "https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel/",
+   "source": "Electrek",
+   "published": "2026-12-08T21:07:06Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Diner Is Getting a 15-Foot Neon Sign",
+   "url": "https://www.notateslaapp.com/news/5155/tesla-diner-is-getting-a-15-foot-neon-sign",
+   "source": "Not a Tesla App",
+   "published": "2026-12-08T20:29:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla’s latest FSD release will ride-hail you ‘with superhuman safety’: Elon Musk",
+   "url": "https://www.teslarati.com/teslas-latest-fsd-release-will-ride-hail-you-superhuman-safety-elon-musk/",
+   "source": "Teslarati",
+   "published": "2026-12-08T20:18:53Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Weighs Intel as a Backup for AI Chip Production if TERAFAB Runs Late",
+   "url": "https://www.notateslaapp.com/news/5154/tesla-weighs-intel-as-a-backup-for-ai-chip-production-if-terafab-runs-late",
+   "source": "Not a Tesla App",
+   "published": "2026-12-08T20:01:00Z",
+   "category": "tesla"
+  },
   {
    "title": "Tesla Debuts First FSD Simulator and Grok Booth at Store",
    "url": "https://www.notateslaapp.com/news/5153/tesla-debuts-first-fsd-simulator-at-store",
    "source": "Not a Tesla App",
    "published": "2026-12-08T19:12:00Z",
    "category": "tesla"
+  },
+  {
+   "title": "The EV Price Revolution Is Coming Sooner Than You Think: Study",
+   "url": "https://insideevs.com/news/818100/ev-purchase-price-parity/",
+   "source": "InsideEVs",
+   "published": "2026-12-08T18:58:33Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Elon Musk hilariously breaks silence on Tesla-SpaceX merger termination",
+   "url": "https://www.teslarati.com/elon-musk-hilariously-breaks-silence-tesla-spacex-merger-termination/",
+   "source": "Teslarati",
+   "published": "2026-12-08T18:38:37Z",
+   "category": "both"
+  },
+  {
+   "title": "SpaceX Super Intelligence sued by New York Times, claims Grok ‘recites verbatim’",
+   "url": "https://www.teslarati.com/spacex-super-intelligence-sued-new-york-times-claims-grok-recites-verbatim/",
+   "source": "Teslarati",
+   "published": "2026-12-08T18:06:56Z",
+   "category": "spacex"
   },
   {
    "title": "Screen Mirroring Is Coming to Teslas: A Look at the Possibilities",
@@ -55,11 +118,25 @@
    "category": "tesla"
   },
   {
+   "title": "Tesla Cybercab’s hidden Starlink feature is coming to riders",
+   "url": "https://www.teslarati.com/tesla-cybercabs-hidden-starlink-feature-is-coming-to-riders/",
+   "source": "Teslarati",
+   "published": "2026-12-08T06:34:52Z",
+   "category": "both"
+  },
+  {
    "title": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall",
    "url": "https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html",
    "source": "CNBC",
    "published": "2026-12-07T23:36:15Z",
    "category": "both"
+  },
+  {
+   "title": "Elon Musk predicts when SpaceX will land on the Moon and Mars",
+   "url": "https://www.teslarati.com/elon-musk-predicts-spacex-will-land-moon-mars/",
+   "source": "Teslarati",
+   "published": "2026-12-07T20:55:51Z",
+   "category": "spacex"
   },
   {
    "title": "Tesla to Launch Robotaxi in Las Vegas and Arizona Soon",
@@ -118,6 +195,13 @@
    "category": "spacex"
   },
   {
+   "title": "Tesla and SpaceX call off merger talks officially",
+   "url": "https://www.teslarati.com/tesla-spacex-tsla-spcx-call-off-merger-talks-officially/",
+   "source": "Teslarati",
+   "published": "2026-12-07T14:53:18Z",
+   "category": "both"
+  },
+  {
    "title": "Tesla and SpaceX Call Off Merger Talks Over Valuation",
    "url": "https://www.notateslaapp.com/news/5141/tesla-spacex-scrap-merger-talks-after-failing-to-reach-agreement-on-valuation",
    "source": "Not a Tesla App",
@@ -153,6 +237,13 @@
    "category": "tesla"
   },
   {
+   "title": "SpaceX’s blunt message to FAA draws a hard line between Starlink and Starshield",
+   "url": "https://www.teslarati.com/spacex-shotwell-starlink-vs-starshield-faa/",
+   "source": "Teslarati",
+   "published": "2026-12-06T22:12:52Z",
+   "category": "spacex"
+  },
+  {
    "title": "FSD 14.3.13 Europe Release Notes (Update 2026.45.3.1)",
    "url": "https://www.notateslaapp.com/software-updates/version/2026.45.3.1/release-notes",
    "source": "Not a Tesla App",
@@ -172,6 +263,13 @@
    "source": "Space.com",
    "published": "2026-12-06T02:37:57Z",
    "category": "spacex"
+  },
+  {
+   "title": "Tesla Robotaxi moves closer to airport pickups",
+   "url": "https://www.teslarati.com/tesla-zoox-waymo-get-clear-path-for-robotaxi-airport-pickups-in-california-after-cpuc-vote/",
+   "source": "Teslarati",
+   "published": "2026-12-05T20:09:08Z",
+   "category": "tesla"
   },
   {
    "title": "SpaceX launches intelligence-gathering satellites for the NRO",
@@ -466,34 +564,6 @@
    "source": "Electrek",
    "published": "2026-12-02T14:59:13Z",
    "category": "both"
-  },
-  {
-   "title": "Tesla's Next FSD V15 Update Could Arrive This Weekend, Says Musk",
-   "url": "https://www.notateslaapp.com/news/5117/teslas-next-fsd-v15-update-could-arrive-this-weekend-says-musk",
-   "source": "Not a Tesla App",
-   "published": "2026-12-02T04:34:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla’s Fremont Factory Builds Its 4 Millionth Vehicle",
-   "url": "https://www.notateslaapp.com/news/5116/teslas-fremont-factory-builds-its-4-millionth-vehicle",
-   "source": "Not a Tesla App",
-   "published": "2026-12-01T22:11:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "More FSD V15 Parking Improvements Coming in Next Release",
-   "url": "https://www.notateslaapp.com/news/5115/more-fsd-v15-parking-improvements-coming-in-next-release",
-   "source": "Not a Tesla App",
-   "published": "2026-12-01T20:54:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla Cybertruck Is the Fastest-Selling Used Truck in the U.S.",
-   "url": "https://www.notateslaapp.com/news/5114/tesla-cybertruck-is-the-fastest-selling-used-truck-in-the-us",
-   "source": "Not a Tesla App",
-   "published": "2026-12-01T20:18:00Z",
-   "category": "tesla"
   }
  ]
 }
