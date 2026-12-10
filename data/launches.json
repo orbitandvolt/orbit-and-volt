@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T18:50:36Z",
+ "generated_at": "2026-12-10T08:13:57Z",
  "source": "Launch Library 2 (The Space Devs)",
  "launches": [
   {
@@ -43,6 +43,16 @@
    "location": "Vandenberg SFB, CA, USA"
   },
   {
+   "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
+   "mission": "Amazon Leo (LF-04)",
+   "net": "2026-12-19T08:53:00Z",
+   "precision": "MIN",
+   "status": "Go",
+   "status_name": "Go for Launch",
+   "pad": "Space Launch Complex 40",
+   "location": "Cape Canaveral SFS, FL, USA"
+  },
+  {
    "name": "Falcon 9 Block 5 | Starlink Group 15-19",
    "mission": "Starlink Group 15-19",
    "net": "2026-12-21T20:30:00Z",
@@ -51,16 +61,6 @@
    "status_name": "Go for Launch",
    "pad": "Space Launch Complex 4E",
    "location": "Vandenberg SFB, CA, USA"
-  },
-  {
-   "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
-   "mission": "Amazon Leo (LF-04)",
-   "net": "2026-12-31T00:00:00Z",
-   "precision": "M",
-   "status": "TBD",
-   "status_name": "To Be Determined",
-   "pad": "Unknown Pad",
-   "location": "Cape Canaveral SFS, FL, USA"
   },
   {
    "name": "Falcon 9 Block 5 | Globalstar 2-R Mission 2 (x 9)",
