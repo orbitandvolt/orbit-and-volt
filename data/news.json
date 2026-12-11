@@ -1,14 +1,66 @@
 {
- "generated_at": "2026-12-10T08:13:57Z",
- "count": 83,
- "errors": [],
+ "generated_at": "2026-12-11T01:57:30Z",
+ "count": 64,
+ "errors": [
+  "Teslarati: HTTP Error 504: Gateway Time-out",
+  "NASASpaceflight: HTTP Error 403: Forbidden"
+ ],
  "stories": [
   {
-   "title": "SpaceX just fired its harshest shot yet at AT&T",
-   "url": "https://www.teslarati.com/spacex-just-fired-its-harshest-shot-yet-at-att/",
-   "source": "Teslarati",
-   "published": "2026-12-10T07:22:02Z",
+   "title": "Tesla Updates App: Adds New Interactive Unreal Visualizations",
+   "url": "https://www.notateslaapp.com/news/5172/tesla-adds-unreal-engine-visuals-to-tesla-app",
+   "source": "Not a Tesla App",
+   "published": "2026-12-10T23:18:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Quietly Rolls Out New Feature to Prevent Vehicle Theft",
+   "url": "https://www.notateslaapp.com/news/5171/tesla-quietly-rolls-out-new-feature-to-prevent-vehicle-theft",
+   "source": "Not a Tesla App",
+   "published": "2026-12-10T22:43:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "10,000 Starship launches per year? Audacious cadence won't affect air travel, SpaceX says",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/10-000-starship-launches-per-year-audacious-cadence-wont-affect-air-travel-spacex-says",
+   "source": "Space.com",
+   "published": "2026-12-10T21:46:26Z",
    "category": "spacex"
+  },
+  {
+   "title": "Tesla Engineer: New Battery Preconditioning Feature Can Be Used As a Range Extender",
+   "url": "https://www.notateslaapp.com/news/5170/tesla-engineer-new-battery-preconditioning-feature-can-be-used-as-a-range-extender",
+   "source": "Not a Tesla App",
+   "published": "2026-12-10T21:38:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla’s 2026 Holiday Update: Additional Features Tesla Didn’t Mention",
+   "url": "https://www.notateslaapp.com/news/5169/teslas-2026-holiday-update-additional-features-tesla-didnt-mention",
+   "source": "Not a Tesla App",
+   "published": "2026-12-10T20:57:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Legacy Model S and X to Finally Get Blind Spot Camera in Tesla's Holiday Update",
+   "url": "https://www.notateslaapp.com/news/5168/legacy-model-s-and-x-to-finally-get-blind-spot-camera-in-teslas-holiday-update",
+   "source": "Not a Tesla App",
+   "published": "2026-12-10T19:10:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla loses California robotaxi secrecy fight, but the rules don’t even apply to it yet",
+   "url": "https://electrek.co/2026/12/10/tesla-loses-california-robotaxi-secrecy-fight-cpuc/",
+   "source": "Electrek",
+   "published": "2026-12-10T17:24:38Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Even Elon Musk’s SpaceX wouldn’t pay up for Tesla (TSLA) stock",
+   "url": "https://electrek.co/2026/12/10/elon-musk-spacex-wouldnt-pay-up-tesla-tsla-stock/",
+   "source": "Electrek",
+   "published": "2026-12-10T14:43:33Z",
+   "category": "both"
   },
   {
    "title": "Live coverage: SpaceX to launch classified payload for the National Reconnaissance Office",
@@ -32,14 +84,14 @@
    "category": "tesla"
   },
   {
-   "title": "Tesla Starts Rolling Out FSD V15.1 to Employees, Adds Support Model 3 and Cybertruck [VIDEO]",
+   "title": "Tesla Starts Rolling Out FSD V15.1 to Employees, Supporting Model 3 and Cybertruck [VIDEO]",
    "url": "https://www.notateslaapp.com/news/5166/tesla-starts-rolling-out-fsd-v151-to-employees-adds-support-for-other-models",
    "source": "Not a Tesla App",
    "published": "2026-12-09T21:33:00Z",
    "category": "tesla"
   },
   {
-   "title": "Rivian Autonomy & AI Day 2026 Recap: Point to Point Self-Driving, D2 Robotaxis, Claude & More",
+   "title": "Rivian Takes on Tesla FSD With New Point to Point Feature: Rivian's Autonomy Day 2026 Recap",
    "url": "https://www.notateslaapp.com/news/5165/rivian-autonomy-ai-day-2026-recap-point-to-point-self-driving-d2-robotaxis-claude-more",
    "source": "Not a Tesla App",
    "published": "2026-12-09T20:34:00Z",
@@ -51,20 +103,6 @@
    "source": "Space.com",
    "published": "2026-12-09T19:00:00Z",
    "category": "spacex"
-  },
-  {
-   "title": "Tesla Full Self-Driving v15 with Reality View begins wide U.S. rollout",
-   "url": "https://www.teslarati.com/tesla-full-self-driving-v15-reality-view-begins-wide-u-s-rollout/",
-   "source": "Teslarati",
-   "published": "2026-12-09T18:52:59Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla just got its biggest hint that Full Self-Driving will get its elusive EU approval",
-   "url": "https://www.teslarati.com/tesla-biggest-hint-full-self-driving-get-elusive-eu-approval/",
-   "source": "Teslarati",
-   "published": "2026-12-09T17:57:33Z",
-   "category": "tesla"
   },
   {
    "title": "Rivian Introduces Its Tesla Cybercab Competitor: The R2 D2",
@@ -85,13 +123,6 @@
    "url": "https://www.notateslaapp.com/news/5158/tesla-revamps-tidal-app-with-2026-holiday-update-unlimited-downloads-gapless-playback-and-more",
    "source": "Not a Tesla App",
    "published": "2026-12-09T14:44:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla 2026 Holiday Update adds many new requested features and functions",
-   "url": "https://www.teslarati.com/tesla-2026-holiday-update-adds-many-new-requested-features-functions/",
-   "source": "Teslarati",
-   "published": "2026-12-09T12:28:06Z",
    "category": "tesla"
   },
   {
@@ -123,25 +154,11 @@
    "category": "tesla"
   },
   {
-   "title": "Tesla’s latest FSD release will ride-hail you ‘with superhuman safety’: Elon Musk",
-   "url": "https://www.teslarati.com/teslas-latest-fsd-release-will-ride-hail-you-superhuman-safety-elon-musk/",
-   "source": "Teslarati",
-   "published": "2026-12-08T20:18:53Z",
-   "category": "tesla"
-  },
-  {
    "title": "Tesla Weighs Intel as a Backup for AI Chip Production if TERAFAB Runs Late",
    "url": "https://www.notateslaapp.com/news/5154/tesla-weighs-intel-as-a-backup-for-ai-chip-production-if-terafab-runs-late",
    "source": "Not a Tesla App",
    "published": "2026-12-08T20:01:00Z",
    "category": "tesla"
-  },
-  {
-   "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
-   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
-   "source": "NASASpaceflight",
-   "published": "2026-12-08T19:55:38Z",
-   "category": "spacex"
   },
   {
    "title": "Tesla Debuts First FSD Simulator and Grok Booth at Store",
@@ -156,20 +173,6 @@
    "source": "InsideEVs",
    "published": "2026-12-08T18:58:33Z",
    "category": "tesla"
-  },
-  {
-   "title": "Elon Musk hilariously breaks silence on Tesla-SpaceX merger termination",
-   "url": "https://www.teslarati.com/elon-musk-hilariously-breaks-silence-tesla-spacex-merger-termination/",
-   "source": "Teslarati",
-   "published": "2026-12-08T18:38:37Z",
-   "category": "both"
-  },
-  {
-   "title": "SpaceX Super Intelligence sued by New York Times, claims Grok ‘recites verbatim’",
-   "url": "https://www.teslarati.com/spacex-super-intelligence-sued-new-york-times-claims-grok-recites-verbatim/",
-   "source": "Teslarati",
-   "published": "2026-12-08T18:06:56Z",
-   "category": "spacex"
   },
   {
    "title": "Screen Mirroring Is Coming to Teslas: A Look at the Possibilities",
@@ -214,25 +217,11 @@
    "category": "tesla"
   },
   {
-   "title": "Tesla Cybercab’s hidden Starlink feature is coming to riders",
-   "url": "https://www.teslarati.com/tesla-cybercabs-hidden-starlink-feature-is-coming-to-riders/",
-   "source": "Teslarati",
-   "published": "2026-12-08T06:34:52Z",
-   "category": "both"
-  },
-  {
    "title": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall",
    "url": "https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html",
    "source": "CNBC",
    "published": "2026-12-07T23:36:15Z",
    "category": "both"
-  },
-  {
-   "title": "Elon Musk predicts when SpaceX will land on the Moon and Mars",
-   "url": "https://www.teslarati.com/elon-musk-predicts-spacex-will-land-moon-mars/",
-   "source": "Teslarati",
-   "published": "2026-12-07T20:55:51Z",
-   "category": "spacex"
   },
   {
    "title": "Tesla to Launch Robotaxi in Las Vegas and Arizona Soon",
@@ -289,13 +278,6 @@
    "source": "Spaceflight Now",
    "published": "2026-12-07T15:08:07Z",
    "category": "spacex"
-  },
-  {
-   "title": "Tesla and SpaceX call off merger talks officially",
-   "url": "https://www.teslarati.com/tesla-spacex-tsla-spcx-call-off-merger-talks-officially/",
-   "source": "Teslarati",
-   "published": "2026-12-07T14:53:18Z",
-   "category": "both"
   },
   {
    "title": "Tesla and SpaceX Call Off Merger Talks Over Valuation",
@@ -459,13 +441,6 @@
    "category": "tesla"
   },
   {
-   "title": "SpaceX launches 4 Earth-observing radar satellites, and 1 mystery spacecraft, to orbit from Florida (video)",
-   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-4-earth-observing-radar-satellites-and-1-mystery-spacecraft-to-orbit-from-florida-video",
-   "source": "Space.com",
-   "published": "2026-12-04T13:41:46Z",
-   "category": "spacex"
-  },
-  {
    "title": "Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’",
    "url": "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html",
    "source": "CNBC",
@@ -478,111 +453,6 @@
    "source": "Not a Tesla App",
    "published": "2026-12-04T01:59:00Z",
    "category": "tesla"
-  },
-  {
-   "title": "Launch preview: SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral",
-   "url": "https://spaceflightnow.com/2026/12/04/spacex-falcon-9-rocket-to-launch-canadian-radar-imaging-satellites-from-cape-canaveral/",
-   "source": "Spaceflight Now",
-   "published": "2026-12-04T01:38:38Z",
-   "category": "spacex"
-  },
-  {
-   "title": "Musk Says FSD Transfers Are Coming Back for HW3 Owners",
-   "url": "https://www.notateslaapp.com/news/5128/musk-says-fsd-transfers-are-coming-back-for-hw3-owners",
-   "source": "Not a Tesla App",
-   "published": "2026-12-04T00:44:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Musk admits Tesla’s first Cybercab sales are partly to win MKBHD bet",
-   "url": "https://electrek.co/2026/12/03/musk-tesla-cybercab-sales-mkbhd-bet-shareholder-meeting/",
-   "source": "Electrek",
-   "published": "2026-12-04T00:41:14Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla Will Sell 'A Few' Cybercabs This Month, Elon Musk Says",
-   "url": "https://insideevs.com/news/817725/tesla-cybercab-a-few-sales-this-month/",
-   "source": "InsideEVs",
-   "published": "2026-12-03T23:01:38Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Musk Says No Plans for Tesla App Store, but Screen Mirroring Is Coming",
-   "url": "https://www.notateslaapp.com/news/5127/elon-musk-talks-about-making-a-tesla-app-store",
-   "source": "Not a Tesla App",
-   "published": "2026-12-03T22:54:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Musk: Tesla Has 1.7M FSD Customers, EU Approval Likely This Month",
-   "url": "https://www.notateslaapp.com/news/5126/musk-tesla-has-17m-fsd-customers-eu-approval-this-month",
-   "source": "Not a Tesla App",
-   "published": "2026-12-03T22:14:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
-   "url": "https://www.cnbc.com/2026/12/03/tesla-sa.html",
-   "source": "CNBC",
-   "published": "2026-12-03T21:37:14Z",
-   "category": "both"
-  },
-  {
-   "title": "Musk leaves door open to saving Tesla Cybertruck after pushback",
-   "url": "https://electrek.co/2026/12/03/musk-cybertruck-door-open-shareholder-meeting/",
-   "source": "Electrek",
-   "published": "2026-12-03T21:34:23Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla’s 2026 Shareholder Meeting: Watch Replay",
-   "url": "https://www.notateslaapp.com/news/5118/how-to-watch-teslas-2026-shareholder-meeting",
-   "source": "Not a Tesla App",
-   "published": "2026-12-03T20:43:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla is losing its Fremont racism trial, and damages are uncapped",
-   "url": "https://electrek.co/2026/12/03/tesla-fremont-racism-trial-tentative-ruling-standard-operating-procedure/",
-   "source": "Electrek",
-   "published": "2026-12-03T20:38:53Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
-   "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
-   "source": "CNBC",
-   "published": "2026-12-03T19:55:57Z",
-   "category": "both"
-  },
-  {
-   "title": "Musk: Tesla Cybercabs to Start Driving on Highways Soon",
-   "url": "https://www.notateslaapp.com/news/5125/musk-tesla-cybercabs-to-start-driving-on-highways-soon",
-   "source": "Not a Tesla App",
-   "published": "2026-12-03T18:49:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla Reportedly Cancels Next-Gen AI4.5 FSD Computer",
-   "url": "https://www.notateslaapp.com/news/5124/tesla-reportedly-cancels-next-gen-ai45-fsd-computer",
-   "source": "Not a Tesla App",
-   "published": "2026-12-03T17:48:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla reportedly kills AI4.5 chip, leaving cars with no next computer",
-   "url": "https://electrek.co/2026/12/03/tesla-ai4-5-chip-cancelled-no-next-car-computer/",
-   "source": "Electrek",
-   "published": "2026-12-03T16:10:26Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Musk’s bitcoin bet at Tesla and SpaceX is starting to look like a bad idea",
-   "url": "https://electrek.co/2026/12/03/musk-bitcoin-tesla-spacex-crash-bad-idea/",
-   "source": "Electrek",
-   "published": "2026-12-03T14:25:45Z",
-   "category": "both"
   }
  ]
 }
