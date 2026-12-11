@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-11T01:57:30Z",
+ "generated_at": "2026-12-11T18:00:12Z",
  "source": "Launch Library 2 (The Space Devs)",
  "launches": [
   {
    "name": "Falcon 9 Block 5 | NROL-53",
    "mission": "NROL-53",
    "net": "2026-12-11T14:00:00Z",
-   "precision": "MIN",
-   "status": "Go",
-   "status_name": "Go for Launch",
+   "precision": "SEC",
+   "status": "Success",
+   "status_name": "Launch Successful",
    "pad": "Space Launch Complex 4E",
    "location": "Vandenberg SFB, CA, USA"
   },
@@ -55,10 +55,10 @@
   {
    "name": "Falcon 9 Block 5 | Starlink Group 15-19",
    "mission": "Starlink Group 15-19",
-   "net": "2026-12-22T00:00:00Z",
-   "precision": "DAY",
-   "status": "TBD",
-   "status_name": "To Be Determined",
+   "net": "2026-12-22T20:16:00Z",
+   "precision": "MIN",
+   "status": "Go",
+   "status_name": "Go for Launch",
    "pad": "Space Launch Complex 4E",
    "location": "Vandenberg SFB, CA, USA"
   },
@@ -71,16 +71,6 @@
    "status_name": "To Be Determined",
    "pad": "Space Launch Complex 40",
    "location": "Cape Canaveral SFS, FL, USA"
-  },
-  {
-   "name": "Falcon 9 Block 5 | NROL-195",
-   "mission": "NROL-195",
-   "net": "2026-12-31T00:00:00Z",
-   "precision": "M",
-   "status": "TBD",
-   "status_name": "To Be Determined",
-   "pad": "Space Launch Complex 4E",
-   "location": "Vandenberg SFB, CA, USA"
   },
   {
    "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
@@ -115,6 +105,16 @@
   {
    "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer D",
    "mission": "SDA Tranche 1 Tracking Layer D",
+   "net": "2026-12-31T00:00:00Z",
+   "precision": "Q4",
+   "status": "TBD",
+   "status_name": "To Be Determined",
+   "pad": "Space Launch Complex 4E",
+   "location": "Vandenberg SFB, CA, USA"
+  },
+  {
+   "name": "Falcon 9 Block 5 | SDA Tranche 1 Transport Layer D",
+   "mission": "SDA Tranche 1 Transport Layer D",
    "net": "2026-12-31T00:00:00Z",
    "precision": "Q4",
    "status": "TBD",

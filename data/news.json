@@ -1,11 +1,43 @@
 {
- "generated_at": "2026-12-11T01:57:30Z",
- "count": 64,
- "errors": [
-  "Teslarati: HTTP Error 504: Gateway Time-out",
-  "NASASpaceflight: HTTP Error 403: Forbidden"
- ],
+ "generated_at": "2026-12-11T18:00:12Z",
+ "count": 73,
+ "errors": [],
  "stories": [
+  {
+   "title": "Watch Tesla FSD v15 dodge a T-bone crash from a red light runner",
+   "url": "https://www.teslarati.com/tesla-fsd-v15-t-bone-intersection-crash-safety/",
+   "source": "Teslarati",
+   "published": "2026-12-11T15:51:45Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Explains Why the Legacy Model S and Model X Receive Fewer Features",
+   "url": "https://www.notateslaapp.com/news/5173/tesla-explains-why-the-legacy-model-s-and-model-x-receive-fewer-features",
+   "source": "Not a Tesla App",
+   "published": "2026-12-11T15:43:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "SpaceX launches mysterious US spy satellite to orbit from California",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-classified-spy-satellite-nrol-53",
+   "source": "Space.com",
+   "published": "2026-12-11T14:21:20Z",
+   "category": "spacex"
+  },
+  {
+   "title": "The Most Expensive Tesla Model Y Just Got Even More Expensive",
+   "url": "https://insideevs.com/news/818478/tesla-model-y-l-price-increase/",
+   "source": "InsideEVs",
+   "published": "2026-12-11T09:38:05Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla’s Best Argument For FSD Is How Everybody Else Drives",
+   "url": "https://insideevs.com/news/818469/tesla-fsd-compilation-video-europe/",
+   "source": "InsideEVs",
+   "published": "2026-12-11T09:26:42Z",
+   "category": "tesla"
+  },
   {
    "title": "Tesla Updates App: Adds New Interactive Unreal Visualizations",
    "url": "https://www.notateslaapp.com/news/5172/tesla-adds-unreal-engine-visuals-to-tesla-app",
@@ -49,6 +81,13 @@
    "category": "tesla"
   },
   {
+   "title": "Tesla expands driverless Cybercab Robotaxi rides to Miami",
+   "url": "https://www.teslarati.com/tesla-expands-driverless-cybercab-robotaxi-miami/",
+   "source": "Teslarati",
+   "published": "2026-12-10T17:34:48Z",
+   "category": "tesla"
+  },
+  {
    "title": "Tesla loses California robotaxi secrecy fight, but the rules don’t even apply to it yet",
    "url": "https://electrek.co/2026/12/10/tesla-loses-california-robotaxi-secrecy-fight-cpuc/",
    "source": "Electrek",
@@ -63,7 +102,14 @@
    "category": "both"
   },
   {
-   "title": "Live coverage: SpaceX to launch classified payload for the National Reconnaissance Office",
+   "title": "SpaceX just fired its harshest shot yet at AT&T",
+   "url": "https://www.teslarati.com/spacex-just-fired-its-harshest-shot-yet-at-att/",
+   "source": "Teslarati",
+   "published": "2026-12-10T07:22:02Z",
+   "category": "spacex"
+  },
+  {
+   "title": "SpaceX launches classified payload for the National Reconnaissance Office",
    "url": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/",
    "source": "Spaceflight Now",
    "published": "2026-12-10T02:03:43Z",
@@ -105,6 +151,20 @@
    "category": "spacex"
   },
   {
+   "title": "Tesla Full Self-Driving v15 with Reality View begins wide U.S. rollout",
+   "url": "https://www.teslarati.com/tesla-full-self-driving-v15-reality-view-begins-wide-u-s-rollout/",
+   "source": "Teslarati",
+   "published": "2026-12-09T18:52:59Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla just got its biggest hint that Full Self-Driving will get its elusive EU approval",
+   "url": "https://www.teslarati.com/tesla-biggest-hint-full-self-driving-get-elusive-eu-approval/",
+   "source": "Teslarati",
+   "published": "2026-12-09T17:57:33Z",
+   "category": "tesla"
+  },
+  {
    "title": "Rivian Introduces Its Tesla Cybercab Competitor: The R2 D2",
    "url": "https://www.notateslaapp.com/news/5163/rivian-introduces-its-tesla-cybercab-competitor-the-r2-d2",
    "source": "Not a Tesla App",
@@ -123,6 +183,13 @@
    "url": "https://www.notateslaapp.com/news/5158/tesla-revamps-tidal-app-with-2026-holiday-update-unlimited-downloads-gapless-playback-and-more",
    "source": "Not a Tesla App",
    "published": "2026-12-09T14:44:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla 2026 Holiday Update adds many new requested features and functions",
+   "url": "https://www.teslarati.com/tesla-2026-holiday-update-adds-many-new-requested-features-functions/",
+   "source": "Teslarati",
+   "published": "2026-12-09T12:28:06Z",
    "category": "tesla"
   },
   {
@@ -154,11 +221,25 @@
    "category": "tesla"
   },
   {
+   "title": "Tesla’s latest FSD release will ride-hail you ‘with superhuman safety’: Elon Musk",
+   "url": "https://www.teslarati.com/teslas-latest-fsd-release-will-ride-hail-you-superhuman-safety-elon-musk/",
+   "source": "Teslarati",
+   "published": "2026-12-08T20:18:53Z",
+   "category": "tesla"
+  },
+  {
    "title": "Tesla Weighs Intel as a Backup for AI Chip Production if TERAFAB Runs Late",
    "url": "https://www.notateslaapp.com/news/5154/tesla-weighs-intel-as-a-backup-for-ai-chip-production-if-terafab-runs-late",
    "source": "Not a Tesla App",
    "published": "2026-12-08T20:01:00Z",
    "category": "tesla"
+  },
+  {
+   "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
+   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
+   "source": "NASASpaceflight",
+   "published": "2026-12-08T19:55:38Z",
+   "category": "spacex"
   },
   {
    "title": "Tesla Debuts First FSD Simulator and Grok Booth at Store",
@@ -173,6 +254,20 @@
    "source": "InsideEVs",
    "published": "2026-12-08T18:58:33Z",
    "category": "tesla"
+  },
+  {
+   "title": "Elon Musk hilariously breaks silence on Tesla-SpaceX merger termination",
+   "url": "https://www.teslarati.com/elon-musk-hilariously-breaks-silence-tesla-spacex-merger-termination/",
+   "source": "Teslarati",
+   "published": "2026-12-08T18:38:37Z",
+   "category": "both"
+  },
+  {
+   "title": "SpaceX Super Intelligence sued by New York Times, claims Grok ‘recites verbatim’",
+   "url": "https://www.teslarati.com/spacex-super-intelligence-sued-new-york-times-claims-grok-recites-verbatim/",
+   "source": "Teslarati",
+   "published": "2026-12-08T18:06:56Z",
+   "category": "spacex"
   },
   {
    "title": "Screen Mirroring Is Coming to Teslas: A Look at the Possibilities",
@@ -215,6 +310,13 @@
    "source": "InsideEVs",
    "published": "2026-12-08T07:30:28Z",
    "category": "tesla"
+  },
+  {
+   "title": "Tesla Cybercab’s hidden Starlink feature is coming to riders",
+   "url": "https://www.teslarati.com/tesla-cybercabs-hidden-starlink-feature-is-coming-to-riders/",
+   "source": "Teslarati",
+   "published": "2026-12-08T06:34:52Z",
+   "category": "both"
   },
   {
    "title": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall",
@@ -329,13 +431,6 @@
    "category": "both"
   },
   {
-   "title": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office (video, photos)",
-   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
-   "source": "Space.com",
-   "published": "2026-12-06T02:37:57Z",
-   "category": "spacex"
-  },
-  {
    "title": "SpaceX launches intelligence-gathering satellites for the NRO",
    "url": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
    "source": "Spaceflight Now",
@@ -417,41 +512,6 @@
    "url": "https://www.notateslaapp.com/news/5131/2026-tesla-shareholder-meeting-recap-optimus-fsd-cybercab-more",
    "source": "Not a Tesla App",
    "published": "2026-12-04T20:00:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Elon Musk admits millions of Tesla HW3 cars shipped with a defective chip",
-   "url": "https://electrek.co/2026/12/04/musk-admits-tesla-hw3-chip-defect-millions/",
-   "source": "Electrek",
-   "published": "2026-12-04T17:01:33Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla’s ‘partial’ China approval: $9,600 for hands-on, older FSD v14",
-   "url": "https://electrek.co/2026/12/04/tesla-china-partial-approval-assisted-driving-vs-fsd/",
-   "source": "Electrek",
-   "published": "2026-12-04T15:04:42Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Five Electric Sedans Went Head-To-Head On Range. The BMW i3 Won Easily",
-   "url": "https://insideevs.com/news/817826/electric-sedans-group-range-test/",
-   "source": "InsideEVs",
-   "published": "2026-12-04T13:44:52Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’",
-   "url": "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html",
-   "source": "CNBC",
-   "published": "2026-12-04T12:21:01Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Optimus Will Be 80% of Tesla’s Future Revenue, Consumer Vehicles Less Than 5%, Says Musk",
-   "url": "https://www.notateslaapp.com/news/5129/musk-optimus-will-be-80-of-teslas-future-revenue",
-   "source": "Not a Tesla App",
-   "published": "2026-12-04T01:59:00Z",
    "category": "tesla"
   }
  ]
