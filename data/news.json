@@ -1,8 +1,52 @@
 {
- "generated_at": "2026-12-11T18:00:12Z",
- "count": 73,
- "errors": [],
+ "generated_at": "2026-12-12T09:25:56Z",
+ "count": 70,
+ "errors": [
+  "NASASpaceflight: The read operation timed out"
+ ],
  "stories": [
+  {
+   "title": "Watch Tesla FSD V15 Stop for a Red Light Runner & Prevent an Accident [VIDEO]",
+   "url": "https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video",
+   "source": "Not a Tesla App",
+   "published": "2026-12-11T22:17:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Launches Cybercab Rides in Miami for Just $5",
+   "url": "https://www.notateslaapp.com/news/5177/tesla-launches-cybercab-rides-in-miami-for-just-5",
+   "source": "Not a Tesla App",
+   "published": "2026-12-11T21:41:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla’s 2026 Passport Is Like Spotify Wrapped for Your Car [VIDEO]",
+   "url": "https://www.notateslaapp.com/news/5175/teslas-2026-passport-is-like-spotify-wrapped-for-your-car-video",
+   "source": "Not a Tesla App",
+   "published": "2026-12-11T20:45:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Cybercab deliveries are nearing, here’s what the fine print says",
+   "url": "https://www.teslarati.com/tesla-cybercab-deliveries-nearing-fine-print-says/",
+   "source": "Teslarati",
+   "published": "2026-12-11T19:57:15Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Drastically Improves Performance on Intel Vehicles With Update 2026.44.3.2",
+   "url": "https://www.notateslaapp.com/news/5174/tesla-intel-cars-gain-drastically-improved-performance",
+   "source": "Not a Tesla App",
+   "published": "2026-12-11T19:29:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla caught running janky Cybercab test with dolls on milk crates",
+   "url": "https://electrek.co/2026/12/11/tesla-cybercab-janky-test-dolls-milk-crates/",
+   "source": "Electrek",
+   "published": "2026-12-11T18:49:05Z",
+   "category": "tesla"
+  },
   {
    "title": "Watch Tesla FSD v15 dodge a T-bone crash from a red light runner",
    "url": "https://www.teslarati.com/tesla-fsd-v15-t-bone-intersection-crash-safety/",
@@ -23,6 +67,13 @@
    "source": "Space.com",
    "published": "2026-12-11T14:21:20Z",
    "category": "spacex"
+  },
+  {
+   "title": "Tesla Launches Driverless Cybercab Rides In Miami",
+   "url": "https://insideevs.com/news/818487/tesla-cybercab-robotaxi-miami-launch/",
+   "source": "InsideEVs",
+   "published": "2026-12-11T10:25:46Z",
+   "category": "tesla"
   },
   {
    "title": "The Most Expensive Tesla Model Y Just Got Even More Expensive",
@@ -235,13 +286,6 @@
    "category": "tesla"
   },
   {
-   "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
-   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
-   "source": "NASASpaceflight",
-   "published": "2026-12-08T19:55:38Z",
-   "category": "spacex"
-  },
-  {
    "title": "Tesla Debuts First FSD Simulator and Grok Booth at Store",
    "url": "https://www.notateslaapp.com/news/5153/tesla-debuts-first-fsd-simulator-at-store",
    "source": "Not a Tesla App",
@@ -312,13 +356,6 @@
    "category": "tesla"
   },
   {
-   "title": "Tesla Cybercab’s hidden Starlink feature is coming to riders",
-   "url": "https://www.teslarati.com/tesla-cybercabs-hidden-starlink-feature-is-coming-to-riders/",
-   "source": "Teslarati",
-   "published": "2026-12-08T06:34:52Z",
-   "category": "both"
-  },
-  {
    "title": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall",
    "url": "https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html",
    "source": "CNBC",
@@ -361,13 +398,6 @@
    "category": "tesla"
   },
   {
-   "title": "SpaceX launches 32 internet satellites to orbit — but they aren't Starlinks (video)",
-   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-eutelsat-oneweb-internet-satellites-vandenberg",
-   "source": "Space.com",
-   "published": "2026-12-07T16:10:08Z",
-   "category": "spacex"
-  },
-  {
    "title": "Tesla’s ‘Full Self-Driving’ goes viral in China after launch but for the wrong reasons",
    "url": "https://electrek.co/2026/12/07/tesla-fsd-china-debut-pillars-red-lights-lawyers/",
    "source": "Electrek",
@@ -394,13 +424,6 @@
    "source": "Electrek",
    "published": "2026-12-07T14:27:36Z",
    "category": "both"
-  },
-  {
-   "title": "Pollution and collision risks: Opponents look to overturn approval of 1 million SpaceX data-center satellites",
-   "url": "https://www.space.com/space-exploration/satellites/pollution-and-collision-risks-opponents-look-to-overturn-approval-of-1-million-spacex-data-center-satellites",
-   "source": "Space.com",
-   "published": "2026-12-07T13:00:00Z",
-   "category": "spacex"
   },
   {
    "title": "FSD 15.0.3 Release Notes (Update 2026.38.6.131)",
@@ -470,48 +493,6 @@
    "url": "https://www.notateslaapp.com/news/5136/nhtsa-rejects-petition-to-recall-22-million-tesla-vehicles",
    "source": "Not a Tesla App",
    "published": "2026-12-05T14:21:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla Launches $195 Cybertruck Console Bridge",
-   "url": "https://www.notateslaapp.com/news/5134/tesla-launches-195-cybertruck-console-bridge",
-   "source": "Not a Tesla App",
-   "published": "2026-12-04T23:35:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Musk: AI4 Is Now 10x More Efficient, AI5 Can Wait",
-   "url": "https://www.notateslaapp.com/news/5133/musk-ai4-is-now-10x-more-efficient-ai5-can-wait",
-   "source": "Not a Tesla App",
-   "published": "2026-12-04T22:17:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Musk Hints At CarPlay-Like Phone Projection For Teslas",
-   "url": "https://insideevs.com/news/817848/tesla-carplay-screen-mirroring-feature/",
-   "source": "InsideEVs",
-   "published": "2026-12-04T21:56:45Z",
-   "category": "tesla"
-  },
-  {
-   "title": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral",
-   "url": "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/",
-   "source": "Spaceflight Now",
-   "published": "2026-12-04T21:48:47Z",
-   "category": "spacex"
-  },
-  {
-   "title": "Tesla FSD V14 Finally Starts Rolling Out in China",
-   "url": "https://www.notateslaapp.com/news/5132/tesla-fsd-v14-finally-starts-rolling-out-in-china",
-   "source": "Not a Tesla App",
-   "published": "2026-12-04T20:56:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "2026 Tesla Shareholder Meeting Recap: Optimus, FSD, Cybercab & More",
-   "url": "https://www.notateslaapp.com/news/5131/2026-tesla-shareholder-meeting-recap-optimus-fsd-cybercab-more",
-   "source": "Not a Tesla App",
-   "published": "2026-12-04T20:00:00Z",
    "category": "tesla"
   }
  ]
