@@ -1,10 +1,59 @@
 {
- "generated_at": "2026-12-12T09:25:56Z",
- "count": 70,
+ "generated_at": "2026-12-13T01:31:28Z",
+ "count": 69,
  "errors": [
-  "NASASpaceflight: The read operation timed out"
+  "NASASpaceflight: HTTP Error 403: Forbidden"
  ],
  "stories": [
+  {
+   "title": "First Look at Grok Text Messaging in Tesla's 2026 Holiday Update [VIDEO]",
+   "url": "https://www.notateslaapp.com/news/5185/first-look-at-grok-text-messaging-in-teslas-2026-holiday-update-video",
+   "source": "Not a Tesla App",
+   "published": "2026-12-12T23:06:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "First Look: Holiday Update Lets You Search and Play Music From the Tesla App",
+   "url": "https://www.notateslaapp.com/news/5183/first-look-holiday-update-lets-you-search-and-play-music-from-the-tesla-app",
+   "source": "Not a Tesla App",
+   "published": "2026-12-12T22:32:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "First Look at New Santa Mode in Tesla's 2026 Holiday Update [VIDEO]",
+   "url": "https://www.notateslaapp.com/news/5182/first-look-at-new-santa-mode-in-teslas-2026-holiday-update-video",
+   "source": "Not a Tesla App",
+   "published": "2026-12-12T21:35:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Update 2026.44.25 Release Notes (Holiday Update)",
+   "url": "https://www.notateslaapp.com/software-updates/version/2026.44.25/release-notes",
+   "source": "Not a Tesla App",
+   "published": "2026-12-12T17:30:35Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Elon Musk debunks Tesla-SpaceX merger rumors: ‘Fake news’",
+   "url": "https://www.teslarati.com/elon-musk-debunks-tesla-spacex-merger-rumors-fake-news/",
+   "source": "Teslarati",
+   "published": "2026-12-12T15:50:15Z",
+   "category": "both"
+  },
+  {
+   "title": "Tesla Announces Its Launching FSD in Four South American Countries",
+   "url": "https://www.notateslaapp.com/news/5179/tesla-announces-its-launching-fsd-in-four-south-american-countries",
+   "source": "Not a Tesla App",
+   "published": "2026-12-12T14:59:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Nobody Can Agree On What A Robotaxi Should Look Like",
+   "url": "https://insideevs.com/news/818619/what-should-a-robotaxi-look-like/",
+   "source": "InsideEVs",
+   "published": "2026-12-12T13:30:00Z",
+   "category": "tesla"
+  },
   {
    "title": "Watch Tesla FSD V15 Stop for a Red Light Runner & Prevent an Accident [VIDEO]",
    "url": "https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video",
@@ -62,7 +111,7 @@
    "category": "tesla"
   },
   {
-   "title": "SpaceX launches mysterious US spy satellite to orbit from California",
+   "title": "SpaceX launches mysterious US spy satellite to orbit from California (video)",
    "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-classified-spy-satellite-nrol-53",
    "source": "Space.com",
    "published": "2026-12-11T14:21:20Z",
@@ -300,20 +349,6 @@
    "category": "tesla"
   },
   {
-   "title": "Elon Musk hilariously breaks silence on Tesla-SpaceX merger termination",
-   "url": "https://www.teslarati.com/elon-musk-hilariously-breaks-silence-tesla-spacex-merger-termination/",
-   "source": "Teslarati",
-   "published": "2026-12-08T18:38:37Z",
-   "category": "both"
-  },
-  {
-   "title": "SpaceX Super Intelligence sued by New York Times, claims Grok ‘recites verbatim’",
-   "url": "https://www.teslarati.com/spacex-super-intelligence-sued-new-york-times-claims-grok-recites-verbatim/",
-   "source": "Teslarati",
-   "published": "2026-12-08T18:06:56Z",
-   "category": "spacex"
-  },
-  {
    "title": "Screen Mirroring Is Coming to Teslas: A Look at the Possibilities",
    "url": "https://www.notateslaapp.com/news/5151/screen-mirroring-is-coming-to-teslas-a-look-at-the-possibilities",
    "source": "Not a Tesla App",
@@ -452,48 +487,6 @@
    "source": "Electrek",
    "published": "2026-12-06T17:06:30Z",
    "category": "both"
-  },
-  {
-   "title": "SpaceX launches intelligence-gathering satellites for the NRO",
-   "url": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
-   "source": "Spaceflight Now",
-   "published": "2026-12-05T18:44:12Z",
-   "category": "spacex"
-  },
-  {
-   "title": "Musk Reveals HW3 Bug That Crippled Performance: What’s Next for HW3 FSD Owners?",
-   "url": "https://www.notateslaapp.com/news/5139/musk-reveals-hw3-bug-that-crippled-performance-whats-next-for-hw3-fsd-owners",
-   "source": "Not a Tesla App",
-   "published": "2026-12-05T16:23:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla Raises Model Y L Price & Cybertruck Order Fee",
-   "url": "https://www.notateslaapp.com/news/5137/tesla-raises-model-y-l-price-cybertruck-order-fee",
-   "source": "Not a Tesla App",
-   "published": "2026-12-05T15:23:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla’s Mobile Robovan Diner Is Coming to Superchargers",
-   "url": "https://www.notateslaapp.com/news/5135/teslas-mobile-robovan-diner-is-coming-to-superchargers",
-   "source": "Not a Tesla App",
-   "published": "2026-12-05T15:00:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Port of Oakland gets a new charging depot – and 300 Tesla Semis to go with it",
-   "url": "https://electrek.co/2026/12/05/port-of-oakland-gets-a-new-charging-depot-and-300-tesla-semis-to-go-with-it/",
-   "source": "Electrek",
-   "published": "2026-12-05T14:31:39Z",
-   "category": "tesla"
-  },
-  {
-   "title": "NHTSA Rejects Petition to Recall 2.2 Million Tesla Vehicles",
-   "url": "https://www.notateslaapp.com/news/5136/nhtsa-rejects-petition-to-recall-22-million-tesla-vehicles",
-   "source": "Not a Tesla App",
-   "published": "2026-12-05T14:21:00Z",
-   "category": "tesla"
   }
  ]
 }
