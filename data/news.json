@@ -1,10 +1,36 @@
 {
- "generated_at": "2026-12-13T01:31:28Z",
- "count": 69,
- "errors": [
-  "NASASpaceflight: HTTP Error 403: Forbidden"
- ],
+ "generated_at": "2026-12-13T14:59:04Z",
+ "count": 73,
+ "errors": [],
  "stories": [
+  {
+   "title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
+   "url": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
+   "source": "NASASpaceflight",
+   "published": "2026-12-13T13:23:52Z",
+   "category": "spacex"
+  },
+  {
+   "title": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
+   "url": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/",
+   "source": "Spaceflight Now",
+   "published": "2026-12-13T12:59:40Z",
+   "category": "spacex"
+  },
+  {
+   "title": "Tesla Cybercab held hostage in Miami by a cat, and Elon Musk is laughing",
+   "url": "https://www.teslarati.com/tesla-cybercab-cat-miami-elon-musk/",
+   "source": "Teslarati",
+   "published": "2026-12-13T05:15:40Z",
+   "category": "tesla"
+  },
+  {
+   "title": "First Look at the Tesla App’s New Game Controller Feature and How It Works [VIDEO]",
+   "url": "https://www.notateslaapp.com/news/5187/teslas-holiday-update-turns-your-phone-into-a-game-controller-video",
+   "source": "Not a Tesla App",
+   "published": "2026-12-13T02:27:00Z",
+   "category": "tesla"
+  },
   {
    "title": "First Look at Grok Text Messaging in Tesla's 2026 Holiday Update [VIDEO]",
    "url": "https://www.notateslaapp.com/news/5185/first-look-at-grok-text-messaging-in-teslas-2026-holiday-update-video",
@@ -321,18 +347,18 @@
    "category": "tesla"
   },
   {
-   "title": "Tesla’s latest FSD release will ride-hail you ‘with superhuman safety’: Elon Musk",
-   "url": "https://www.teslarati.com/teslas-latest-fsd-release-will-ride-hail-you-superhuman-safety-elon-musk/",
-   "source": "Teslarati",
-   "published": "2026-12-08T20:18:53Z",
-   "category": "tesla"
-  },
-  {
    "title": "Tesla Weighs Intel as a Backup for AI Chip Production if TERAFAB Runs Late",
    "url": "https://www.notateslaapp.com/news/5154/tesla-weighs-intel-as-a-backup-for-ai-chip-production-if-terafab-runs-late",
    "source": "Not a Tesla App",
    "published": "2026-12-08T20:01:00Z",
    "category": "tesla"
+  },
+  {
+   "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
+   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
+   "source": "NASASpaceflight",
+   "published": "2026-12-08T19:55:38Z",
+   "category": "spacex"
   },
   {
    "title": "Tesla Debuts First FSD Simulator and Grok Booth at Store",
