@@ -1,14 +1,49 @@
 {
- "generated_at": "2026-12-13T14:59:04Z",
- "count": 73,
+ "generated_at": "2026-12-14T05:37:02Z",
+ "count": 75,
  "errors": [],
  "stories": [
+  {
+   "title": "SpaceX launches classified Space Force mission from California (photos)",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-classified-space-force-launch-ussf-321",
+   "source": "Space.com",
+   "published": "2026-12-14T04:25:23Z",
+   "category": "spacex"
+  },
+  {
+   "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
+   "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
+   "source": "Spaceflight Now",
+   "published": "2026-12-14T03:15:41Z",
+   "category": "spacex"
+  },
+  {
+   "title": "SpaceX launches satellites for the Space Force to aid tracking airborne targets",
+   "url": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
+   "source": "Spaceflight Now",
+   "published": "2026-12-14T01:15:02Z",
+   "category": "spacex"
+  },
+  {
+   "title": "FSD V15’s Undocumented Features Tesla Didn’t Tell You About",
+   "url": "https://www.notateslaapp.com/news/5181/tesla-fsd-v15-undocumented-features-you-didn",
+   "source": "Not a Tesla App",
+   "published": "2026-12-13T15:00:00Z",
+   "category": "tesla"
+  },
   {
    "title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
    "url": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
    "source": "NASASpaceflight",
    "published": "2026-12-13T13:23:52Z",
    "category": "spacex"
+  },
+  {
+   "title": "Tesla FSD V15.1.1 With Holiday Update Release Notes (2026.44.25.6)",
+   "url": "https://www.notateslaapp.com/software-updates/version/2026.44.25.6/release-notes",
+   "source": "Not a Tesla App",
+   "published": "2026-12-13T13:15:05Z",
+   "category": "tesla"
   },
   {
    "title": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
@@ -389,13 +424,6 @@
    "category": "tesla"
   },
   {
-   "title": "SpaceX gets fired up for its next Starship launch with full duration upper stage engine test (video)",
-   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-gets-fired-up-for-its-next-starship-launch-with-full-duration-upper-stage-engine-test-video",
-   "source": "Space.com",
-   "published": "2026-12-08T17:00:00Z",
-   "category": "spacex"
-  },
-  {
    "title": "Tesla Loses Another Senior Executive As Battery Production Chief Departs: Report",
    "url": "https://insideevs.com/news/818076/tesla-battery-production-chief-exits/",
    "source": "InsideEVs",
@@ -499,20 +527,6 @@
    "source": "InsideEVs",
    "published": "2026-12-07T08:29:14Z",
    "category": "tesla"
-  },
-  {
-   "title": "FSD 14.3.13 Europe Release Notes (Update 2026.45.3.1)",
-   "url": "https://www.notateslaapp.com/software-updates/version/2026.45.3.1/release-notes",
-   "source": "Not a Tesla App",
-   "published": "2026-12-06T18:40:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla now markets SpaceX’s Starlink to owners with a $99 Mini deal",
-   "url": "https://electrek.co/2026/12/06/tesla-spacex-starlink-mini-owner-offer/",
-   "source": "Electrek",
-   "published": "2026-12-06T17:06:30Z",
-   "category": "both"
   }
  ]
 }
