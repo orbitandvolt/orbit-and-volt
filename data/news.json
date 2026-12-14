@@ -1,10 +1,129 @@
 {
- "generated_at": "2026-12-14T05:37:02Z",
- "count": 75,
+ "generated_at": "2026-12-14T23:25:52Z",
+ "count": 77,
  "errors": [],
  "stories": [
   {
-   "title": "SpaceX launches classified Space Force mission from California (photos)",
+   "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
+   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
+   "source": "NASASpaceflight",
+   "published": "2026-12-14T22:58:33Z",
+   "category": "spacex"
+  },
+  {
+   "title": "First Look: Tesla's New On-Screen Seat, Steering & Mirror Controls [VIDEO]",
+   "url": "https://www.notateslaapp.com/news/5201/first-look-teslas-new-on-screen-seat-steering-mirror-controls-video",
+   "source": "Not a Tesla App",
+   "published": "2026-12-14T22:03:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Tops Consumer Reports' Owner Satisfaction Rankings",
+   "url": "https://www.notateslaapp.com/news/5199/tesla-tops-consumer-reports-owner-satisfaction-rankings",
+   "source": "Not a Tesla App",
+   "published": "2026-12-14T20:56:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "SpaceX fires up Super Heavy, welcomes different Starship booster to Florida for 1st Space Coast launch (video, photos)",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-fires-up-super-heavy-welcomes-different-starship-booster-to-florida-for-1st-space-coast-launch-video-photos",
+   "source": "Space.com",
+   "published": "2026-12-14T20:36:19Z",
+   "category": "spacex"
+  },
+  {
+   "title": "Tesla rolls out 2026 Holiday Update: new FSD features, Christmas theming, Roadster game",
+   "url": "https://www.teslarati.com/tesla-rolls-out-2026-holiday-update-new-fsd-features-christmas-theming-roadster-game/",
+   "source": "Teslarati",
+   "published": "2026-12-14T20:07:17Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Retires Voice Commands, Grok No Longer Requires Premium Connectivity",
+   "url": "https://www.notateslaapp.com/news/5198/tesla-retires-voice-commands-grok-now-opens-with-one-tap",
+   "source": "Not a Tesla App",
+   "published": "2026-12-14T20:05:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla FSD V15.1.1 Reaches Model 3/Y & Cybertruck, Wide Release Soon",
+   "url": "https://www.notateslaapp.com/news/5197/tesla-rolls-out-fsd-v1511-to-model-3y-cybertruck-needs-more-time-for-wide-release",
+   "source": "Not a Tesla App",
+   "published": "2026-12-14T19:19:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "New Features in Tesla FSD V15.1.1: Santa Mode Reality View, Home Garage Parking, Mini Map & More",
+   "url": "https://www.notateslaapp.com/news/5196/new-features-in-tesla-fsd-v1511-santa-mode-reality-view-home-garage-parking-mini-map-more",
+   "source": "Not a Tesla App",
+   "published": "2026-12-14T18:29:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Model Y L now costs $64,000, and you’ll wait until spring for one",
+   "url": "https://electrek.co/2026/12/14/tesla-model-y-l-price-64000-wait-spring-2027/",
+   "source": "Electrek",
+   "published": "2026-12-14T16:20:05Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla App 4.63.5: Play Music Through App, Upload Decals, Game Controller, Unreal Visuals and More",
+   "url": "https://www.notateslaapp.com/tesla-app-updates/version/4.63.5/release-notes",
+   "source": "Not a Tesla App",
+   "published": "2026-12-14T16:14:51Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Elon Musk says when Tesla Full Self-Driving v15.1 will release wide",
+   "url": "https://www.teslarati.com/elon-musk-says-when-tesla-full-self-driving-v15-1-will-release-wide/",
+   "source": "Teslarati",
+   "published": "2026-12-14T14:31:13Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Elon Musk promised Tesla shareholders an AWS. He built it at SpaceX instead",
+   "url": "https://electrek.co/2026/12/14/elon-musk-tesla-aws-dojo-compute-spacex/",
+   "source": "Electrek",
+   "published": "2026-12-14T14:28:52Z",
+   "category": "both"
+  },
+  {
+   "title": "Tesla opens two Robotaxi-only Superchargers in Austin totaling 120 stalls",
+   "url": "https://www.teslarati.com/tesla-opens-two-robotaxi-only-superchargers-austin-totaling-120-stalls/",
+   "source": "Teslarati",
+   "published": "2026-12-14T14:20:09Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Engineer Reveals Clever New Way To Add Winter Range",
+   "url": "https://insideevs.com/news/818767/tesla-manual-preconditioning-extends-range/",
+   "source": "InsideEVs",
+   "published": "2026-12-14T14:14:09Z",
+   "category": "tesla"
+  },
+  {
+   "title": "SpaceX is bringing 1,000 of its Starlink satellites back down to Earth",
+   "url": "https://www.space.com/space-exploration/satellites/spacex-is-bringing-1-000-of-its-starlink-satellites-back-down-to-earth",
+   "source": "Space.com",
+   "published": "2026-12-14T14:00:00Z",
+   "category": "spacex"
+  },
+  {
+   "title": "Tesla Model 3 And Model Y Score Worst In Germany’s Rigorous TÜV Inspection",
+   "url": "https://insideevs.com/news/818715/tuv-report-2027-tesla-bottom-list/",
+   "source": "InsideEVs",
+   "published": "2026-12-14T10:20:12Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Every Tesla owner with AI4 just got big Robotaxi news from Elon Musk",
+   "url": "https://www.teslarati.com/every-tesla-owner-with-ai4-just-got-big-robotaxi-news-from-elon-musk/",
+   "source": "Teslarati",
+   "published": "2026-12-14T06:38:17Z",
+   "category": "tesla"
+  },
+  {
+   "title": "SpaceX launches classified Space Force mission from California (video, photos)",
    "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-classified-space-force-launch-ussf-321",
    "source": "Space.com",
    "published": "2026-12-14T04:25:23Z",
@@ -263,13 +382,6 @@
    "category": "both"
   },
   {
-   "title": "SpaceX just fired its harshest shot yet at AT&T",
-   "url": "https://www.teslarati.com/spacex-just-fired-its-harshest-shot-yet-at-att/",
-   "source": "Teslarati",
-   "published": "2026-12-10T07:22:02Z",
-   "category": "spacex"
-  },
-  {
    "title": "SpaceX launches classified payload for the National Reconnaissance Office",
    "url": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/",
    "source": "Spaceflight Now",
@@ -312,20 +424,6 @@
    "category": "spacex"
   },
   {
-   "title": "Tesla Full Self-Driving v15 with Reality View begins wide U.S. rollout",
-   "url": "https://www.teslarati.com/tesla-full-self-driving-v15-reality-view-begins-wide-u-s-rollout/",
-   "source": "Teslarati",
-   "published": "2026-12-09T18:52:59Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla just got its biggest hint that Full Self-Driving will get its elusive EU approval",
-   "url": "https://www.teslarati.com/tesla-biggest-hint-full-self-driving-get-elusive-eu-approval/",
-   "source": "Teslarati",
-   "published": "2026-12-09T17:57:33Z",
-   "category": "tesla"
-  },
-  {
    "title": "Rivian Introduces Its Tesla Cybercab Competitor: The R2 D2",
    "url": "https://www.notateslaapp.com/news/5163/rivian-introduces-its-tesla-cybercab-competitor-the-r2-d2",
    "source": "Not a Tesla App",
@@ -344,13 +442,6 @@
    "url": "https://www.notateslaapp.com/news/5158/tesla-revamps-tidal-app-with-2026-holiday-update-unlimited-downloads-gapless-playback-and-more",
    "source": "Not a Tesla App",
    "published": "2026-12-09T14:44:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla 2026 Holiday Update adds many new requested features and functions",
-   "url": "https://www.teslarati.com/tesla-2026-holiday-update-adds-many-new-requested-features-functions/",
-   "source": "Teslarati",
-   "published": "2026-12-09T12:28:06Z",
    "category": "tesla"
   },
   {
@@ -450,83 +541,6 @@
    "source": "CNBC",
    "published": "2026-12-07T23:36:15Z",
    "category": "both"
-  },
-  {
-   "title": "Tesla to Launch Robotaxi in Las Vegas and Arizona Soon",
-   "url": "https://www.notateslaapp.com/news/5149/tesla-to-launch-robotaxi-in-las-vegas-and-arizona-soon",
-   "source": "Not a Tesla App",
-   "published": "2026-12-07T19:56:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla Doubles Miami Robotaxi Area, Now Covers Miami Beach",
-   "url": "https://www.notateslaapp.com/news/5148/tesla-doubles-miami-robotaxi-area-now-covers-miami-beach",
-   "source": "Not a Tesla App",
-   "published": "2026-12-07T19:25:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla And SpaceX Aren't Merging After All",
-   "url": "https://insideevs.com/news/817998/tesla-spacex-merger-dead-sec/",
-   "source": "InsideEVs",
-   "published": "2026-12-07T18:56:33Z",
-   "category": "both"
-  },
-  {
-   "title": "Tesla Starts Rolling Out FSD v14.3.13 in Europe",
-   "url": "https://www.notateslaapp.com/news/5147/tesla-starts-rolling-out-fsd-v14313-in-europe",
-   "source": "Not a Tesla App",
-   "published": "2026-12-07T17:46:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla May Build Autonomous Airstream: Franz Says 'Let's Talk'",
-   "url": "https://www.notateslaapp.com/news/5146/tesla-may-build-autonomous-airstream-franz-says-lets-talk",
-   "source": "Not a Tesla App",
-   "published": "2026-12-07T16:15:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla’s ‘Full Self-Driving’ goes viral in China after launch but for the wrong reasons",
-   "url": "https://electrek.co/2026/12/07/tesla-fsd-china-debut-pillars-red-lights-lawyers/",
-   "source": "Electrek",
-   "published": "2026-12-07T16:07:35Z",
-   "category": "tesla"
-  },
-  {
-   "title": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
-   "url": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/",
-   "source": "Spaceflight Now",
-   "published": "2026-12-07T15:08:07Z",
-   "category": "spacex"
-  },
-  {
-   "title": "Tesla and SpaceX Call Off Merger Talks Over Valuation",
-   "url": "https://www.notateslaapp.com/news/5141/tesla-spacex-scrap-merger-talks-after-failing-to-reach-agreement-on-valuation",
-   "source": "Not a Tesla App",
-   "published": "2026-12-07T14:48:00Z",
-   "category": "both"
-  },
-  {
-   "title": "Tesla (TSLA) stock crashes 10% as SpaceX merger talks collapse",
-   "url": "https://electrek.co/2026/12/07/tesla-tsla-stock-crashes-spacex-merger-talks-end/",
-   "source": "Electrek",
-   "published": "2026-12-07T14:27:36Z",
-   "category": "both"
-  },
-  {
-   "title": "FSD 15.0.3 Release Notes (Update 2026.38.6.131)",
-   "url": "https://www.notateslaapp.com/software-updates/version/2026.38.6.13/release-notes",
-   "source": "Not a Tesla App",
-   "published": "2026-12-07T11:50:51Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Half Of All Tesla EVs On The Road Were Made In China",
-   "url": "https://insideevs.com/news/817944/tesla-china-5-million-evs/",
-   "source": "InsideEVs",
-   "published": "2026-12-07T08:29:14Z",
-   "category": "tesla"
   }
  ]
 }
