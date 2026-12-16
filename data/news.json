@@ -1,10 +1,36 @@
 {
- "generated_at": "2026-12-16T07:59:12Z",
- "count": 66,
- "errors": [
-  "Teslarati: HTTP Error 502: Bad Gateway"
- ],
+ "generated_at": "2026-12-16T18:52:26Z",
+ "count": 73,
+ "errors": [],
  "stories": [
+  {
+   "title": "Tesla looks to transition its ride-hailing service into a Robotaxi in California",
+   "url": "https://www.teslarati.com/tesla-looks-transition-ride-hailing-service-into-robotaxi-california/",
+   "source": "Teslarati",
+   "published": "2026-12-16T17:49:08Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla’s 2026 Holiday Update: Requirements for Each Feature",
+   "url": "https://www.notateslaapp.com/news/5203/teslas-2026-holiday-update-feature-by-feature-and-model-by-model",
+   "source": "Not a Tesla App",
+   "published": "2026-12-16T17:19:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla finally has the guts to seek a California driverless testing permit",
+   "url": "https://electrek.co/2026/12/16/tesla-california-driverless-testing-permit/",
+   "source": "Electrek",
+   "published": "2026-12-16T15:59:07Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Cybertruck shields businessman and daughter from rifle attack",
+   "url": "https://www.teslarati.com/tesla-cybertruck-shields-businessman-and-daughter-from-rifle-attack/",
+   "source": "Teslarati",
+   "published": "2026-12-16T07:13:39Z",
+   "category": "tesla"
+  },
   {
    "title": "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force",
    "url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
@@ -62,10 +88,24 @@
    "category": "tesla"
   },
   {
+   "title": "Elon Musk says Tesla ownership is optional, and the board already planned for it",
+   "url": "https://www.teslarati.com/tesla-vehicle-ownership-optional-elon-musk/",
+   "source": "Teslarati",
+   "published": "2026-12-15T16:43:40Z",
+   "category": "tesla"
+  },
+  {
    "title": "Tesla says Autopilot/FSD was engaged in crash that killed a 12-year-old",
    "url": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/",
    "source": "Electrek",
    "published": "2026-12-15T15:10:36Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Assisted Driving wins EU-wide approval, signaling massive expansion",
+   "url": "https://www.teslarati.com/tesla-assisted-driving-wins-eu-epproval-expansion/",
+   "source": "Teslarati",
+   "published": "2026-12-15T15:07:33Z",
    "category": "tesla"
   },
   {
@@ -87,6 +127,13 @@
    "url": "https://insideevs.com/news/818838/tesla-supercharger-private-robotaxi/",
    "source": "InsideEVs",
    "published": "2026-12-15T07:55:34Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Cybertruck just beat every gas truck in a ranking nobody expected",
+   "url": "https://www.teslarati.com/tesla-cybertruck-jd-power-award/",
+   "source": "Teslarati",
+   "published": "2026-12-15T07:12:33Z",
    "category": "tesla"
   },
   {
@@ -125,6 +172,13 @@
    "category": "spacex"
   },
   {
+   "title": "Tesla rolls out 2026 Holiday Update: new FSD features, Christmas theming, Roadster game",
+   "url": "https://www.teslarati.com/tesla-rolls-out-2026-holiday-update-new-fsd-features-christmas-theming-roadster-game/",
+   "source": "Teslarati",
+   "published": "2026-12-14T20:07:17Z",
+   "category": "tesla"
+  },
+  {
    "title": "Tesla Retires Voice Commands, Grok No Longer Requires Premium Connectivity",
    "url": "https://www.notateslaapp.com/news/5198/tesla-retires-voice-commands-grok-now-opens-with-one-tap",
    "source": "Not a Tesla App",
@@ -160,11 +214,25 @@
    "category": "tesla"
   },
   {
+   "title": "Elon Musk says when Tesla Full Self-Driving v15.1 will release wide",
+   "url": "https://www.teslarati.com/elon-musk-says-when-tesla-full-self-driving-v15-1-will-release-wide/",
+   "source": "Teslarati",
+   "published": "2026-12-14T14:31:13Z",
+   "category": "tesla"
+  },
+  {
    "title": "Elon Musk promised Tesla shareholders an AWS. He built it at SpaceX instead",
    "url": "https://electrek.co/2026/12/14/elon-musk-tesla-aws-dojo-compute-spacex/",
    "source": "Electrek",
    "published": "2026-12-14T14:28:52Z",
    "category": "both"
+  },
+  {
+   "title": "Tesla opens two Robotaxi-only Superchargers in Austin totaling 120 stalls",
+   "url": "https://www.teslarati.com/tesla-opens-two-robotaxi-only-superchargers-austin-totaling-120-stalls/",
+   "source": "Teslarati",
+   "published": "2026-12-14T14:20:09Z",
+   "category": "tesla"
   },
   {
    "title": "Tesla Engineer Reveals Clever New Way To Add Winter Range",
@@ -185,6 +253,13 @@
    "url": "https://insideevs.com/news/818715/tuv-report-2027-tesla-bottom-list/",
    "source": "InsideEVs",
    "published": "2026-12-14T10:20:12Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Every Tesla owner with AI4 just got big Robotaxi news from Elon Musk",
+   "url": "https://www.teslarati.com/every-tesla-owner-with-ai4-just-got-big-robotaxi-news-from-elon-musk/",
+   "source": "Teslarati",
+   "published": "2026-12-14T06:38:17Z",
    "category": "tesla"
   },
   {
@@ -370,13 +445,6 @@
    "category": "tesla"
   },
   {
-   "title": "10,000 Starship launches per year? Audacious cadence won't affect air travel, SpaceX says",
-   "url": "https://www.space.com/space-exploration/launches-spacecraft/10-000-starship-launches-per-year-audacious-cadence-wont-affect-air-travel-spacex-says",
-   "source": "Space.com",
-   "published": "2026-12-10T21:46:26Z",
-   "category": "spacex"
-  },
-  {
    "title": "Tesla Engineer: New Battery Preconditioning Feature Can Be Used As a Range Extender",
    "url": "https://www.notateslaapp.com/news/5170/tesla-engineer-new-battery-preconditioning-feature-can-be-used-as-a-range-extender",
    "source": "Not a Tesla App",
@@ -444,27 +512,6 @@
    "url": "https://www.notateslaapp.com/news/5165/rivian-autonomy-ai-day-2026-recap-point-to-point-self-driving-d2-robotaxis-claude-more",
    "source": "Not a Tesla App",
    "published": "2026-12-09T20:34:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Rivian Introduces Its Tesla Cybercab Competitor: The R2 D2",
-   "url": "https://www.notateslaapp.com/news/5163/rivian-introduces-its-tesla-cybercab-competitor-the-r2-d2",
-   "source": "Not a Tesla App",
-   "published": "2026-12-09T17:28:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla is installing 372 Megapacks in a 1.4 GWh Dutch grid battery",
-   "url": "https://electrek.co/2026/12/09/tesla-megapack-netherlands-mufasa-1-4-gwh-battery/",
-   "source": "Electrek",
-   "published": "2026-12-09T15:35:20Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla Revamps TIDAL App With 2026 Holiday Update: Unlimited Downloads, Gapless Playback and More",
-   "url": "https://www.notateslaapp.com/news/5158/tesla-revamps-tidal-app-with-2026-holiday-update-unlimited-downloads-gapless-playback-and-more",
-   "source": "Not a Tesla App",
-   "published": "2026-12-09T14:44:00Z",
    "category": "tesla"
   }
  ]
