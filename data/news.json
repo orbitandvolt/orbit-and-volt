@@ -1,20 +1,64 @@
 {
- "generated_at": "2026-12-15T17:00:13Z",
- "count": 77,
- "errors": [],
+ "generated_at": "2026-12-16T07:59:12Z",
+ "count": 66,
+ "errors": [
+  "Teslarati: HTTP Error 502: Bad Gateway"
+ ],
  "stories": [
   {
-   "title": "Elon Musk says Tesla ownership is optional, and the board already planned for it",
-   "url": "https://www.teslarati.com/tesla-vehicle-ownership-optional-elon-musk/",
-   "source": "Teslarati",
-   "published": "2026-12-15T16:43:40Z",
+   "title": "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force",
+   "url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
+   "source": "Spaceflight Now",
+   "published": "2026-12-16T00:39:49Z",
+   "category": "spacex"
+  },
+  {
+   "title": "Everything New with Grok in Tesla's Holiday Update: New Voices, No Wake Word on Intel, Premium Connectivity Not Required",
+   "url": "https://www.notateslaapp.com/news/5208/everything-new-with-grok-in-teslas-holiday-update-more-voices-works-without-premium-connectivity-more",
+   "source": "Not a Tesla App",
+   "published": "2026-12-15T23:57:00Z",
    "category": "tesla"
   },
   {
-   "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
+   "title": "Tesla’s Santa Mode Now Greets People Who Walk Up to Your Car",
+   "url": "https://www.notateslaapp.com/news/5207/teslas-santa-mode-now-greets-people-who-walk-up-to-your-car",
+   "source": "Not a Tesla App",
+   "published": "2026-12-15T22:44:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Musk: Tesla FSD Approval in the U.K. ‘Probably’ Coming by March 2027",
+   "url": "https://www.notateslaapp.com/news/5206/musk-tesla-fsd-approval-in-the-uk-probably-coming-by-march-2027",
+   "source": "Not a Tesla App",
+   "published": "2026-12-15T21:42:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla gets EU approval for assisted driving system",
    "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
    "source": "CNBC",
-   "published": "2026-12-15T16:37:59Z",
+   "published": "2026-12-15T21:10:18Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Brings Halloween Mode and Tron Mode to FSD V15's Reality View",
+   "url": "https://www.notateslaapp.com/news/5205/tesla-brings-halloween-mode-and-tron-mode-to-fsd-v15s-reality-view",
+   "source": "Not a Tesla App",
+   "published": "2026-12-15T20:35:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla FSD Approved Across the EU, Rollout Starts in January",
+   "url": "https://www.notateslaapp.com/news/5204/tesla-fsd-approved-across-the-eu-rollout-starts-in-january",
+   "source": "Not a Tesla App",
+   "published": "2026-12-15T18:35:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla’s Full-Self Driving (Supervised) System Wins Approval In The European Union",
+   "url": "https://insideevs.com/news/818943/tesla-fsd-approved-in-eu/",
+   "source": "InsideEVs",
+   "published": "2026-12-15T17:13:30Z",
    "category": "tesla"
   },
   {
@@ -22,13 +66,6 @@
    "url": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/",
    "source": "Electrek",
    "published": "2026-12-15T15:10:36Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla Assisted Driving wins EU-wide approval, signaling massive expansion",
-   "url": "https://www.teslarati.com/tesla-assisted-driving-wins-eu-epproval-expansion/",
-   "source": "Teslarati",
-   "published": "2026-12-15T15:07:33Z",
    "category": "tesla"
   },
   {
@@ -53,10 +90,10 @@
    "category": "tesla"
   },
   {
-   "title": "Tesla Cybertruck just beat every gas truck in a ranking nobody expected",
-   "url": "https://www.teslarati.com/tesla-cybertruck-jd-power-award/",
-   "source": "Teslarati",
-   "published": "2026-12-15T07:12:33Z",
+   "title": "Tesla FSD V15.1.2 With Holiday Update Release Notes (2026.44.25.7)",
+   "url": "https://www.notateslaapp.com/software-updates/version/2026.44.25.7/release-notes",
+   "source": "Not a Tesla App",
+   "published": "2026-12-15T00:17:58Z",
    "category": "tesla"
   },
   {
@@ -86,13 +123,6 @@
    "source": "Space.com",
    "published": "2026-12-14T20:36:19Z",
    "category": "spacex"
-  },
-  {
-   "title": "Tesla rolls out 2026 Holiday Update: new FSD features, Christmas theming, Roadster game",
-   "url": "https://www.teslarati.com/tesla-rolls-out-2026-holiday-update-new-fsd-features-christmas-theming-roadster-game/",
-   "source": "Teslarati",
-   "published": "2026-12-14T20:07:17Z",
-   "category": "tesla"
   },
   {
    "title": "Tesla Retires Voice Commands, Grok No Longer Requires Premium Connectivity",
@@ -130,25 +160,11 @@
    "category": "tesla"
   },
   {
-   "title": "Elon Musk says when Tesla Full Self-Driving v15.1 will release wide",
-   "url": "https://www.teslarati.com/elon-musk-says-when-tesla-full-self-driving-v15-1-will-release-wide/",
-   "source": "Teslarati",
-   "published": "2026-12-14T14:31:13Z",
-   "category": "tesla"
-  },
-  {
    "title": "Elon Musk promised Tesla shareholders an AWS. He built it at SpaceX instead",
    "url": "https://electrek.co/2026/12/14/elon-musk-tesla-aws-dojo-compute-spacex/",
    "source": "Electrek",
    "published": "2026-12-14T14:28:52Z",
    "category": "both"
-  },
-  {
-   "title": "Tesla opens two Robotaxi-only Superchargers in Austin totaling 120 stalls",
-   "url": "https://www.teslarati.com/tesla-opens-two-robotaxi-only-superchargers-austin-totaling-120-stalls/",
-   "source": "Teslarati",
-   "published": "2026-12-14T14:20:09Z",
-   "category": "tesla"
   },
   {
    "title": "Tesla Engineer Reveals Clever New Way To Add Winter Range",
@@ -169,13 +185,6 @@
    "url": "https://insideevs.com/news/818715/tuv-report-2027-tesla-bottom-list/",
    "source": "InsideEVs",
    "published": "2026-12-14T10:20:12Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Every Tesla owner with AI4 just got big Robotaxi news from Elon Musk",
-   "url": "https://www.teslarati.com/every-tesla-owner-with-ai4-just-got-big-robotaxi-news-from-elon-musk/",
-   "source": "Teslarati",
-   "published": "2026-12-14T06:38:17Z",
    "category": "tesla"
   },
   {
@@ -228,13 +237,6 @@
    "category": "spacex"
   },
   {
-   "title": "Tesla Cybercab held hostage in Miami by a cat, and Elon Musk is laughing",
-   "url": "https://www.teslarati.com/tesla-cybercab-cat-miami-elon-musk/",
-   "source": "Teslarati",
-   "published": "2026-12-13T05:15:40Z",
-   "category": "tesla"
-  },
-  {
    "title": "First Look at the Tesla App’s New Game Controller Feature and How It Works [VIDEO]",
    "url": "https://www.notateslaapp.com/news/5187/teslas-holiday-update-turns-your-phone-into-a-game-controller-video",
    "source": "Not a Tesla App",
@@ -268,13 +270,6 @@
    "source": "Not a Tesla App",
    "published": "2026-12-12T17:30:35Z",
    "category": "tesla"
-  },
-  {
-   "title": "Elon Musk debunks Tesla-SpaceX merger rumors: ‘Fake news’",
-   "url": "https://www.teslarati.com/elon-musk-debunks-tesla-spacex-merger-rumors-fake-news/",
-   "source": "Teslarati",
-   "published": "2026-12-12T15:50:15Z",
-   "category": "both"
   },
   {
    "title": "Tesla Announces Its Launching FSD in Four South American Countries",
@@ -470,76 +465,6 @@
    "url": "https://www.notateslaapp.com/news/5158/tesla-revamps-tidal-app-with-2026-holiday-update-unlimited-downloads-gapless-playback-and-more",
    "source": "Not a Tesla App",
    "published": "2026-12-09T14:44:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla’s 4680 battery chief exits as cells hold back vehicle production",
-   "url": "https://electrek.co/2026/12/08/tesla-4680-battery-chief-bonne-eggleston-leaves/",
-   "source": "Electrek",
-   "published": "2026-12-09T00:34:13Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla Announces 2026 Holiday Update: FSD V15, Grok on Intel, Car Decals & More",
-   "url": "https://www.notateslaapp.com/news/5156/tesla-announces-2026-holiday-update-fsd-v15-grok-on-intel-car-decals-more",
-   "source": "Not a Tesla App",
-   "published": "2026-12-08T21:30:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla’s 2026 Holiday Update bundles FSD v15, Grok for older Model 3/Y",
-   "url": "https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel/",
-   "source": "Electrek",
-   "published": "2026-12-08T21:07:06Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla Diner Is Getting a 15-Foot Neon Sign",
-   "url": "https://www.notateslaapp.com/news/5155/tesla-diner-is-getting-a-15-foot-neon-sign",
-   "source": "Not a Tesla App",
-   "published": "2026-12-08T20:29:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla Weighs Intel as a Backup for AI Chip Production if TERAFAB Runs Late",
-   "url": "https://www.notateslaapp.com/news/5154/tesla-weighs-intel-as-a-backup-for-ai-chip-production-if-terafab-runs-late",
-   "source": "Not a Tesla App",
-   "published": "2026-12-08T20:01:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
-   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
-   "source": "NASASpaceflight",
-   "published": "2026-12-08T19:55:38Z",
-   "category": "spacex"
-  },
-  {
-   "title": "Tesla Debuts First FSD Simulator and Grok Booth at Store",
-   "url": "https://www.notateslaapp.com/news/5153/tesla-debuts-first-fsd-simulator-at-store",
-   "source": "Not a Tesla App",
-   "published": "2026-12-08T19:12:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "The EV Price Revolution Is Coming Sooner Than You Think: Study",
-   "url": "https://insideevs.com/news/818100/ev-purchase-price-parity/",
-   "source": "InsideEVs",
-   "published": "2026-12-08T18:58:33Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Screen Mirroring Is Coming to Teslas: A Look at the Possibilities",
-   "url": "https://www.notateslaapp.com/news/5151/screen-mirroring-is-coming-to-teslas-a-look-at-the-possibilities",
-   "source": "Not a Tesla App",
-   "published": "2026-12-08T17:40:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla Teases 2026 Holiday Update and New Santa Mode",
-   "url": "https://www.notateslaapp.com/news/5150/tesla-teases-its-2026-holiday-update-and-we-could-see-the-feature-list-this-week",
-   "source": "Not a Tesla App",
-   "published": "2026-12-08T17:39:00Z",
    "category": "tesla"
   }
  ]

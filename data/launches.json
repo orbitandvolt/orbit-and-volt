@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T17:00:13Z",
+ "generated_at": "2026-12-16T07:59:12Z",
  "source": "Launch Library 2 (The Space Devs)",
  "launches": [
   {
@@ -37,8 +37,8 @@
    "mission": "Starlink Group 31-3 (Starship Flight 16)",
    "net": "2026-12-20T21:00:00Z",
    "precision": "MIN",
-   "status": "TBC",
-   "status_name": "To Be Confirmed",
+   "status": "Go",
+   "status_name": "Go for Launch",
    "pad": "Orbital Launch Pad 2",
    "location": "SpaceX Starbase, TX, USA"
   },
