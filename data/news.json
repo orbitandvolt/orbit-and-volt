@@ -1,8 +1,15 @@
 {
- "generated_at": "2026-12-17T07:08:48Z",
+ "generated_at": "2026-12-17T14:35:08Z",
  "count": 73,
  "errors": [],
  "stories": [
+  {
+   "title": "Tesla Applies for Driverless Robotaxi Testing Permit in California",
+   "url": "https://www.notateslaapp.com/news/5210/tesla-applies-for-driverless-robotaxi-testing-permit-in-california",
+   "source": "Not a Tesla App",
+   "published": "2026-12-17T14:00:00Z",
+   "category": "tesla"
+  },
   {
    "title": "Millions of kids could own SpaceX stock by Christmas, Musk hints",
    "url": "https://www.teslarati.com/spacex-shares-trump-accounts-kids/",
@@ -11,7 +18,7 @@
    "category": "spacex"
   },
   {
-   "title": "SpaceX launches classified mission to orbit for the U.S. Space Force (photos)",
+   "title": "SpaceX launches classified mission to orbit for the U.S. Space Force (video, photos)",
    "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-space-force-classified-ussf-491-mission",
    "source": "Space.com",
    "published": "2026-12-17T06:38:48Z",
@@ -81,7 +88,7 @@
    "category": "tesla"
   },
   {
-   "title": "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force",
+   "title": "SpaceX Falcon launches data satellites for the U.S. Space Force",
    "url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
    "source": "Spaceflight Now",
    "published": "2026-12-16T00:39:49Z",
@@ -436,13 +443,6 @@
    "source": "Not a Tesla App",
    "published": "2026-12-11T15:43:00Z",
    "category": "tesla"
-  },
-  {
-   "title": "SpaceX launches mysterious US spy satellite to orbit from California (video)",
-   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-classified-spy-satellite-nrol-53",
-   "source": "Space.com",
-   "published": "2026-12-11T14:21:20Z",
-   "category": "spacex"
   },
   {
    "title": "Tesla Launches Driverless Cybercab Rides In Miami",
