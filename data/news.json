@@ -1,8 +1,29 @@
 {
- "generated_at": "2026-12-17T00:53:01Z",
- "count": 70,
+ "generated_at": "2026-12-17T07:08:48Z",
+ "count": 73,
  "errors": [],
  "stories": [
+  {
+   "title": "Millions of kids could own SpaceX stock by Christmas, Musk hints",
+   "url": "https://www.teslarati.com/spacex-shares-trump-accounts-kids/",
+   "source": "Teslarati",
+   "published": "2026-12-17T07:06:39Z",
+   "category": "spacex"
+  },
+  {
+   "title": "SpaceX launches classified mission to orbit for the U.S. Space Force (photos)",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-space-force-classified-ussf-491-mission",
+   "source": "Space.com",
+   "published": "2026-12-17T06:38:48Z",
+   "category": "spacex"
+  },
+  {
+   "title": "Musk: Tesla to Make FSD Trials Start on the Latest Version",
+   "url": "https://www.notateslaapp.com/news/5209/musk-tesla-to-make-fsd-trials-start-on-the-latest-version",
+   "source": "Not a Tesla App",
+   "published": "2026-12-17T04:10:00Z",
+   "category": "tesla"
+  },
   {
    "title": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
    "url": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html",
@@ -11,10 +32,24 @@
    "category": "tesla"
   },
   {
+   "title": "Tesla Made It Even Easier To Talk To Grok In The Car",
+   "url": "https://insideevs.com/news/819087/tesla-intel-grok-holiday-update/",
+   "source": "InsideEVs",
+   "published": "2026-12-16T19:58:29Z",
+   "category": "tesla"
+  },
+  {
    "title": "Tesla’s latest Full Self-Driving update is proof the company is nearing unsupervised",
    "url": "https://www.teslarati.com/tesla-full-self-driving-v15-1-2-unsupervised-within-reach/",
    "source": "Teslarati",
    "published": "2026-12-16T19:39:04Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Wants To Bring The Robotaxi Fight To Waymo's Home Turf",
+   "url": "https://insideevs.com/news/819105/tesla-robotaxi-california-driverless-permit/",
+   "source": "InsideEVs",
+   "published": "2026-12-16T18:58:31Z",
    "category": "tesla"
   },
   {
@@ -240,13 +275,6 @@
    "source": "Electrek",
    "published": "2026-12-14T14:28:52Z",
    "category": "both"
-  },
-  {
-   "title": "Tesla opens two Robotaxi-only Superchargers in Austin totaling 120 stalls",
-   "url": "https://www.teslarati.com/tesla-opens-two-robotaxi-only-superchargers-austin-totaling-120-stalls/",
-   "source": "Teslarati",
-   "published": "2026-12-14T14:20:09Z",
-   "category": "tesla"
   },
   {
    "title": "Tesla Engineer Reveals Clever New Way To Add Winter Range",
@@ -485,13 +513,6 @@
    "source": "Electrek",
    "published": "2026-12-10T14:43:33Z",
    "category": "both"
-  },
-  {
-   "title": "SpaceX launches classified payload for the National Reconnaissance Office",
-   "url": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/",
-   "source": "Spaceflight Now",
-   "published": "2026-12-10T02:03:43Z",
-   "category": "spacex"
   }
  ]
 }

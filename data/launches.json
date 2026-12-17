@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-17T00:53:01Z",
+ "generated_at": "2026-12-17T07:08:48Z",
  "source": "Launch Library 2 (The Space Devs)",
  "launches": [
   {
    "name": "Falcon 9 Block 5 | USSF-491",
    "mission": "USSF-491",
-   "net": "2026-12-17T04:16:56Z",
+   "net": "2026-12-17T06:19:16Z",
    "precision": "SEC",
-   "status": "Go",
-   "status_name": "Go for Launch",
+   "status": "In Flight",
+   "status_name": "Launch in Flight",
    "pad": "Space Launch Complex 4E",
    "location": "Vandenberg SFB, CA, USA"
   },
