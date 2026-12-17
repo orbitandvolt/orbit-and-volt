@@ -1,8 +1,22 @@
 {
- "generated_at": "2026-12-16T18:52:26Z",
- "count": 73,
+ "generated_at": "2026-12-17T00:53:01Z",
+ "count": 70,
  "errors": [],
  "stories": [
+  {
+   "title": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
+   "url": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html",
+   "source": "CNBC",
+   "published": "2026-12-16T22:45:46Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla’s latest Full Self-Driving update is proof the company is nearing unsupervised",
+   "url": "https://www.teslarati.com/tesla-full-self-driving-v15-1-2-unsupervised-within-reach/",
+   "source": "Teslarati",
+   "published": "2026-12-16T19:39:04Z",
+   "category": "tesla"
+  },
   {
    "title": "Tesla looks to transition its ride-hailing service into a Robotaxi in California",
    "url": "https://www.teslarati.com/tesla-looks-transition-ride-hailing-service-into-robotaxi-california/",
@@ -256,13 +270,6 @@
    "category": "tesla"
   },
   {
-   "title": "Every Tesla owner with AI4 just got big Robotaxi news from Elon Musk",
-   "url": "https://www.teslarati.com/every-tesla-owner-with-ai4-just-got-big-robotaxi-news-from-elon-musk/",
-   "source": "Teslarati",
-   "published": "2026-12-14T06:38:17Z",
-   "category": "tesla"
-  },
-  {
    "title": "SpaceX launches classified Space Force mission from California (video, photos)",
    "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-classified-space-force-launch-ussf-321",
    "source": "Space.com",
@@ -485,34 +492,6 @@
    "source": "Spaceflight Now",
    "published": "2026-12-10T02:03:43Z",
    "category": "spacex"
-  },
-  {
-   "title": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
-   "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
-   "source": "CNBC",
-   "published": "2026-12-09T22:35:23Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla’s 2026 Holiday Update Adds Live Scores & New Layout to SiriusXM",
-   "url": "https://www.notateslaapp.com/news/5167/teslas-2026-holiday-update-adds-live-scores-to-siriusxm",
-   "source": "Not a Tesla App",
-   "published": "2026-12-09T22:22:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla Starts Rolling Out FSD V15.1 to Employees, Supporting Model 3 and Cybertruck [VIDEO]",
-   "url": "https://www.notateslaapp.com/news/5166/tesla-starts-rolling-out-fsd-v151-to-employees-adds-support-for-other-models",
-   "source": "Not a Tesla App",
-   "published": "2026-12-09T21:33:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Rivian Takes on Tesla FSD With New Point to Point Feature: Rivian's Autonomy Day 2026 Recap",
-   "url": "https://www.notateslaapp.com/news/5165/rivian-autonomy-ai-day-2026-recap-point-to-point-self-driving-d2-robotaxis-claude-more",
-   "source": "Not a Tesla App",
-   "published": "2026-12-09T20:34:00Z",
-   "category": "tesla"
   }
  ]
 }
