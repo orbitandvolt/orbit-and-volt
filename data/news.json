@@ -1,8 +1,15 @@
 {
- "generated_at": "2026-12-17T23:01:42Z",
+ "generated_at": "2026-12-18T02:08:30Z",
  "count": 73,
  "errors": [],
  "stories": [
+  {
+   "title": "Jim Cramer: Steer clear of these two rideshare stocks as robotaxi competition heats up",
+   "url": "https://www.cnbc.com/2026/12/17/cramer-avoid-these-two-rideshare-stocks-amid-robotaxi-competition.html",
+   "source": "CNBC",
+   "published": "2026-12-17T23:38:41Z",
+   "category": "tesla"
+  },
   {
    "title": "Tesla claims zero Robotaxi injuries, but Waymo’s rules would count two",
    "url": "https://electrek.co/2026/12/17/tesla-robotaxi-zero-injuries-waymo-safety-data/",
@@ -505,13 +512,6 @@
    "url": "https://insideevs.com/news/818469/tesla-fsd-compilation-video-europe/",
    "source": "InsideEVs",
    "published": "2026-12-11T09:26:42Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla Updates App: Adds New Interactive Unreal Visualizations",
-   "url": "https://www.notateslaapp.com/news/5172/tesla-adds-unreal-engine-visuals-to-tesla-app",
-   "source": "Not a Tesla App",
-   "published": "2026-12-10T23:18:00Z",
    "category": "tesla"
   }
  ]
