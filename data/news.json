@@ -1,8 +1,22 @@
 {
- "generated_at": "2026-12-18T02:08:30Z",
+ "generated_at": "2026-12-18T08:42:39Z",
  "count": 73,
  "errors": [],
  "stories": [
+  {
+   "title": "Tesla Santa Mode gets a snowy makeover in FSD v15",
+   "url": "https://www.teslarati.com/tesla-santa-mode-v15-1-3/",
+   "source": "Teslarati",
+   "published": "2026-12-18T07:00:21Z",
+   "category": "tesla"
+  },
+  {
+   "title": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
+   "url": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/",
+   "source": "Spaceflight Now",
+   "published": "2026-12-18T02:17:01Z",
+   "category": "spacex"
+  },
   {
    "title": "Jim Cramer: Steer clear of these two rideshare stocks as robotaxi competition heats up",
    "url": "https://www.cnbc.com/2026/12/17/cramer-avoid-these-two-rideshare-stocks-amid-robotaxi-competition.html",
@@ -214,24 +228,10 @@
    "category": "tesla"
   },
   {
-   "title": "Elon Musk says Tesla ownership is optional, and the board already planned for it",
-   "url": "https://www.teslarati.com/tesla-vehicle-ownership-optional-elon-musk/",
-   "source": "Teslarati",
-   "published": "2026-12-15T16:43:40Z",
-   "category": "tesla"
-  },
-  {
    "title": "Tesla says Autopilot/FSD was engaged in crash that killed a 12-year-old",
    "url": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/",
    "source": "Electrek",
    "published": "2026-12-15T15:10:36Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla Assisted Driving wins EU-wide approval, signaling massive expansion",
-   "url": "https://www.teslarati.com/tesla-assisted-driving-wins-eu-epproval-expansion/",
-   "source": "Teslarati",
-   "published": "2026-12-15T15:07:33Z",
    "category": "tesla"
   },
   {

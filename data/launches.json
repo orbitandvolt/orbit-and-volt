@@ -1,17 +1,7 @@
 {
- "generated_at": "2026-12-18T02:08:30Z",
+ "generated_at": "2026-12-18T08:42:39Z",
  "source": "Launch Library 2 (The Space Devs)",
  "launches": [
-  {
-   "name": "Falcon 9 Block 5 | USSF-491",
-   "mission": "USSF-491",
-   "net": "2026-12-17T06:19:16Z",
-   "precision": "SEC",
-   "status": "Success",
-   "status_name": "Launch Successful",
-   "pad": "Space Launch Complex 4E",
-   "location": "Vandenberg SFB, CA, USA"
-  },
   {
    "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
    "mission": "Amazon Leo (LF-04)",
@@ -117,6 +107,16 @@
    "mission": "USSF-31",
    "net": "2026-12-31T00:00:00Z",
    "precision": "Y",
+   "status": "TBD",
+   "status_name": "To Be Determined",
+   "pad": "Unknown Pad",
+   "location": "Cape Canaveral SFS, FL, USA"
+  },
+  {
+   "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
+   "mission": "Amazon Leo (LF-05)",
+   "net": "2027-01-31T00:00:00Z",
+   "precision": "M",
    "status": "TBD",
    "status_name": "To Be Determined",
    "pad": "Unknown Pad",
