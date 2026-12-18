@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T08:42:39Z",
+ "generated_at": "2026-12-18T15:42:30Z",
  "source": "Launch Library 2 (The Space Devs)",
  "launches": [
   {
@@ -43,74 +43,24 @@
    "location": "Vandenberg SFB, CA, USA"
   },
   {
-   "name": "Falcon 9 Block 5 | Globalstar 2-R Mission 2 (x 9)",
-   "mission": "Globalstar 2-R Mission 2 (x 9)",
-   "net": "2026-12-31T00:00:00Z",
-   "precision": "M",
-   "status": "TBD",
-   "status_name": "To Be Determined",
-   "pad": "Space Launch Complex 40",
-   "location": "Cape Canaveral SFS, FL, USA"
-  },
-  {
-   "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer A",
-   "mission": "SDA Tranche 1 Tracking Layer A",
-   "net": "2026-12-31T00:00:00Z",
-   "precision": "Q4",
-   "status": "TBD",
-   "status_name": "To Be Determined",
+   "name": "Falcon 9 Block 5 | USSF-xxx (\"R-9\")",
+   "mission": "USSF-xxx (\"R-9\")",
+   "net": "2026-12-28T01:48:00Z",
+   "precision": "MIN",
+   "status": "TBC",
+   "status_name": "To Be Confirmed",
    "pad": "Space Launch Complex 4E",
    "location": "Vandenberg SFB, CA, USA"
   },
   {
-   "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer C",
-   "mission": "SDA Tranche 1 Tracking Layer C",
-   "net": "2026-12-31T00:00:00Z",
-   "precision": "Q4",
-   "status": "TBD",
-   "status_name": "To Be Determined",
+   "name": "Falcon 9 Block 5 | NROL-195",
+   "mission": "NROL-195",
+   "net": "2027-01-03T08:50:00Z",
+   "precision": "MIN",
+   "status": "TBC",
+   "status_name": "To Be Confirmed",
    "pad": "Space Launch Complex 4E",
    "location": "Vandenberg SFB, CA, USA"
-  },
-  {
-   "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer D",
-   "mission": "SDA Tranche 1 Tracking Layer D",
-   "net": "2026-12-31T00:00:00Z",
-   "precision": "Q4",
-   "status": "TBD",
-   "status_name": "To Be Determined",
-   "pad": "Space Launch Complex 4E",
-   "location": "Vandenberg SFB, CA, USA"
-  },
-  {
-   "name": "Falcon 9 Block 5 | SDA Tranche 1 Transport Layer D",
-   "mission": "SDA Tranche 1 Transport Layer D",
-   "net": "2026-12-31T00:00:00Z",
-   "precision": "Q4",
-   "status": "TBD",
-   "status_name": "To Be Determined",
-   "pad": "Space Launch Complex 4E",
-   "location": "Vandenberg SFB, CA, USA"
-  },
-  {
-   "name": "Falcon 9 Block 5 | SDA Tranche 1 Transport Layer F",
-   "mission": "SDA Tranche 1 Transport Layer F",
-   "net": "2026-12-31T00:00:00Z",
-   "precision": "Q4",
-   "status": "TBD",
-   "status_name": "To Be Determined",
-   "pad": "Space Launch Complex 4E",
-   "location": "Vandenberg SFB, CA, USA"
-  },
-  {
-   "name": "Falcon 9 Block 5 | USSF-31",
-   "mission": "USSF-31",
-   "net": "2026-12-31T00:00:00Z",
-   "precision": "Y",
-   "status": "TBD",
-   "status_name": "To Be Determined",
-   "pad": "Unknown Pad",
-   "location": "Cape Canaveral SFS, FL, USA"
   },
   {
    "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
@@ -121,6 +71,56 @@
    "status_name": "To Be Determined",
    "pad": "Unknown Pad",
    "location": "Cape Canaveral SFS, FL, USA"
+  },
+  {
+   "name": "Falcon 9 Block 5 | Axiom Space Mission 5",
+   "mission": "Axiom Space Mission 5",
+   "net": "2027-01-31T00:00:00Z",
+   "precision": "M",
+   "status": "TBD",
+   "status_name": "To Be Determined",
+   "pad": "Space Launch Complex 40",
+   "location": "Cape Canaveral SFS, FL, USA"
+  },
+  {
+   "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer C",
+   "mission": "SDA Tranche 2 Transport Layer C",
+   "net": "2027-01-31T00:00:00Z",
+   "precision": "M",
+   "status": "TBD",
+   "status_name": "To Be Determined",
+   "pad": "Unknown Pad",
+   "location": "Cape Canaveral SFS, FL, USA"
+  },
+  {
+   "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer F",
+   "mission": "SDA Tranche 2 Transport Layer F",
+   "net": "2027-01-31T00:00:00Z",
+   "precision": "M",
+   "status": "TBD",
+   "status_name": "To Be Determined",
+   "pad": "Space Launch Complex 4E",
+   "location": "Vandenberg SFB, CA, USA"
+  },
+  {
+   "name": "Falcon Heavy | Griffin Mission One",
+   "mission": "Griffin Mission One",
+   "net": "2027-01-31T00:00:00Z",
+   "precision": "M",
+   "status": "TBD",
+   "status_name": "To Be Determined",
+   "pad": "Launch Complex 39A",
+   "location": "Kennedy Space Center, FL, USA"
+  },
+  {
+   "name": "Starship | Starlink Group 30-1 (Starship Flight 17)",
+   "mission": "Starlink Group 30-1 (Starship Flight 17)",
+   "net": "2027-01-31T00:00:00Z",
+   "precision": "M",
+   "status": "TBD",
+   "status_name": "To Be Determined",
+   "pad": "Launch Complex 39A Starship Pad",
+   "location": "Kennedy Space Center, FL, USA"
   }
  ]
 }
