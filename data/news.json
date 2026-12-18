@@ -1,10 +1,36 @@
 {
- "generated_at": "2026-12-18T15:42:30Z",
- "count": 69,
- "errors": [
-  "NASASpaceflight: HTTP Error 403: Forbidden"
- ],
+ "generated_at": "2026-12-18T20:27:55Z",
+ "count": 71,
+ "errors": [],
  "stories": [
+  {
+   "title": "Tesla Improves Santa Mode With Snow in Reality View [VIDEO]",
+   "url": "https://www.notateslaapp.com/news/5217/tesla-improves-santa-mode-with-snow-in-reality-view-video",
+   "source": "Not a Tesla App",
+   "published": "2026-12-18T18:11:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla looks to expand Robotaxi to Switzerland",
+   "url": "https://www.teslarati.com/tesla-expand-robotaxi-switzerland/",
+   "source": "Teslarati",
+   "published": "2026-12-18T17:35:41Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla redesigns Model Y and Model 3 product pages with new trim layouts",
+   "url": "https://www.teslarati.com/tesla-model-3-y-product-pages/",
+   "source": "Teslarati",
+   "published": "2026-12-18T17:15:21Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Releases FSD V14 Lite in Australia & New Zealand",
+   "url": "https://www.notateslaapp.com/news/5216/tesla-releases-fsd-v14-lite-in-australia-new-zealand",
+   "source": "Not a Tesla App",
+   "published": "2026-12-18T16:56:00Z",
+   "category": "tesla"
+  },
   {
    "title": "Super Heavy rolls through KSC ahead of 1st Starship Florida launch | Space photo of the day for Dec. 18, 2026",
    "url": "https://www.space.com/space-exploration/launches-spacecraft/super-heavy-rolls-through-ksc-ahead-of-1st-starship-florida-launch-space-photo-of-the-day-for-dec-18-2026",
@@ -31,6 +57,13 @@
    "url": "https://www.cnbc.com/2026/12/17/cramer-avoid-these-two-rideshare-stocks-amid-robotaxi-competition.html",
    "source": "CNBC",
    "published": "2026-12-17T23:38:41Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla FSD V15.1.3 Release Notes (2026.44.25.8)",
+   "url": "https://www.notateslaapp.com/software-updates/version/2026.44.25.8/release-notes",
+   "source": "Not a Tesla App",
+   "published": "2026-12-17T21:30:06Z",
    "category": "tesla"
   },
   {
@@ -174,13 +207,6 @@
    "category": "tesla"
   },
   {
-   "title": "Tesla Cybertruck shields businessman and daughter from rifle attack",
-   "url": "https://www.teslarati.com/tesla-cybertruck-shields-businessman-and-daughter-from-rifle-attack/",
-   "source": "Teslarati",
-   "published": "2026-12-16T07:13:39Z",
-   "category": "tesla"
-  },
-  {
    "title": "SpaceX Falcon launches data satellites for the U.S. Space Force",
    "url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
    "source": "Spaceflight Now",
@@ -272,6 +298,13 @@
    "category": "tesla"
   },
   {
+   "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
+   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
+   "source": "NASASpaceflight",
+   "published": "2026-12-14T22:58:33Z",
+   "category": "spacex"
+  },
+  {
    "title": "First Look: Tesla's New On-Screen Seat, Steering & Mirror Controls [VIDEO]",
    "url": "https://www.notateslaapp.com/news/5201/first-look-teslas-new-on-screen-seat-steering-mirror-controls-video",
    "source": "Not a Tesla App",
@@ -356,13 +389,6 @@
    "category": "tesla"
   },
   {
-   "title": "SpaceX launches classified Space Force mission from California (video, photos)",
-   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-classified-space-force-launch-ussf-321",
-   "source": "Space.com",
-   "published": "2026-12-14T04:25:23Z",
-   "category": "spacex"
-  },
-  {
    "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
    "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
    "source": "Spaceflight Now",
@@ -382,6 +408,13 @@
    "source": "Not a Tesla App",
    "published": "2026-12-13T15:00:00Z",
    "category": "tesla"
+  },
+  {
+   "title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
+   "url": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
+   "source": "NASASpaceflight",
+   "published": "2026-12-13T13:23:52Z",
+   "category": "spacex"
   },
   {
    "title": "Tesla FSD V15.1.1 With Holiday Update Release Notes (2026.44.25.6)",
@@ -465,27 +498,6 @@
    "url": "https://www.notateslaapp.com/news/5175/teslas-2026-passport-is-like-spotify-wrapped-for-your-car-video",
    "source": "Not a Tesla App",
    "published": "2026-12-11T20:45:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla Drastically Improves Performance on Intel Vehicles With Update 2026.44.3.2",
-   "url": "https://www.notateslaapp.com/news/5174/tesla-intel-cars-gain-drastically-improved-performance",
-   "source": "Not a Tesla App",
-   "published": "2026-12-11T19:29:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla caught running janky Cybercab test with dolls on milk crates",
-   "url": "https://electrek.co/2026/12/11/tesla-cybercab-janky-test-dolls-milk-crates/",
-   "source": "Electrek",
-   "published": "2026-12-11T18:49:05Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla Explains Why the Legacy Model S and Model X Receive Fewer Features",
-   "url": "https://www.notateslaapp.com/news/5173/tesla-explains-why-the-legacy-model-s-and-model-x-receive-fewer-features",
-   "source": "Not a Tesla App",
-   "published": "2026-12-11T15:43:00Z",
    "category": "tesla"
   }
  ]
