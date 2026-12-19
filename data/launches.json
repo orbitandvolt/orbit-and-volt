@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T15:50:44Z",
+ "generated_at": "2026-12-19T19:45:23Z",
  "source": "Launch Library 2 (The Space Devs)",
  "launches": [
   {
@@ -7,8 +7,8 @@
    "mission": "Amazon Leo (LF-04)",
    "net": "2026-12-19T11:18:00Z",
    "precision": "MIN",
-   "status": "In Flight",
-   "status_name": "Launch in Flight",
+   "status": "Success",
+   "status_name": "Launch Successful",
    "pad": "Space Launch Complex 40",
    "location": "Cape Canaveral SFS, FL, USA"
   },
@@ -69,7 +69,17 @@
    "precision": "M",
    "status": "TBD",
    "status_name": "To Be Determined",
-   "pad": "Unknown Pad",
+   "pad": "Space Launch Complex 40",
+   "location": "Cape Canaveral SFS, FL, USA"
+  },
+  {
+   "name": "Falcon 9 Block 5 | Amazon Leo (LF-06)",
+   "mission": "Amazon Leo (LF-06)",
+   "net": "2027-01-31T00:00:00Z",
+   "precision": "M",
+   "status": "TBD",
+   "status_name": "To Be Determined",
+   "pad": "Space Launch Complex 40",
    "location": "Cape Canaveral SFS, FL, USA"
   },
   {
@@ -110,16 +120,6 @@
    "status": "TBD",
    "status_name": "To Be Determined",
    "pad": "Launch Complex 39A",
-   "location": "Kennedy Space Center, FL, USA"
-  },
-  {
-   "name": "Starship | Starlink Group 30-1 (Starship Flight 17)",
-   "mission": "Starlink Group 30-1 (Starship Flight 17)",
-   "net": "2027-01-31T00:00:00Z",
-   "precision": "M",
-   "status": "TBD",
-   "status_name": "To Be Determined",
-   "pad": "Launch Complex 39A Starship Pad",
    "location": "Kennedy Space Center, FL, USA"
   }
  ]
