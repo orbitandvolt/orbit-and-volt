@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-19T04:57:32Z",
+ "generated_at": "2026-12-19T10:39:48Z",
  "source": "Launch Library 2 (The Space Devs)",
  "launches": [
   {
    "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
    "mission": "Amazon Leo (LF-04)",
-   "net": "2026-12-19T08:53:00Z",
+   "net": "2026-12-19T11:18:00Z",
    "precision": "MIN",
    "status": "Go",
    "status_name": "Go for Launch",
