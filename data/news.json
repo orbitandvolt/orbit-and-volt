@@ -1,8 +1,31 @@
 {
- "generated_at": "2026-12-20T14:23:34Z",
- "count": 69,
- "errors": [],
+ "generated_at": "2026-12-20T18:47:12Z",
+ "count": 67,
+ "errors": [
+  "NASASpaceflight: HTTP Error 403: Forbidden"
+ ],
  "stories": [
+  {
+   "title": "Tesla Cybercab riders recount police chase during their “robo-date”",
+   "url": "https://www.teslarati.com/tesla-cybercab-riders-police-chase/",
+   "source": "Teslarati",
+   "published": "2026-12-20T17:57:26Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla App Update Adds Cybercab Support Ahead of Deliveries",
+   "url": "https://www.notateslaapp.com/news/5224/tesla-app-update-adds-cybercab-support-ahead-of-deliveries",
+   "source": "Not a Tesla App",
+   "published": "2026-12-20T16:30:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16",
+   "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
+   "source": "Spaceflight Now",
+   "published": "2026-12-20T14:24:25Z",
+   "category": "spacex"
+  },
   {
    "title": "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)",
    "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch",
@@ -16,13 +39,6 @@
    "source": "Teslarati",
    "published": "2026-12-20T04:29:07Z",
    "category": "tesla"
-  },
-  {
-   "title": "Starship Flight 16 set for launch with double catch attempt at Starbase",
-   "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
-   "source": "NASASpaceflight",
-   "published": "2026-12-20T04:17:49Z",
-   "category": "spacex"
   },
   {
    "title": "Grok Engineer Promises Shorter Replies for Tesla Texting",
@@ -60,8 +76,8 @@
    "category": "tesla"
   },
   {
-   "title": "SpaceX Starship Flight 16 live updates: Starship prepares for Sunday launch, double-landing try",
-   "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-19-2026-starship-launch-double-landing-attempt",
+   "title": "SpaceX Starship Flight 16 live updates: SpaceX eyes weather for Starship launch today",
+   "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-20-2026-starship-launch-double-landing-attempt",
    "source": "Space.com",
    "published": "2026-12-19T15:41:30Z",
    "category": "spacex"
@@ -81,17 +97,10 @@
    "category": "tesla"
   },
   {
-   "title": "SpaceX launching Starship megarocket's Flight 16 on Dec. 20: Watch it live",
+   "title": "Watch SpaceX launch its Starship megarocket on Flight 16 test today (livestream schedule)",
    "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live",
    "source": "Space.com",
    "published": "2026-12-19T13:00:00Z",
-   "category": "spacex"
-  },
-  {
-   "title": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A",
-   "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
-   "source": "NASASpaceflight",
-   "published": "2026-12-19T06:01:22Z",
    "category": "spacex"
   },
   {
@@ -109,7 +118,7 @@
    "category": "spacex"
   },
   {
-   "title": "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20? (Full mission timeline)",
+   "title": "What time will SpaceX launch Starship Flight 16 on double landing test today? (Full mission timeline)",
    "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
    "source": "Space.com",
    "published": "2026-12-18T20:51:42Z",
@@ -219,13 +228,6 @@
    "source": "Electrek",
    "published": "2026-12-17T16:46:38Z",
    "category": "tesla"
-  },
-  {
-   "title": "SpaceX confirms Starship Flight 16 launch date and double catch attempt",
-   "url": "https://www.teslarati.com/spacex-confirms-starship-flight-16-launch-date-double-catch-attempt/",
-   "source": "Teslarati",
-   "published": "2026-12-17T16:44:00Z",
-   "category": "spacex"
   },
   {
    "title": "Tesla’s TIDAL App Now Downloads Lossless Music Without Wi-Fi",
@@ -389,13 +391,6 @@
    "category": "tesla"
   },
   {
-   "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
-   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
-   "source": "NASASpaceflight",
-   "published": "2026-12-14T22:58:33Z",
-   "category": "spacex"
-  },
-  {
    "title": "First Look: Tesla's New On-Screen Seat, Steering & Mirror Controls [VIDEO]",
    "url": "https://www.notateslaapp.com/news/5201/first-look-teslas-new-on-screen-seat-steering-mirror-controls-video",
    "source": "Not a Tesla App",
@@ -478,13 +473,6 @@
    "source": "Spaceflight Now",
    "published": "2026-12-14T01:15:02Z",
    "category": "spacex"
-  },
-  {
-   "title": "FSD V15’s Undocumented Features Tesla Didn’t Tell You About",
-   "url": "https://www.notateslaapp.com/news/5181/tesla-fsd-v15-undocumented-features-you-didn",
-   "source": "Not a Tesla App",
-   "published": "2026-12-13T15:00:00Z",
-   "category": "tesla"
   }
  ]
 }
