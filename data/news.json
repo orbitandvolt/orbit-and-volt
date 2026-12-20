@@ -1,10 +1,15 @@
 {
- "generated_at": "2026-12-20T18:47:12Z",
- "count": 67,
- "errors": [
-  "NASASpaceflight: HTTP Error 403: Forbidden"
- ],
+ "generated_at": "2026-12-20T22:16:56Z",
+ "count": 71,
+ "errors": [],
  "stories": [
+  {
+   "title": "Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video)",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video",
+   "source": "Space.com",
+   "published": "2026-12-20T21:29:41Z",
+   "category": "spacex"
+  },
   {
    "title": "Tesla Cybercab riders recount police chase during their “robo-date”",
    "url": "https://www.teslarati.com/tesla-cybercab-riders-police-chase/",
@@ -20,7 +25,7 @@
    "category": "tesla"
   },
   {
-   "title": "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16",
+   "title": "Propellant-system leak causes scrub of Starship Flight 16",
    "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
    "source": "Spaceflight Now",
    "published": "2026-12-20T14:24:25Z",
@@ -39,6 +44,13 @@
    "source": "Teslarati",
    "published": "2026-12-20T04:29:07Z",
    "category": "tesla"
+  },
+  {
+   "title": "Starship Flight 16 Scrubs First Attempt due to Ground Side Issue",
+   "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
+   "source": "NASASpaceflight",
+   "published": "2026-12-20T04:17:49Z",
+   "category": "spacex"
   },
   {
    "title": "Grok Engineer Promises Shorter Replies for Tesla Texting",
@@ -76,7 +88,7 @@
    "category": "tesla"
   },
   {
-   "title": "SpaceX Starship Flight 16 live updates: SpaceX eyes weather for Starship launch today",
+   "title": "SpaceX Starship Flight 16 live updates: Starship launch now set for Dec. 21 after abort",
    "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-20-2026-starship-launch-double-landing-attempt",
    "source": "Space.com",
    "published": "2026-12-19T15:41:30Z",
@@ -97,10 +109,17 @@
    "category": "tesla"
   },
   {
-   "title": "Watch SpaceX launch its Starship megarocket on Flight 16 test today (livestream schedule)",
+   "title": "Watch SpaceX launch its Starship Flight 16 megarocket on Dec. 21 after pad abort (livestream schedule)",
    "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live",
    "source": "Space.com",
    "published": "2026-12-19T13:00:00Z",
+   "category": "spacex"
+  },
+  {
+   "title": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A",
+   "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
+   "source": "NASASpaceflight",
+   "published": "2026-12-19T06:01:22Z",
    "category": "spacex"
   },
   {
@@ -118,7 +137,7 @@
    "category": "spacex"
   },
   {
-   "title": "What time will SpaceX launch Starship Flight 16 on double landing test today? (Full mission timeline)",
+   "title": "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 21? (Full mission timeline)",
    "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
    "source": "Space.com",
    "published": "2026-12-18T20:51:42Z",
@@ -389,6 +408,13 @@
    "source": "Not a Tesla App",
    "published": "2026-12-15T00:17:58Z",
    "category": "tesla"
+  },
+  {
+   "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
+   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
+   "source": "NASASpaceflight",
+   "published": "2026-12-14T22:58:33Z",
+   "category": "spacex"
   },
   {
    "title": "First Look: Tesla's New On-Screen Seat, Steering & Mirror Controls [VIDEO]",
