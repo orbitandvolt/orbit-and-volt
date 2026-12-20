@@ -1,8 +1,24 @@
 {
- "generated_at": "2026-12-20T01:49:35Z",
- "count": 71,
- "errors": [],
+ "generated_at": "2026-12-20T07:56:37Z",
+ "count": 68,
+ "errors": [
+  "NASASpaceflight: HTTP Error 403: Forbidden"
+ ],
  "stories": [
+  {
+   "title": "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch",
+   "source": "Space.com",
+   "published": "2026-12-20T05:00:00Z",
+   "category": "spacex"
+  },
+  {
+   "title": "Tesla app gives Cybercab owners a Banish style drop off",
+   "url": "https://www.teslarati.com/tesla-app-cybercab-banish-drop-off/",
+   "source": "Teslarati",
+   "published": "2026-12-20T04:29:07Z",
+   "category": "tesla"
+  },
   {
    "title": "Grok Engineer Promises Shorter Replies for Tesla Texting",
    "url": "https://www.notateslaapp.com/news/5222/grok-engineer-promises-shorter-replies-for-tesla-texting",
@@ -64,13 +80,6 @@
    "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live",
    "source": "Space.com",
    "published": "2026-12-19T13:00:00Z",
-   "category": "spacex"
-  },
-  {
-   "title": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A",
-   "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
-   "source": "NASASpaceflight",
-   "published": "2026-12-19T06:01:22Z",
    "category": "spacex"
   },
   {
@@ -228,13 +237,6 @@
    "category": "tesla"
   },
   {
-   "title": "Millions of kids could own SpaceX stock by Christmas, Musk hints",
-   "url": "https://www.teslarati.com/spacex-shares-trump-accounts-kids/",
-   "source": "Teslarati",
-   "published": "2026-12-17T07:06:39Z",
-   "category": "spacex"
-  },
-  {
    "title": "SpaceX launches classified mission to orbit for the U.S. Space Force (video, photos)",
    "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-space-force-classified-ussf-491-mission",
    "source": "Space.com",
@@ -375,13 +377,6 @@
    "category": "tesla"
   },
   {
-   "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
-   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
-   "source": "NASASpaceflight",
-   "published": "2026-12-14T22:58:33Z",
-   "category": "spacex"
-  },
-  {
    "title": "First Look: Tesla's New On-Screen Seat, Steering & Mirror Controls [VIDEO]",
    "url": "https://www.notateslaapp.com/news/5201/first-look-teslas-new-on-screen-seat-steering-mirror-controls-video",
    "source": "Not a Tesla App",
@@ -473,13 +468,6 @@
    "category": "tesla"
   },
   {
-   "title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
-   "url": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
-   "source": "NASASpaceflight",
-   "published": "2026-12-13T13:23:52Z",
-   "category": "spacex"
-  },
-  {
    "title": "Tesla FSD V15.1.1 With Holiday Update Release Notes (2026.44.25.6)",
    "url": "https://www.notateslaapp.com/software-updates/version/2026.44.25.6/release-notes",
    "source": "Not a Tesla App",
@@ -492,13 +480,6 @@
    "source": "Spaceflight Now",
    "published": "2026-12-13T12:59:40Z",
    "category": "spacex"
-  },
-  {
-   "title": "First Look at the Tesla App’s New Game Controller Feature and How It Works [VIDEO]",
-   "url": "https://www.notateslaapp.com/news/5187/teslas-holiday-update-turns-your-phone-into-a-game-controller-video",
-   "source": "Not a Tesla App",
-   "published": "2026-12-13T02:27:00Z",
-   "category": "tesla"
   }
  ]
 }

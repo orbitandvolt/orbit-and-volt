@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T01:49:35Z",
+ "generated_at": "2026-12-20T07:56:37Z",
  "source": "Launch Library 2 (The Space Devs)",
  "launches": [
   {
@@ -15,8 +15,8 @@
   {
    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
    "mission": "Starlink Group 15-21",
-   "net": "2026-12-20T20:45:00Z",
-   "precision": "MIN",
+   "net": "2026-12-20T20:59:29Z",
+   "precision": "SEC",
    "status": "Go",
    "status_name": "Go for Launch",
    "pad": "Space Launch Complex 4E",
