@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T22:16:56Z",
- "count": 71,
+ "generated_at": "2026-12-21T01:31:10Z",
+ "count": 70,
  "errors": [],
  "stories": [
   {
@@ -491,13 +491,6 @@
    "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
    "source": "Spaceflight Now",
    "published": "2026-12-14T03:15:41Z",
-   "category": "spacex"
-  },
-  {
-   "title": "SpaceX launches satellites for the Space Force to aid tracking airborne targets",
-   "url": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
-   "source": "Spaceflight Now",
-   "published": "2026-12-14T01:15:02Z",
    "category": "spacex"
   }
  ]
