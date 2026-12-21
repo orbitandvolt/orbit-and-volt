@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-21T07:49:24Z",
+ "generated_at": "2026-12-21T17:50:28Z",
  "source": "Launch Library 2 (The Space Devs)",
  "launches": [
   {
    "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
    "mission": "Starlink Group 31-3 (Starship Flight 16)",
-   "net": "2026-12-21T21:00:00Z",
-   "precision": "MIN",
+   "net": "2026-12-21T21:01:35Z",
+   "precision": "SEC",
    "status": "Go",
    "status_name": "Go for Launch",
    "pad": "Orbital Launch Pad 2",
