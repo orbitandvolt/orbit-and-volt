@@ -1,8 +1,29 @@
 {
- "generated_at": "2026-12-22T06:59:21Z",
- "count": 68,
+ "generated_at": "2026-12-22T14:55:43Z",
+ "count": 67,
  "errors": [],
  "stories": [
+  {
+   "title": "Astronauts move SpaceX Crew Dragon capsule at ISS to make room for Boeing's Starliner (video)",
+   "url": "https://www.space.com/space-exploration/international-space-station/astronauts-move-spacex-crew-dragon-capsule-at-iss-to-make-room-for-boeings-starliner-video",
+   "source": "Space.com",
+   "published": "2026-12-22T14:00:00Z",
+   "category": "spacex"
+  },
+  {
+   "title": "SpaceX will try to recover Starship upper stage today, wrapping up epic double-catch Flight 16: Watch it live",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-upper-stage-chopsticks-catch-starbase",
+   "source": "Space.com",
+   "published": "2026-12-22T11:00:00Z",
+   "category": "spacex"
+  },
+  {
+   "title": "Why Tesla’s upcoming 48-stall V4 charging hub in Tampa is off limits to the public",
+   "url": "https://www.teslarati.com/tesla-robotaxi-hub-tampa-permit/",
+   "source": "Teslarati",
+   "published": "2026-12-22T07:45:48Z",
+   "category": "tesla"
+  },
   {
    "title": "Tesla sued over doctor’s death in ‘Autopilot’ crash with crossing semi",
    "url": "https://electrek.co/2026/12/21/tesla-autopilot-lawsuit-crossing-semi-truck-death/",
@@ -256,13 +277,6 @@
    "category": "tesla"
   },
   {
-   "title": "Tesla looks to expand Robotaxi to Switzerland",
-   "url": "https://www.teslarati.com/tesla-expand-robotaxi-switzerland/",
-   "source": "Teslarati",
-   "published": "2026-12-18T17:35:41Z",
-   "category": "tesla"
-  },
-  {
    "title": "Tesla Releases FSD V14 Lite in Australia & New Zealand",
    "url": "https://www.notateslaapp.com/news/5216/tesla-releases-fsd-v14-lite-in-australia-new-zealand",
    "source": "Not a Tesla App",
@@ -456,27 +470,6 @@
    "url": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/",
    "source": "Electrek",
    "published": "2026-12-15T15:10:36Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla wins EU-wide approval vote for Assisted Driving, formerly ‘FSD’",
-   "url": "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/",
-   "source": "Electrek",
-   "published": "2026-12-15T12:42:18Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla hit with Canada-wide class action over HW3 self-driving promise",
-   "url": "https://electrek.co/2026/12/15/tesla-hw3-canada-class-action-fsd-quebec/",
-   "source": "Electrek",
-   "published": "2026-12-15T12:36:36Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla’s First Private Supercharger Stations Are For Robotaxis Only",
-   "url": "https://insideevs.com/news/818838/tesla-supercharger-private-robotaxi/",
-   "source": "InsideEVs",
-   "published": "2026-12-15T07:55:34Z",
    "category": "tesla"
   }
  ]
