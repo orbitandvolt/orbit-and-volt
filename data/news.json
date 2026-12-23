@@ -1,11 +1,17 @@
 {
- "generated_at": "2026-12-23T01:15:51Z",
- "count": 59,
+ "generated_at": "2026-12-23T07:47:14Z",
+ "count": 62,
  "errors": [
-  "InsideEVs: HTTP Error 404: Not Found",
-  "NASASpaceflight: HTTP Error 403: Forbidden"
+  "InsideEVs: HTTP Error 404: Not Found"
  ],
  "stories": [
+  {
+   "title": "Tesla Cybercab deliveries are starting: autonomous vehicle makes its way to first customer",
+   "url": "https://www.teslarati.com/tesla-cybercab-deliveries-starting-autonomous-vehicle-makes-its-way-first-customer/",
+   "source": "Teslarati",
+   "published": "2026-12-23T04:28:05Z",
+   "category": "tesla"
+  },
   {
    "title": "US clean energy investment plans blew past 2025’s total in just 9 months",
    "url": "https://electrek.co/2026/12/22/us-clean-energy-investment-plans-blew-past-2025s-total-in-just-9-months/",
@@ -25,6 +31,13 @@
    "url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
    "source": "Spaceflight Now",
    "published": "2026-12-22T23:26:38Z",
+   "category": "spacex"
+  },
+  {
+   "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
+   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
+   "source": "NASASpaceflight",
+   "published": "2026-12-22T22:59:33Z",
    "category": "spacex"
   },
   {
@@ -203,13 +216,6 @@
    "category": "spacex"
   },
   {
-   "title": "Tesla Cybercab riders recount police chase during their “robo-date”",
-   "url": "https://www.teslarati.com/tesla-cybercab-riders-police-chase/",
-   "source": "Teslarati",
-   "published": "2026-12-20T17:57:26Z",
-   "category": "tesla"
-  },
-  {
    "title": "Tesla App Update Adds Cybercab Support Ahead of Deliveries",
    "url": "https://www.notateslaapp.com/news/5224/tesla-app-update-adds-cybercab-support-ahead-of-deliveries",
    "source": "Not a Tesla App",
@@ -228,6 +234,13 @@
    "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch",
    "source": "Space.com",
    "published": "2026-12-20T05:00:00Z",
+   "category": "spacex"
+  },
+  {
+   "title": "Starship Flight 16 conducts first double catch mission",
+   "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
+   "source": "NASASpaceflight",
+   "published": "2026-12-20T04:17:49Z",
    "category": "spacex"
   },
   {
@@ -284,6 +297,13 @@
    "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live",
    "source": "Space.com",
    "published": "2026-12-19T13:00:00Z",
+   "category": "spacex"
+  },
+  {
+   "title": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A",
+   "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
+   "source": "NASASpaceflight",
+   "published": "2026-12-19T06:01:22Z",
    "category": "spacex"
   },
   {
