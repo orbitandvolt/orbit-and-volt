@@ -1,10 +1,22 @@
 {
- "generated_at": "2026-12-23T07:47:14Z",
- "count": 62,
- "errors": [
-  "InsideEVs: HTTP Error 404: Not Found"
- ],
+ "generated_at": "2026-12-23T15:42:38Z",
+ "count": 70,
+ "errors": [],
  "stories": [
+  {
+   "title": "What's next for Starship? SpaceX's giant rocket is headed to the historic Space Coast in Florida for next launch",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/whats-next-for-starship-spacex-rocket-is-headed-to-the-historic-space-coast",
+   "source": "Space.com",
+   "published": "2026-12-23T11:00:00Z",
+   "category": "spacex"
+  },
+  {
+   "title": "Tesla’s Model Y And Model 3 Can Now Power Appliances In Europe",
+   "url": "https://insideevs.com/news/819849/tesla-model-3-model-y-vehicle-to-load-europe/",
+   "source": "InsideEVs",
+   "published": "2026-12-23T08:18:10Z",
+   "category": "tesla"
+  },
   {
    "title": "Tesla Cybercab deliveries are starting: autonomous vehicle makes its way to first customer",
    "url": "https://www.teslarati.com/tesla-cybercab-deliveries-starting-autonomous-vehicle-makes-its-way-first-customer/",
@@ -118,6 +130,13 @@
    "category": "spacex"
   },
   {
+   "title": "This Tesla Model 3 Lost Just 4% Battery Health After 31,000 Miles In Canada's Frozen North",
+   "url": "https://insideevs.com/news/819689/tesla-model-3-freezing-winter-battery-degradation/",
+   "source": "InsideEVs",
+   "published": "2026-12-22T09:10:01Z",
+   "category": "tesla"
+  },
+  {
    "title": "Why Tesla’s upcoming 48-stall V4 charging hub in Tampa is off limits to the public",
    "url": "https://www.teslarati.com/tesla-robotaxi-hub-tampa-permit/",
    "source": "Teslarati",
@@ -157,6 +176,13 @@
    "url": "https://www.notateslaapp.com/news/5227/tesla-expected-to-deliver-first-cybercab-in-next-48-hours",
    "source": "Not a Tesla App",
    "published": "2026-12-21T19:12:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "America's EV Revolution Is Happening Inside Its Factories",
+   "url": "https://insideevs.com/features/818618/us-ev-supply-chain-gets-stronger/",
+   "source": "InsideEVs",
+   "published": "2026-12-21T18:39:20Z",
    "category": "tesla"
   },
   {
@@ -206,6 +232,20 @@
    "url": "https://www.notateslaapp.com/news/5225/first-look-at-teslas-new-rear-and-side-camera-view-video",
    "source": "Not a Tesla App",
    "published": "2026-12-21T14:30:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla’s Cybercab Has A Clever Parking Trick With An Obvious Downside",
+   "url": "https://insideevs.com/news/819533/tesla-cybercab-parking-circling-around/",
+   "source": "InsideEVs",
+   "published": "2026-12-21T10:27:02Z",
+   "category": "tesla"
+  },
+  {
+   "title": "America’s Best And Worst EV Charging Networks Have Changed",
+   "url": "https://insideevs.com/news/819516/consumer-reports-charging-networks-study/",
+   "source": "InsideEVs",
+   "published": "2026-12-21T08:38:48Z",
    "category": "tesla"
   },
   {
@@ -423,6 +463,20 @@
    "url": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html",
    "source": "CNBC",
    "published": "2026-12-16T22:45:46Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Made It Even Easier To Talk To Grok In The Car",
+   "url": "https://insideevs.com/news/819087/tesla-intel-grok-holiday-update/",
+   "source": "InsideEVs",
+   "published": "2026-12-16T19:58:29Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Wants To Bring The Robotaxi Fight To Waymo's Home Turf",
+   "url": "https://insideevs.com/news/819105/tesla-robotaxi-california-driverless-permit/",
+   "source": "InsideEVs",
+   "published": "2026-12-16T18:58:31Z",
    "category": "tesla"
   },
   {
