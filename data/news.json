@@ -1,8 +1,36 @@
 {
- "generated_at": "2026-12-23T15:42:38Z",
- "count": 70,
+ "generated_at": "2026-12-23T21:15:10Z",
+ "count": 69,
  "errors": [],
  "stories": [
+  {
+   "title": "Tesla Makes History With First Personal Cybercab Delivery",
+   "url": "https://www.notateslaapp.com/news/5245/tesla-makes-history-with-first-personal-cybercab-delivery",
+   "source": "Not a Tesla App",
+   "published": "2026-12-23T19:25:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Cybercab ‘delivers itself’ to first buyer — we’ve seen this stunt",
+   "url": "https://electrek.co/2026/12/23/tesla-first-cybercab-delivery-mkbhd-bet-stunt/",
+   "source": "Electrek",
+   "published": "2026-12-23T18:42:03Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Cybercab drives itself to owner’s house, completing first delivery autonomously",
+   "url": "https://www.teslarati.com/tesla-cybercab-drives-itself-owners-house-completing-first-delivery-autonomously/",
+   "source": "Teslarati",
+   "published": "2026-12-23T17:41:19Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Redesigns Model S/X UI: Adds Full-Screen Reality View & Parked Visuals, Updates Instrument Cluster",
+   "url": "https://www.notateslaapp.com/news/5244/tesla-redesigns-model-sx-ui-adds-full-screen-reality-view-parked-visuals-updates-instrument-cluster",
+   "source": "Not a Tesla App",
+   "published": "2026-12-23T17:41:00Z",
+   "category": "tesla"
+  },
   {
    "title": "What's next for Starship? SpaceX's giant rocket is headed to the historic Space Coast in Florida for next launch",
    "url": "https://www.space.com/space-exploration/launches-spacecraft/whats-next-for-starship-spacex-rocket-is-headed-to-the-historic-space-coast",
@@ -15,6 +43,13 @@
    "url": "https://insideevs.com/news/819849/tesla-model-3-model-y-vehicle-to-load-europe/",
    "source": "InsideEVs",
    "published": "2026-12-23T08:18:10Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla FSD V15.1.6 Release Notes (Update 2026.44.25.12)",
+   "url": "https://www.notateslaapp.com/software-updates/version/2026.44.25.12/release-notes",
+   "source": "Not a Tesla App",
+   "published": "2026-12-23T07:30:06Z",
    "category": "tesla"
   },
   {
@@ -65,13 +100,6 @@
    "source": "Teslarati",
    "published": "2026-12-22T19:47:36Z",
    "category": "spacex"
-  },
-  {
-   "title": "Tesla FSD V15.1.4 Release Notes (2026.44.25.11)",
-   "url": "https://www.notateslaapp.com/software-updates/version/2026.44.25.11/release-notes",
-   "source": "Not a Tesla App",
-   "published": "2026-12-22T19:30:06Z",
-   "category": "tesla"
   },
   {
    "title": "Tesla Launches Vehicle-to-Load in Europe for Model 3 and Y",
@@ -212,13 +240,6 @@
    "source": "Teslarati",
    "published": "2026-12-21T16:31:03Z",
    "category": "spacex"
-  },
-  {
-   "title": "Tesla Assisted Driving gets its newest approval in Europe",
-   "url": "https://www.teslarati.com/tesla-assisted-driving-newest-approval-europe-switzerland/",
-   "source": "Teslarati",
-   "published": "2026-12-21T16:00:55Z",
-   "category": "tesla"
   },
   {
    "title": "Tesla’s Cybercab deal is so bad, even a Tesla club president hesitated",
@@ -463,34 +484,6 @@
    "url": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html",
    "source": "CNBC",
    "published": "2026-12-16T22:45:46Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla Made It Even Easier To Talk To Grok In The Car",
-   "url": "https://insideevs.com/news/819087/tesla-intel-grok-holiday-update/",
-   "source": "InsideEVs",
-   "published": "2026-12-16T19:58:29Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla Wants To Bring The Robotaxi Fight To Waymo's Home Turf",
-   "url": "https://insideevs.com/news/819105/tesla-robotaxi-california-driverless-permit/",
-   "source": "InsideEVs",
-   "published": "2026-12-16T18:58:31Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla’s 2026 Holiday Update: Requirements for Each Feature",
-   "url": "https://www.notateslaapp.com/news/5203/teslas-2026-holiday-update-feature-by-feature-and-model-by-model",
-   "source": "Not a Tesla App",
-   "published": "2026-12-16T17:19:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla finally has the guts to seek a California driverless testing permit",
-   "url": "https://electrek.co/2026/12/16/tesla-california-driverless-testing-permit/",
-   "source": "Electrek",
-   "published": "2026-12-16T15:59:07Z",
    "category": "tesla"
   }
  ]
