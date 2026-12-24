@@ -1,8 +1,36 @@
 {
- "generated_at": "2026-12-23T21:15:10Z",
- "count": 69,
+ "generated_at": "2026-12-24T01:49:00Z",
+ "count": 73,
  "errors": [],
  "stories": [
+  {
+   "title": "Tesla Engineer: New Model S/X UI Will Speed Up New Features",
+   "url": "https://www.notateslaapp.com/news/5248/tesla-engineer-new-model-sx-ui-will-speed-up-new-features",
+   "source": "Not a Tesla App",
+   "published": "2026-12-23T23:15:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "You Can't Charge The Tesla Cybercab At Home. Here's The Workaround",
+   "url": "https://insideevs.com/news/819973/tesla-cybercab-delivery-charging-supercharging/",
+   "source": "InsideEVs",
+   "published": "2026-12-23T23:04:06Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla FSD Engineer Confirms Tap-to-Drive Is Coming Soon",
+   "url": "https://www.notateslaapp.com/news/5247/tesla-fsd-engineer-confirms-tap-to-drive-is-coming-soon",
+   "source": "Not a Tesla App",
+   "published": "2026-12-23T22:40:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "First Look at Owning a Cybercab in the Tesla App [VIDEO]",
+   "url": "https://www.notateslaapp.com/news/5246/first-look-at-owning-a-cybercab-in-the-tesla-app-video",
+   "source": "Not a Tesla App",
+   "published": "2026-12-23T21:55:00Z",
+   "category": "tesla"
+  },
   {
    "title": "Tesla Makes History With First Personal Cybercab Delivery",
    "url": "https://www.notateslaapp.com/news/5245/tesla-makes-history-with-first-personal-cybercab-delivery",
@@ -29,6 +57,13 @@
    "url": "https://www.notateslaapp.com/news/5244/tesla-redesigns-model-sx-ui-adds-full-screen-reality-view-parked-visuals-updates-instrument-cluster",
    "source": "Not a Tesla App",
    "published": "2026-12-23T17:41:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Just Sold Someone A Car With No Steering Wheel",
+   "url": "https://insideevs.com/news/819963/tesla-delivers-its-first-cybercab/",
+   "source": "InsideEVs",
+   "published": "2026-12-23T17:21:56Z",
    "category": "tesla"
   },
   {
@@ -477,13 +512,6 @@
    "url": "https://www.notateslaapp.com/news/5209/musk-tesla-to-make-fsd-trials-start-on-the-latest-version",
    "source": "Not a Tesla App",
    "published": "2026-12-17T04:10:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
-   "url": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html",
-   "source": "CNBC",
-   "published": "2026-12-16T22:45:46Z",
    "category": "tesla"
   }
  ]
