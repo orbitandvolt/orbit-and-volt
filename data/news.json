@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T08:43:26Z",
- "count": 72,
+ "generated_at": "2026-12-24T16:23:05Z",
+ "count": 68,
  "errors": [],
  "stories": [
   {
@@ -431,13 +431,6 @@
    "category": "tesla"
   },
   {
-   "title": "Super Heavy rolls through KSC ahead of 1st Starship Florida launch | Space photo of the day for Dec. 18, 2026",
-   "url": "https://www.space.com/space-exploration/launches-spacecraft/super-heavy-rolls-through-ksc-ahead-of-1st-starship-florida-launch-space-photo-of-the-day-for-dec-18-2026",
-   "source": "Space.com",
-   "published": "2026-12-18T15:00:00Z",
-   "category": "spacex"
-  },
-  {
    "title": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
    "url": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/",
    "source": "Spaceflight Now",
@@ -484,27 +477,6 @@
    "url": "https://electrek.co/2026/12/17/tesla-cybercab-miami-beach-beachwalk-cyclist/",
    "source": "Electrek",
    "published": "2026-12-17T16:46:38Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla’s TIDAL App Now Downloads Lossless Music Without Wi-Fi",
-   "url": "https://www.notateslaapp.com/news/5212/teslas-tidal-app-now-downloads-lossless-music-without-wi-fi",
-   "source": "Not a Tesla App",
-   "published": "2026-12-17T15:34:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla's Reality View Is Great for Parking, but It Doesn’t See Everything",
-   "url": "https://www.notateslaapp.com/news/5211/teslas-reality-view-is-great-for-parking-but-it-doesnt-see-everything",
-   "source": "Not a Tesla App",
-   "published": "2026-12-17T15:06:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla Applies for Driverless Robotaxi Testing Permit in California",
-   "url": "https://www.notateslaapp.com/news/5210/tesla-applies-for-driverless-robotaxi-testing-permit-in-california",
-   "source": "Not a Tesla App",
-   "published": "2026-12-17T14:00:00Z",
    "category": "tesla"
   }
  ]
