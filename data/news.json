@@ -1,8 +1,15 @@
 {
- "generated_at": "2026-12-24T01:49:00Z",
- "count": 73,
+ "generated_at": "2026-12-24T08:43:26Z",
+ "count": 72,
  "errors": [],
  "stories": [
+  {
+   "title": "Tesla Cybercab army spotted in downtown Dallas right after a massive Texas registration surge",
+   "url": "https://www.teslarati.com/tesla-cybercab-downtown-dallas-staging-lot/",
+   "source": "Teslarati",
+   "published": "2026-12-24T07:40:05Z",
+   "category": "tesla"
+  },
   {
    "title": "Tesla Engineer: New Model S/X UI Will Speed Up New Features",
    "url": "https://www.notateslaapp.com/news/5248/tesla-engineer-new-model-sx-ui-will-speed-up-new-features",
@@ -270,13 +277,6 @@
    "category": "spacex"
   },
   {
-   "title": "Starship Flight 16 aims to catch both booster and ship for the first time in history",
-   "url": "https://www.teslarati.com/spacex-starship-flight-16-launch-retry/",
-   "source": "Teslarati",
-   "published": "2026-12-21T16:31:03Z",
-   "category": "spacex"
-  },
-  {
    "title": "Tesla’s Cybercab deal is so bad, even a Tesla club president hesitated",
    "url": "https://electrek.co/2026/12/21/tesla-first-cybercab-buyer-commercial-use-ban/",
    "source": "Electrek",
@@ -505,13 +505,6 @@
    "url": "https://www.notateslaapp.com/news/5210/tesla-applies-for-driverless-robotaxi-testing-permit-in-california",
    "source": "Not a Tesla App",
    "published": "2026-12-17T14:00:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Musk: Tesla to Make FSD Trials Start on the Latest Version",
-   "url": "https://www.notateslaapp.com/news/5209/musk-tesla-to-make-fsd-trials-start-on-the-latest-version",
-   "source": "Not a Tesla App",
-   "published": "2026-12-17T04:10:00Z",
    "category": "tesla"
   }
  ]
