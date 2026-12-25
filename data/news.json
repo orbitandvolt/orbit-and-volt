@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T01:43:27Z",
- "count": 66,
+ "generated_at": "2026-12-25T08:54:18Z",
+ "count": 65,
  "errors": [],
  "stories": [
   {
@@ -457,13 +457,6 @@
    "source": "Not a Tesla App",
    "published": "2026-12-18T16:56:00Z",
    "category": "tesla"
-  },
-  {
-   "title": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
-   "url": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/",
-   "source": "Spaceflight Now",
-   "published": "2026-12-18T02:17:01Z",
-   "category": "spacex"
   }
  ]
 }
