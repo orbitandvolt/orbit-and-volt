@@ -1,13 +1,27 @@
 {
- "generated_at": "2026-12-26T08:31:03Z",
+ "generated_at": "2026-12-26T15:13:37Z",
  "count": 63,
  "errors": [],
  "stories": [
+  {
+   "title": "How a Fan’s Roadster Game Ended Up in Every Tesla",
+   "url": "https://www.notateslaapp.com/news/5262/how-a-fans-roadster-game-ended-up-in-every-tesla",
+   "source": "Not a Tesla App",
+   "published": "2026-12-26T15:00:00Z",
+   "category": "tesla"
+  },
   {
    "title": "Tesla Cybercab clears a key regulatory hurdle as Japan drops steering wheel requirements",
    "url": "https://www.teslarati.com/japan-driverless-car-rules-tesla-cybercab/",
    "source": "Teslarati",
    "published": "2026-12-26T07:12:59Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla FSD V15.2 Release Notes (Update 2026.44.25.15)",
+   "url": "https://www.notateslaapp.com/software-updates/version/2026.44.25.15/release-notes",
+   "source": "Not a Tesla App",
+   "published": "2026-12-26T01:50:29Z",
    "category": "tesla"
   },
   {
@@ -429,20 +443,6 @@
    "source": "Space.com",
    "published": "2026-12-19T15:41:30Z",
    "category": "spacex"
-  },
-  {
-   "title": "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos)",
-   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch",
-   "source": "Space.com",
-   "published": "2026-12-19T15:07:51Z",
-   "category": "spacex"
-  },
-  {
-   "title": "Tesla Engineer Says Full-Screen Map Improvements Are Coming",
-   "url": "https://www.notateslaapp.com/news/5218/tesla-engineer-says-full-screen-map-improvements-are-coming",
-   "source": "Not a Tesla App",
-   "published": "2026-12-19T14:39:00Z",
-   "category": "tesla"
   }
  ]
 }
