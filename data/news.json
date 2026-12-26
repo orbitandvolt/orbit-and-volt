@@ -1,7 +1,9 @@
 {
- "generated_at": "2026-12-25T21:32:02Z",
- "count": 65,
- "errors": [],
+ "generated_at": "2026-12-26T01:41:35Z",
+ "count": 61,
+ "errors": [
+  "NASASpaceflight: HTTP Error 403: Forbidden"
+ ],
  "stories": [
   {
    "title": "Tesla Updates Semi Software With Update 2026.44.25.9",
@@ -183,13 +185,6 @@
    "url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
    "source": "Spaceflight Now",
    "published": "2026-12-22T23:26:38Z",
-   "category": "spacex"
-  },
-  {
-   "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
-   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
-   "source": "NASASpaceflight",
-   "published": "2026-12-22T22:59:33Z",
    "category": "spacex"
   },
   {
@@ -389,13 +384,6 @@
    "category": "spacex"
   },
   {
-   "title": "Starship Flight 16 conducts first double catch mission",
-   "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
-   "source": "NASASpaceflight",
-   "published": "2026-12-20T04:17:49Z",
-   "category": "spacex"
-  },
-  {
    "title": "Grok Engineer Promises Shorter Replies for Tesla Texting",
    "url": "https://www.notateslaapp.com/news/5222/grok-engineer-promises-shorter-replies-for-tesla-texting",
    "source": "Not a Tesla App",
@@ -443,20 +431,6 @@
    "source": "Not a Tesla App",
    "published": "2026-12-19T14:39:00Z",
    "category": "tesla"
-  },
-  {
-   "title": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A",
-   "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
-   "source": "NASASpaceflight",
-   "published": "2026-12-19T06:01:22Z",
-   "category": "spacex"
-  },
-  {
-   "title": "SpaceX launches Amazon Leo satellites from Florida",
-   "url": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/",
-   "source": "Spaceflight Now",
-   "published": "2026-12-18T22:46:37Z",
-   "category": "spacex"
   }
  ]
 }
