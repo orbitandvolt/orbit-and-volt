@@ -1,10 +1,15 @@
 {
- "generated_at": "2026-12-26T01:41:35Z",
- "count": 61,
- "errors": [
-  "NASASpaceflight: HTTP Error 403: Forbidden"
- ],
+ "generated_at": "2026-12-26T08:31:03Z",
+ "count": 63,
+ "errors": [],
  "stories": [
+  {
+   "title": "Tesla Cybercab clears a key regulatory hurdle as Japan drops steering wheel requirements",
+   "url": "https://www.teslarati.com/japan-driverless-car-rules-tesla-cybercab/",
+   "source": "Teslarati",
+   "published": "2026-12-26T07:12:59Z",
+   "category": "tesla"
+  },
   {
    "title": "Tesla Updates Semi Software With Update 2026.44.25.9",
    "url": "https://www.notateslaapp.com/news/5261/tesla-updates-tesla-semi-software-with-update-202644259",
@@ -188,6 +193,13 @@
    "category": "spacex"
   },
   {
+   "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
+   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
+   "source": "NASASpaceflight",
+   "published": "2026-12-22T22:59:33Z",
+   "category": "spacex"
+  },
+  {
    "title": "Tesla Launches Robotaxi Referrals: Here’s What You Get",
    "url": "https://www.notateslaapp.com/news/5242/tesla-launches-robotaxi-referrals-heres-what-you-get",
    "source": "Not a Tesla App",
@@ -314,13 +326,6 @@
    "category": "tesla"
   },
   {
-   "title": "Tesla could have its first Cybercab police vehicle in Texas",
-   "url": "https://www.teslarati.com/tesla-could-have-first-cybercab-police-vehicle-texas/",
-   "source": "Teslarati",
-   "published": "2026-12-21T18:18:02Z",
-   "category": "tesla"
-  },
-  {
    "title": "Tesla Launches FSD in Switzerland Ahead of EU-Wide Rollout",
    "url": "https://www.notateslaapp.com/news/5226/tesla-launches-fsd-in-switzerland-ahead-of-eu-wide-rollout",
    "source": "Not a Tesla App",
@@ -381,6 +386,13 @@
    "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch",
    "source": "Space.com",
    "published": "2026-12-20T05:00:00Z",
+   "category": "spacex"
+  },
+  {
+   "title": "Starship Flight 16 conducts first double catch mission",
+   "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
+   "source": "NASASpaceflight",
+   "published": "2026-12-20T04:17:49Z",
    "category": "spacex"
   },
   {
