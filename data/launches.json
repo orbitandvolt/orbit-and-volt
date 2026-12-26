@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-26T15:13:37Z",
+ "generated_at": "2026-12-26T19:39:28Z",
  "source": "Launch Library 2 (The Space Devs)",
  "launches": [
   {
    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
    "mission": "Starlink Group 15-21",
-   "net": "2026-12-26T20:07:45Z",
+   "net": "2026-12-26T21:14:27Z",
    "precision": "SEC",
    "status": "Go",
    "status_name": "Go for Launch",
@@ -53,38 +53,8 @@
    "location": "Cape Canaveral SFS, FL, USA"
   },
   {
-   "name": "Falcon 9 Block 5 | Axiom Space Mission 5",
-   "mission": "Axiom Space Mission 5",
-   "net": "2027-01-31T00:00:00Z",
-   "precision": "M",
-   "status": "TBD",
-   "status_name": "To Be Determined",
-   "pad": "Space Launch Complex 40",
-   "location": "Cape Canaveral SFS, FL, USA"
-  },
-  {
    "name": "Falcon 9 Block 5 | NROL-195",
    "mission": "NROL-195",
-   "net": "2027-01-31T00:00:00Z",
-   "precision": "M",
-   "status": "TBD",
-   "status_name": "To Be Determined",
-   "pad": "Space Launch Complex 4E",
-   "location": "Vandenberg SFB, CA, USA"
-  },
-  {
-   "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer C",
-   "mission": "SDA Tranche 2 Transport Layer C",
-   "net": "2027-01-31T00:00:00Z",
-   "precision": "M",
-   "status": "TBD",
-   "status_name": "To Be Determined",
-   "pad": "Unknown Pad",
-   "location": "Cape Canaveral SFS, FL, USA"
-  },
-  {
-   "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer F",
-   "mission": "SDA Tranche 2 Transport Layer F",
    "net": "2027-01-31T00:00:00Z",
    "precision": "M",
    "status": "TBD",
@@ -103,8 +73,18 @@
    "location": "Kennedy Space Center, FL, USA"
   },
   {
-   "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer G",
-   "mission": "SDA Tranche 2 Transport Layer G",
+   "name": "Falcon 9 Block 5 | SICRAL 3A",
+   "mission": "SICRAL 3A",
+   "net": "2027-02-28T00:00:00Z",
+   "precision": "M",
+   "status": "TBD",
+   "status_name": "To Be Determined",
+   "pad": "Unknown Pad",
+   "location": "Cape Canaveral SFS, FL, USA"
+  },
+  {
+   "name": "Falcon 9 Block 5 | Transporter 19 (Dedicated SSO Rideshare)",
+   "mission": "Transporter 19 (Dedicated SSO Rideshare)",
    "net": "2027-02-28T00:00:00Z",
    "precision": "M",
    "status": "TBD",
@@ -113,10 +93,30 @@
    "location": "Vandenberg SFB, CA, USA"
   },
   {
-   "name": "Falcon 9 Block 5 | SICRAL 3A",
-   "mission": "SICRAL 3A",
+   "name": "Falcon Heavy | Griffin Mission One",
+   "mission": "Griffin Mission One",
    "net": "2027-02-28T00:00:00Z",
    "precision": "M",
+   "status": "TBD",
+   "status_name": "To Be Determined",
+   "pad": "Launch Complex 39A",
+   "location": "Kennedy Space Center, FL, USA"
+  },
+  {
+   "name": "Falcon 9 Block 5 | Crew-14",
+   "mission": "Crew-14",
+   "net": "2027-03-31T00:00:00Z",
+   "precision": "M",
+   "status": "TBD",
+   "status_name": "To Be Determined",
+   "pad": "Space Launch Complex 40",
+   "location": "Cape Canaveral SFS, FL, USA"
+  },
+  {
+   "name": "Falcon 9 Block 5 | 5x Astranis MicroGEO",
+   "mission": "5x Astranis MicroGEO",
+   "net": "2027-03-31T00:00:00Z",
+   "precision": "Q1",
    "status": "TBD",
    "status_name": "To Be Determined",
    "pad": "Unknown Pad",

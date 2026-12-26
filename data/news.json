@@ -1,8 +1,22 @@
 {
- "generated_at": "2026-12-26T15:13:37Z",
- "count": 63,
+ "generated_at": "2026-12-26T19:39:28Z",
+ "count": 59,
  "errors": [],
  "stories": [
+  {
+   "title": "Tesla FSD turns Grok into a professional chauffeur and adds garage orientation",
+   "url": "https://www.teslarati.com/tesla-grok-professional-chauffeur-garage-orientation/",
+   "source": "Teslarati",
+   "published": "2026-12-26T16:56:27Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays",
+   "url": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/",
+   "source": "Spaceflight Now",
+   "published": "2026-12-26T16:07:23Z",
+   "category": "spacex"
+  },
   {
    "title": "How a Fan’s Roadster Game Ended Up in Every Tesla",
    "url": "https://www.notateslaapp.com/news/5262/how-a-fans-roadster-game-ended-up-in-every-tesla",
@@ -305,13 +319,6 @@
    "category": "tesla"
   },
   {
-   "title": "SpaceX completes Starship booster catch on Flight 16 as Ship 43 reaches orbit",
-   "url": "https://www.teslarati.com/spacex-starship-flight-16-booster-catch/",
-   "source": "Teslarati",
-   "published": "2026-12-21T22:11:17Z",
-   "category": "spacex"
-  },
-  {
    "title": "SpaceX launches Starship Flight 16 megarocket, catches giant booster in double landing attempt (video)",
    "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites",
    "source": "Space.com",
@@ -407,41 +414,6 @@
    "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
    "source": "NASASpaceflight",
    "published": "2026-12-20T04:17:49Z",
-   "category": "spacex"
-  },
-  {
-   "title": "Grok Engineer Promises Shorter Replies for Tesla Texting",
-   "url": "https://www.notateslaapp.com/news/5222/grok-engineer-promises-shorter-replies-for-tesla-texting",
-   "source": "Not a Tesla App",
-   "published": "2026-12-19T18:45:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
-   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos",
-   "source": "Space.com",
-   "published": "2026-12-19T17:45:09Z",
-   "category": "spacex"
-  },
-  {
-   "title": "Tesla Engineer Hints FSD V15 for Model S/X Coming Before Christmas",
-   "url": "https://www.notateslaapp.com/news/5221/tesla-engineer-hints-fsd-v15-for-model-sx-coming-before-christmas",
-   "source": "Not a Tesla App",
-   "published": "2026-12-19T16:22:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla Is Replacing SiriusXM Satellite App With Streaming",
-   "url": "https://www.notateslaapp.com/news/5219/tesla-is-replacing-siriusxm-satellite-app-with-streaming",
-   "source": "Not a Tesla App",
-   "published": "2026-12-19T15:49:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "SpaceX Starship Flight 16 live updates: TOWER CATCH! SpaceX celebrates Starship double landing success",
-   "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-   "source": "Space.com",
-   "published": "2026-12-19T15:41:30Z",
    "category": "spacex"
   }
  ]
