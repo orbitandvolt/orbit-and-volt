@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-26T19:39:28Z",
+ "generated_at": "2026-12-26T23:35:34Z",
  "source": "Launch Library 2 (The Space Devs)",
  "launches": [
   {
    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
    "mission": "Starlink Group 15-21",
-   "net": "2026-12-26T21:14:27Z",
+   "net": "2026-12-26T22:28:02Z",
    "precision": "SEC",
-   "status": "Go",
-   "status_name": "Go for Launch",
+   "status": "Success",
+   "status_name": "Launch Successful",
    "pad": "Space Launch Complex 4E",
    "location": "Vandenberg SFB, CA, USA"
   },

@@ -1,8 +1,29 @@
 {
- "generated_at": "2026-12-26T19:39:28Z",
- "count": 59,
+ "generated_at": "2026-12-26T23:35:34Z",
+ "count": 61,
  "errors": [],
  "stories": [
+  {
+   "title": "Tesla Tap to Go first look shows drivers picking a Supercharger stall",
+   "url": "https://www.teslarati.com/tesla-tap-to-go-supercharger-first-look/",
+   "source": "Teslarati",
+   "published": "2026-12-26T22:50:01Z",
+   "category": "tesla"
+  },
+  {
+   "title": "First Look: New Parking Options and Parking Direction in Reality View With FSD V15.2",
+   "url": "https://www.notateslaapp.com/news/5264/first-look-at-new-parking-options-and-parking-direction-in-reality-view-with-fsd-v152-videos",
+   "source": "Not a Tesla App",
+   "published": "2026-12-26T21:32:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Releases FSD V15.2 With Tap-to-Drive and Grok FSD Controls",
+   "url": "https://www.notateslaapp.com/news/5263/tesla-releases-fsd-v152-with-tap-to-drive-and-grok-fsd-controls",
+   "source": "Not a Tesla App",
+   "published": "2026-12-26T19:50:00Z",
+   "category": "tesla"
+  },
   {
    "title": "Tesla FSD turns Grok into a professional chauffeur and adds garage orientation",
    "url": "https://www.teslarati.com/tesla-grok-professional-chauffeur-garage-orientation/",
@@ -302,13 +323,6 @@
    "url": "https://insideevs.com/news/819689/tesla-model-3-freezing-winter-battery-degradation/",
    "source": "InsideEVs",
    "published": "2026-12-22T09:10:01Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Why Tesla’s upcoming 48-stall V4 charging hub in Tampa is off limits to the public",
-   "url": "https://www.teslarati.com/tesla-robotaxi-hub-tampa-permit/",
-   "source": "Teslarati",
-   "published": "2026-12-22T07:45:48Z",
    "category": "tesla"
   },
   {
