@@ -1,8 +1,15 @@
 {
- "generated_at": "2026-12-27T16:55:40Z",
+ "generated_at": "2026-12-27T21:23:51Z",
  "count": 59,
  "errors": [],
  "stories": [
+  {
+   "title": "Tesla Cybercab owner shows the car driving off solo, hinting at Musk’s car sharing pitch",
+   "url": "https://www.teslarati.com/tesla-cybercab-owner-drives-off-alone/",
+   "source": "Teslarati",
+   "published": "2026-12-27T18:39:05Z",
+   "category": "tesla"
+  },
   {
    "title": "Tesla FSD V15.2 Cuts Reality View Lag and Improves Graphics",
    "url": "https://www.notateslaapp.com/news/5266/tesla-fsd-v152-cuts-reality-view-lag-and-improves-graphics",
@@ -275,13 +282,6 @@
    "source": "Not a Tesla App",
    "published": "2026-12-22T20:26:00Z",
    "category": "tesla"
-  },
-  {
-   "title": "SpaceX completes first-ever double catch of Starship and Booster",
-   "url": "https://www.teslarati.com/spacex-completes-first-ever-double-catch-starship-booster-16/",
-   "source": "Teslarati",
-   "published": "2026-12-22T19:47:36Z",
-   "category": "spacex"
   },
   {
    "title": "Tesla Launches Vehicle-to-Load in Europe for Model 3 and Y",
