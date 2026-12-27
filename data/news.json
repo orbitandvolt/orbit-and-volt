@@ -1,8 +1,15 @@
 {
- "generated_at": "2026-12-27T02:50:16Z",
- "count": 62,
+ "generated_at": "2026-12-27T10:04:23Z",
+ "count": 60,
  "errors": [],
  "stories": [
+  {
+   "title": "SpaceX Trump Accounts get a second wave of 2 share transfers, Musk says",
+   "url": "https://www.teslarati.com/spacex-trump-accounts-two-shares-transfer/",
+   "source": "Teslarati",
+   "published": "2026-12-27T08:23:11Z",
+   "category": "spacex"
+  },
   {
    "title": "First Look at Grok FSD Voice Controls in V15.2 [VIDEOS]",
    "url": "https://www.notateslaapp.com/news/5265/first-look-at-grok-fsd-voice-controls-in-v152-videos",
@@ -305,13 +312,6 @@
    "category": "tesla"
   },
   {
-   "title": "Tesla Assisted Driving gets first EU approval following bloc-wide green light",
-   "url": "https://www.teslarati.com/tesla-assisted-driving-gets-first-approval-following-eu-wide-green-light-germany/",
-   "source": "Teslarati",
-   "published": "2026-12-22T16:05:56Z",
-   "category": "tesla"
-  },
-  {
    "title": "Astronauts move SpaceX Crew Dragon capsule at ISS to make room for Boeing's Starliner (video)",
    "url": "https://www.space.com/space-exploration/international-space-station/astronauts-move-spacex-crew-dragon-capsule-at-iss-to-make-room-for-boeings-starliner-video",
    "source": "Space.com",
@@ -421,20 +421,6 @@
    "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
    "source": "Spaceflight Now",
    "published": "2026-12-20T14:24:25Z",
-   "category": "spacex"
-  },
-  {
-   "title": "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)",
-   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch",
-   "source": "Space.com",
-   "published": "2026-12-20T05:00:00Z",
-   "category": "spacex"
-  },
-  {
-   "title": "Starship Flight 16 conducts first double catch mission",
-   "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
-   "source": "NASASpaceflight",
-   "published": "2026-12-20T04:17:49Z",
    "category": "spacex"
   }
  ]
