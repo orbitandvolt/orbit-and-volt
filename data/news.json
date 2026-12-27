@@ -1,8 +1,15 @@
 {
- "generated_at": "2026-12-27T10:04:23Z",
- "count": 60,
+ "generated_at": "2026-12-27T16:55:40Z",
+ "count": 59,
  "errors": [],
  "stories": [
+  {
+   "title": "Tesla FSD V15.2 Cuts Reality View Lag and Improves Graphics",
+   "url": "https://www.notateslaapp.com/news/5266/tesla-fsd-v152-cuts-reality-view-lag-and-improves-graphics",
+   "source": "Not a Tesla App",
+   "published": "2026-12-27T16:00:00Z",
+   "category": "tesla"
+  },
   {
    "title": "SpaceX Trump Accounts get a second wave of 2 share transfers, Musk says",
    "url": "https://www.teslarati.com/spacex-trump-accounts-two-shares-transfer/",
@@ -407,20 +414,6 @@
    "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video",
    "source": "Space.com",
    "published": "2026-12-20T21:29:41Z",
-   "category": "spacex"
-  },
-  {
-   "title": "Tesla App Update Adds Cybercab Support Ahead of Deliveries",
-   "url": "https://www.notateslaapp.com/news/5224/tesla-app-update-adds-cybercab-support-ahead-of-deliveries",
-   "source": "Not a Tesla App",
-   "published": "2026-12-20T16:30:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "SpaceX catches first Version 3 Super Heavy booster on Starship Flight 16",
-   "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
-   "source": "Spaceflight Now",
-   "published": "2026-12-20T14:24:25Z",
    "category": "spacex"
   }
  ]
