@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-28T01:37:45Z",
- "count": 58,
+ "generated_at": "2026-12-28T09:40:34Z",
+ "count": 57,
  "errors": [],
  "stories": [
   {
@@ -400,13 +400,6 @@
    "url": "https://insideevs.com/news/819533/tesla-cybercab-parking-circling-around/",
    "source": "InsideEVs",
    "published": "2026-12-21T10:27:02Z",
-   "category": "tesla"
-  },
-  {
-   "title": "America’s Best And Worst EV Charging Networks Have Changed",
-   "url": "https://insideevs.com/news/819516/consumer-reports-charging-networks-study/",
-   "source": "InsideEVs",
-   "published": "2026-12-21T08:38:48Z",
    "category": "tesla"
   }
  ]
