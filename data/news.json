@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-27T21:23:51Z",
- "count": 59,
+ "generated_at": "2026-12-28T01:37:45Z",
+ "count": 58,
  "errors": [],
  "stories": [
   {
@@ -408,13 +408,6 @@
    "source": "InsideEVs",
    "published": "2026-12-21T08:38:48Z",
    "category": "tesla"
-  },
-  {
-   "title": "Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video)",
-   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video",
-   "source": "Space.com",
-   "published": "2026-12-20T21:29:41Z",
-   "category": "spacex"
   }
  ]
 }
