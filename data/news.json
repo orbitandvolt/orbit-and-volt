@@ -1,8 +1,50 @@
 {
- "generated_at": "2026-12-28T09:40:34Z",
- "count": 57,
+ "generated_at": "2026-12-28T20:45:04Z",
+ "count": 54,
  "errors": [],
  "stories": [
+  {
+   "title": "Tesla FSD Launches in Sweden, Coming Soon to the Middle East",
+   "url": "https://www.notateslaapp.com/news/5267/tesla-fsd-launches-in-sweden-coming-soon-to-the-middle-east",
+   "source": "Not a Tesla App",
+   "published": "2026-12-28T19:57:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "MotorTrend slaps Tesla FSD with addiction warning",
+   "url": "https://www.teslarati.com/motortrend-ed-loh-tesla-fsd-model-y/",
+   "source": "Teslarati",
+   "published": "2026-12-28T18:32:38Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla still doesn’t know how much compute self-driving needs",
+   "url": "https://electrek.co/2026/12/28/tesla-ai4-self-driving-computer-backup-patents/",
+   "source": "Electrek",
+   "published": "2026-12-28T16:51:36Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Cybercab flips a decade-long bear who said the stock was overvalued",
+   "url": "https://www.teslarati.com/tesla-cybercab-flips-decade-long-bear-stock-overvalued/",
+   "source": "Teslarati",
+   "published": "2026-12-28T15:46:53Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Elon Musk’s 2026 scorecard: 7 of 28 Tesla predictions came true",
+   "url": "https://electrek.co/2026/12/28/elon-musk-2026-scorecard-tesla-predictions/",
+   "source": "Electrek",
+   "published": "2026-12-28T15:00:05Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla (TSLA) needs 483,900 Q4 deliveries to match its 2023 record",
+   "url": "https://electrek.co/2026/12/28/tesla-q4-2026-deliveries-483900-record/",
+   "source": "Electrek",
+   "published": "2026-12-28T14:14:48Z",
+   "category": "tesla"
+  },
   {
    "title": "Tesla Cybercab owner shows the car driving off solo, hinting at Musk’s car sharing pitch",
    "url": "https://www.teslarati.com/tesla-cybercab-owner-drives-off-alone/",
@@ -242,24 +284,10 @@
    "category": "tesla"
   },
   {
-   "title": "Tesla Cybercab deliveries are starting: autonomous vehicle makes its way to first customer",
-   "url": "https://www.teslarati.com/tesla-cybercab-deliveries-starting-autonomous-vehicle-makes-its-way-first-customer/",
-   "source": "Teslarati",
-   "published": "2026-12-23T04:28:05Z",
-   "category": "tesla"
-  },
-  {
    "title": "US clean energy investment plans blew past 2025’s total in just 9 months",
    "url": "https://electrek.co/2026/12/22/us-clean-energy-investment-plans-blew-past-2025s-total-in-just-9-months/",
    "source": "Electrek",
    "published": "2026-12-23T00:33:46Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla FSD held back in South Korea so Hyundai can catch up, Gov. official suggests",
-   "url": "https://www.teslarati.com/south-korea-tesla-fsd-china-hyundai/",
-   "source": "Teslarati",
-   "published": "2026-12-23T00:09:18Z",
    "category": "tesla"
   },
   {
@@ -352,55 +380,6 @@
    "source": "Space.com",
    "published": "2026-12-21T21:48:39Z",
    "category": "spacex"
-  },
-  {
-   "title": "SpaceX and Elon Musk Donate Shares to 9.2 Million U.S. Kids",
-   "url": "https://www.notateslaapp.com/news/5228/spacex-and-elon-musk-donate-shares-to-92-million-us-kids",
-   "source": "Not a Tesla App",
-   "published": "2026-12-21T19:34:00Z",
-   "category": "spacex"
-  },
-  {
-   "title": "Tesla Expected to Deliver First Cybercab in Next 48 Hours",
-   "url": "https://www.notateslaapp.com/news/5227/tesla-expected-to-deliver-first-cybercab-in-next-48-hours",
-   "source": "Not a Tesla App",
-   "published": "2026-12-21T19:12:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "America's EV Revolution Is Happening Inside Its Factories",
-   "url": "https://insideevs.com/features/818618/us-ev-supply-chain-gets-stronger/",
-   "source": "InsideEVs",
-   "published": "2026-12-21T18:39:20Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla Launches FSD in Switzerland Ahead of EU-Wide Rollout",
-   "url": "https://www.notateslaapp.com/news/5226/tesla-launches-fsd-in-switzerland-ahead-of-eu-wide-rollout",
-   "source": "Not a Tesla App",
-   "published": "2026-12-21T17:17:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla’s Cybercab deal is so bad, even a Tesla club president hesitated",
-   "url": "https://electrek.co/2026/12/21/tesla-first-cybercab-buyer-commercial-use-ban/",
-   "source": "Electrek",
-   "published": "2026-12-21T15:10:38Z",
-   "category": "tesla"
-  },
-  {
-   "title": "First Look at Tesla’s New Rear and Side Camera View [VIDEO]",
-   "url": "https://www.notateslaapp.com/news/5225/first-look-at-teslas-new-rear-and-side-camera-view-video",
-   "source": "Not a Tesla App",
-   "published": "2026-12-21T14:30:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla’s Cybercab Has A Clever Parking Trick With An Obvious Downside",
-   "url": "https://insideevs.com/news/819533/tesla-cybercab-parking-circling-around/",
-   "source": "InsideEVs",
-   "published": "2026-12-21T10:27:02Z",
-   "category": "tesla"
   }
  ]
 }
