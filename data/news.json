@@ -1,8 +1,36 @@
 {
- "generated_at": "2026-12-28T20:45:04Z",
- "count": 54,
+ "generated_at": "2026-12-29T03:36:56Z",
+ "count": 55,
  "errors": [],
  "stories": [
+  {
+   "title": "What the Round Rock Cybercab police report reveals about the barrier crash",
+   "url": "https://www.teslarati.com/round-rock-cybercab-police-report-barrier-crash/",
+   "source": "Teslarati",
+   "published": "2026-12-29T01:50:03Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Engineer: Better FSD Parking Orientation & Other Improvements Are Coming",
+   "url": "https://www.notateslaapp.com/news/5270/tesla-engineer-better-fsd-parking-orientation-other-improvements-are-coming",
+   "source": "Not a Tesla App",
+   "published": "2026-12-28T22:50:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla FSD V15.2 Uses Cabin Camera to Detect Seat Occupancy",
+   "url": "https://www.notateslaapp.com/news/5269/tesla-fsd-v152-uses-cabin-camera-to-detect-seat-occupancy",
+   "source": "Not a Tesla App",
+   "published": "2026-12-28T22:16:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Cybercab to Get Grab Bars for Easier Entry and Exit",
+   "url": "https://www.notateslaapp.com/news/5268/tesla-cybercab-to-get-grab-bars-for-easier-entry-and-exit",
+   "source": "Not a Tesla App",
+   "published": "2026-12-28T21:29:00Z",
+   "category": "tesla"
+  },
   {
    "title": "Tesla FSD Launches in Sweden, Coming Soon to the Middle East",
    "url": "https://www.notateslaapp.com/news/5267/tesla-fsd-launches-in-sweden-coming-soon-to-the-middle-east",
@@ -242,13 +270,6 @@
    "category": "tesla"
   },
   {
-   "title": "Tesla Cybercab drives itself to owner’s house, completing first delivery autonomously",
-   "url": "https://www.teslarati.com/tesla-cybercab-drives-itself-owners-house-completing-first-delivery-autonomously/",
-   "source": "Teslarati",
-   "published": "2026-12-23T17:41:19Z",
-   "category": "tesla"
-  },
-  {
    "title": "Tesla Redesigns Model S/X UI: Adds Full-Screen Reality View & Parked Visuals, Updates Instrument Cluster",
    "url": "https://www.notateslaapp.com/news/5244/tesla-redesigns-model-sx-ui-adds-full-screen-reality-view-parked-visuals-updates-instrument-cluster",
    "source": "Not a Tesla App",
@@ -366,20 +387,6 @@
    "source": "InsideEVs",
    "published": "2026-12-22T09:10:01Z",
    "category": "tesla"
-  },
-  {
-   "title": "Tesla sued over doctor’s death in ‘Autopilot’ crash with crossing semi",
-   "url": "https://electrek.co/2026/12/21/tesla-autopilot-lawsuit-crossing-semi-truck-death/",
-   "source": "Electrek",
-   "published": "2026-12-21T23:02:44Z",
-   "category": "tesla"
-  },
-  {
-   "title": "SpaceX launches Starship Flight 16 megarocket, catches giant booster in double landing attempt (video)",
-   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites",
-   "source": "Space.com",
-   "published": "2026-12-21T21:48:39Z",
-   "category": "spacex"
   }
  ]
 }
