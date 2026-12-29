@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-29T11:39:28Z",
+ "generated_at": "2026-12-29T19:52:28Z",
  "source": "Launch Library 2 (The Space Devs)",
  "launches": [
   {
    "name": "Falcon 9 Block 5 | USSF-494",
    "mission": "USSF-494",
-   "net": "2026-12-30T01:20:00Z",
-   "precision": "MIN",
+   "net": "2026-12-30T01:28:11Z",
+   "precision": "SEC",
    "status": "Go",
    "status_name": "Go for Launch",
    "pad": "Space Launch Complex 4E",

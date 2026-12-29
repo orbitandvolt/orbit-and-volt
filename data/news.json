@@ -1,8 +1,71 @@
 {
- "generated_at": "2026-12-29T11:39:28Z",
- "count": 53,
+ "generated_at": "2026-12-29T19:52:28Z",
+ "count": 55,
  "errors": [],
  "stories": [
+  {
+   "title": "Tesla FSD V15.2.1 Coming Before New Year With Speed & Parking Improvements",
+   "url": "https://www.notateslaapp.com/news/5271/tesla-fsd-v1521-coming-before-new-year-with-speed-parking-improvements",
+   "source": "Not a Tesla App",
+   "published": "2026-12-29T19:06:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "The Investigation Into Tesla's Door Handles Now Covers Nearly Every Tesla Sold In America",
+   "url": "https://insideevs.com/news/820354/tesla-door-handle-probe-expanded/",
+   "source": "InsideEVs",
+   "published": "2026-12-29T18:41:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force",
+   "url": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/",
+   "source": "Spaceflight Now",
+   "published": "2026-12-29T17:56:06Z",
+   "category": "spacex"
+  },
+  {
+   "title": "The Tesla Cybercab Won Me Over. But It Still Makes Me Uneasy",
+   "url": "https://insideevs.com/news/819953/tesla-cybercabs-take-over-austin/",
+   "source": "InsideEVs",
+   "published": "2026-12-29T17:09:06Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027",
+   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122926/",
+   "source": "NASASpaceflight",
+   "published": "2026-12-29T17:03:20Z",
+   "category": "spacex"
+  },
+  {
+   "title": "Tesla is already improving its Tap to Park feature among other complaints",
+   "url": "https://www.teslarati.com/tesla-improving-tap-to-park-feature-among-other-complaints/",
+   "source": "Teslarati",
+   "published": "2026-12-29T16:16:25Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla bans Cybercab resale without its OK, but can buy it back anytime",
+   "url": "https://electrek.co/2026/12/29/tesla-cybercab-order-agreement-resale-ban-buyback/",
+   "source": "Electrek",
+   "published": "2026-12-29T15:00:15Z",
+   "category": "tesla"
+  },
+  {
+   "title": "NHTSA expands Tesla door handle probe to 3.7M cars, nearly every Tesla",
+   "url": "https://electrek.co/2026/12/29/nhtsa-tesla-door-handle-probe-3-7-million-cars/",
+   "source": "Electrek",
+   "published": "2026-12-29T14:14:55Z",
+   "category": "tesla"
+  },
+  {
+   "title": "What has SpaceX become? How Elon Musk's company changed in a transformative 2026",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/what-has-spacex-become-how-elon-musks-company-changed-in-a-transformative-2026",
+   "source": "Space.com",
+   "published": "2026-12-29T13:00:00Z",
+   "category": "spacex"
+  },
   {
    "title": "What the Round Rock Cybercab police report reveals about the barrier crash",
    "url": "https://www.teslarati.com/round-rock-cybercab-police-report-barrier-crash/",
@@ -221,13 +284,6 @@
    "category": "tesla"
   },
   {
-   "title": "Tesla Cybercab army spotted in downtown Dallas right after a massive Texas registration surge",
-   "url": "https://www.teslarati.com/tesla-cybercab-downtown-dallas-staging-lot/",
-   "source": "Teslarati",
-   "published": "2026-12-24T07:40:05Z",
-   "category": "tesla"
-  },
-  {
    "title": "Tesla Engineer: New Model S/X UI Will Speed Up New Features",
    "url": "https://www.notateslaapp.com/news/5248/tesla-engineer-new-model-sx-ui-will-speed-up-new-features",
    "source": "Not a Tesla App",
@@ -331,48 +387,6 @@
    "source": "Not a Tesla App",
    "published": "2026-12-22T20:26:00Z",
    "category": "tesla"
-  },
-  {
-   "title": "Tesla Launches Vehicle-to-Load in Europe for Model 3 and Y",
-   "url": "https://www.notateslaapp.com/news/5241/tesla-launches-vehicle-to-load-in-europe-for-model-3-and-y",
-   "source": "Not a Tesla App",
-   "published": "2026-12-22T19:11:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla Model S/X Rumored to Get Reality View on Center Screen With FSD V15",
-   "url": "https://www.notateslaapp.com/news/5240/tesla-model-sx-rumored-to-get-fsd-v15-with-reality-view-on-center-screen",
-   "source": "Not a Tesla App",
-   "published": "2026-12-22T18:32:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "2026 in EVs: the year the US gave up while the world went electric",
-   "url": "https://electrek.co/2026/12/22/2026-ev-year-us-gave-up/",
-   "source": "Electrek",
-   "published": "2026-12-22T16:35:41Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla App Update 4.64 Adds Zoom Support for Visualizations, Improves Swipe Gestures and Adds Cybercab Support",
-   "url": "https://www.notateslaapp.com/tesla-app-updates/version/4.64.0/release-notes",
-   "source": "Not a Tesla App",
-   "published": "2026-12-22T16:33:03Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla FSD Launches in Germany Ahead of EU-Wide Rollout",
-   "url": "https://www.notateslaapp.com/news/5237/tesla-fsd-launches-in-germany-ahead-of-eu-wide-rollout",
-   "source": "Not a Tesla App",
-   "published": "2026-12-22T16:25:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Astronauts move SpaceX Crew Dragon capsule at ISS to make room for Boeing's Starliner (video)",
-   "url": "https://www.space.com/space-exploration/international-space-station/astronauts-move-spacex-crew-dragon-capsule-at-iss-to-make-room-for-boeings-starliner-video",
-   "source": "Space.com",
-   "published": "2026-12-22T14:00:00Z",
-   "category": "spacex"
   }
  ]
 }
