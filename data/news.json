@@ -1,14 +1,37 @@
 {
- "generated_at": "2026-12-30T08:33:33Z",
+ "generated_at": "2026-12-30T16:29:15Z",
  "count": 53,
- "errors": [],
+ "errors": [
+  "NASASpaceflight: HTTP Error 403: Forbidden"
+ ],
  "stories": [
   {
-   "title": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
-   "url": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/",
-   "source": "NASASpaceflight",
-   "published": "2026-12-29T22:41:56Z",
-   "category": "spacex"
+   "title": "Tesla lost access to Claude after SpaceX used it to train Grok: report",
+   "url": "https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/",
+   "source": "Electrek",
+   "published": "2026-12-30T16:08:42Z",
+   "category": "both"
+  },
+  {
+   "title": "China revives EV subsidies of nearly $2,000 and cuts off gas cars",
+   "url": "https://electrek.co/2026/12/30/china-ev-subsidies-2027-gas-cars-cut-off/",
+   "source": "Electrek",
+   "published": "2026-12-30T15:50:49Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Cybercab won’t drive on highways or below 28°F, MKBHD says",
+   "url": "https://electrek.co/2026/12/30/tesla-cybercab-mkbhd-no-highways-28-degrees/",
+   "source": "Electrek",
+   "published": "2026-12-30T15:18:28Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla FSD is getting a home charger destination option",
+   "url": "https://www.teslarati.com/tesla-fsd-home-charger-option/",
+   "source": "Teslarati",
+   "published": "2026-12-30T09:13:52Z",
+   "category": "tesla"
   },
   {
    "title": "SpaceX Plans Lunarlink, a Starlink-Like Network for the Moon",
@@ -58,13 +81,6 @@
    "source": "InsideEVs",
    "published": "2026-12-29T17:09:06Z",
    "category": "tesla"
-  },
-  {
-   "title": "Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027",
-   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122926/",
-   "source": "NASASpaceflight",
-   "published": "2026-12-29T17:03:20Z",
-   "category": "spacex"
   },
   {
    "title": "Tesla is already improving its Tap to Park feature among other complaints",
@@ -284,13 +300,6 @@
    "category": "tesla"
   },
   {
-   "title": "Tesla Full Self-Driving v15.2 receives Manual Parking Spot and Orientation selection",
-   "url": "https://www.teslarati.com/tesla-full-self-driving-v15-2-manual-spot-selection-parking-orientation/",
-   "source": "Teslarati",
-   "published": "2026-12-24T20:41:08Z",
-   "category": "tesla"
-  },
-  {
    "title": "Tesla FSD V15.2 Adds Tap-to-Park in Reality View, Lets You Choose to Back In or Pull In",
    "url": "https://www.notateslaapp.com/news/5251/tesla-fsd-v152-adds-tap-to-park-in-reality-view-lets-you-choose-to-back-in-or-pull-in",
    "source": "Not a Tesla App",
@@ -366,13 +375,6 @@
    "source": "InsideEVs",
    "published": "2026-12-23T17:21:56Z",
    "category": "tesla"
-  },
-  {
-   "title": "What's next for Starship? SpaceX's giant rocket is headed to the historic Space Coast in Florida for next launch",
-   "url": "https://www.space.com/space-exploration/launches-spacecraft/whats-next-for-starship-spacex-rocket-is-headed-to-the-historic-space-coast",
-   "source": "Space.com",
-   "published": "2026-12-23T11:00:00Z",
-   "category": "spacex"
   }
  ]
 }
