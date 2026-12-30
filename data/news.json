@@ -1,10 +1,50 @@
 {
- "generated_at": "2026-12-30T16:29:15Z",
- "count": 53,
- "errors": [
-  "NASASpaceflight: HTTP Error 403: Forbidden"
- ],
+ "generated_at": "2026-12-30T22:25:28Z",
+ "count": 56,
+ "errors": [],
  "stories": [
+  {
+   "title": "Tesla's Giga Shanghai Builds 1M Cars in a Year for the First Time",
+   "url": "https://www.notateslaapp.com/news/5278/teslas-giga-shanghai-builds-1m-cars-in-a-year-for-the-first-time",
+   "source": "Not a Tesla App",
+   "published": "2026-12-30T22:14:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla FSD V15.2.1 to Add Home Charger Parking Option That Will Back Your Vehicle In",
+   "url": "https://www.notateslaapp.com/news/5277/tesla-fsd-v1521-will-include-a-new-home-charger-option-that-will-back-your-vehicle-in",
+   "source": "Not a Tesla App",
+   "published": "2026-12-30T21:23:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Robotaxi to Become First to Allow Pets on Autonomous Rides",
+   "url": "https://www.notateslaapp.com/news/5276/tesla-robotaxi-to-become-first-to-allow-pets-on-autonomous-rides",
+   "source": "Not a Tesla App",
+   "published": "2026-12-30T20:48:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla FSD Approved in 3 New Countries in Asia & Middle East",
+   "url": "https://www.notateslaapp.com/news/5275/tesla-fsd-approved-in-3-new-countries-in-asia-middle-east",
+   "source": "Not a Tesla App",
+   "published": "2026-12-30T19:44:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Cybercab will open up to pets, not just service animals, Musk says",
+   "url": "https://www.teslarati.com/tesla-cybercab-pets-rules-musk/",
+   "source": "Teslarati",
+   "published": "2026-12-30T17:23:53Z",
+   "category": "tesla"
+  },
+  {
+   "title": "The Top Five EV Battery Trends That Defined 2026",
+   "url": "https://insideevs.com/news/820363/top-ev-battery-trends-2026/",
+   "source": "InsideEVs",
+   "published": "2026-12-30T16:47:34Z",
+   "category": "tesla"
+  },
   {
    "title": "Tesla lost access to Claude after SpaceX used it to train Grok: report",
    "url": "https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/",
@@ -32,6 +72,20 @@
    "source": "Teslarati",
    "published": "2026-12-30T09:13:52Z",
    "category": "tesla"
+  },
+  {
+   "title": "The Tesla Cybercab Tops Out At 50 MPH, New Owner Claims",
+   "url": "https://insideevs.com/news/820414/tesla-cybercab-top-speed-limited-weather/",
+   "source": "InsideEVs",
+   "published": "2026-12-30T08:41:51Z",
+   "category": "tesla"
+  },
+  {
+   "title": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
+   "url": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/",
+   "source": "NASASpaceflight",
+   "published": "2026-12-29T22:41:56Z",
+   "category": "spacex"
   },
   {
    "title": "SpaceX Plans Lunarlink, a Starlink-Like Network for the Moon",
@@ -81,6 +135,13 @@
    "source": "InsideEVs",
    "published": "2026-12-29T17:09:06Z",
    "category": "tesla"
+  },
+  {
+   "title": "Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027",
+   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122926/",
+   "source": "NASASpaceflight",
+   "published": "2026-12-29T17:03:20Z",
+   "category": "spacex"
   },
   {
    "title": "Tesla is already improving its Tap to Park feature among other complaints",
@@ -251,13 +312,6 @@
    "category": "tesla"
   },
   {
-   "title": "Tesla Cybercab clears a key regulatory hurdle as Japan drops steering wheel requirements",
-   "url": "https://www.teslarati.com/japan-driverless-car-rules-tesla-cybercab/",
-   "source": "Teslarati",
-   "published": "2026-12-26T07:12:59Z",
-   "category": "tesla"
-  },
-  {
    "title": "Tesla FSD V15.2 Release Notes (Update 2026.44.25.15)",
    "url": "https://www.notateslaapp.com/software-updates/version/2026.44.25.15/release-notes",
    "source": "Not a Tesla App",
@@ -339,41 +393,6 @@
    "url": "https://www.notateslaapp.com/news/5247/tesla-fsd-engineer-confirms-tap-to-drive-is-coming-soon",
    "source": "Not a Tesla App",
    "published": "2026-12-23T22:40:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "First Look at Owning a Cybercab in the Tesla App [VIDEO]",
-   "url": "https://www.notateslaapp.com/news/5246/first-look-at-owning-a-cybercab-in-the-tesla-app-video",
-   "source": "Not a Tesla App",
-   "published": "2026-12-23T21:55:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla Makes History With First Personal Cybercab Delivery",
-   "url": "https://www.notateslaapp.com/news/5245/tesla-makes-history-with-first-personal-cybercab-delivery",
-   "source": "Not a Tesla App",
-   "published": "2026-12-23T19:25:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla Cybercab ‘delivers itself’ to first buyer — we’ve seen this stunt",
-   "url": "https://electrek.co/2026/12/23/tesla-first-cybercab-delivery-mkbhd-bet-stunt/",
-   "source": "Electrek",
-   "published": "2026-12-23T18:42:03Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla Redesigns Model S/X UI: Adds Full-Screen Reality View & Parked Visuals, Updates Instrument Cluster",
-   "url": "https://www.notateslaapp.com/news/5244/tesla-redesigns-model-sx-ui-adds-full-screen-reality-view-parked-visuals-updates-instrument-cluster",
-   "source": "Not a Tesla App",
-   "published": "2026-12-23T17:41:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla Just Sold Someone A Car With No Steering Wheel",
-   "url": "https://insideevs.com/news/819963/tesla-delivers-its-first-cybercab/",
-   "source": "InsideEVs",
-   "published": "2026-12-23T17:21:56Z",
    "category": "tesla"
   }
  ]
