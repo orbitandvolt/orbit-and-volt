@@ -1,8 +1,36 @@
 {
- "generated_at": "2026-12-29T19:52:28Z",
+ "generated_at": "2026-12-30T01:17:28Z",
  "count": 55,
  "errors": [],
  "stories": [
+  {
+   "title": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
+   "url": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/",
+   "source": "NASASpaceflight",
+   "published": "2026-12-29T22:41:56Z",
+   "category": "spacex"
+  },
+  {
+   "title": "SpaceX Plans Lunarlink, a Starlink-Like Network for the Moon",
+   "url": "https://www.notateslaapp.com/news/5274/spacex-plans-lunarlink-a-starlink-like-network-for-the-moon",
+   "source": "Not a Tesla App",
+   "published": "2026-12-29T22:35:00Z",
+   "category": "spacex"
+  },
+  {
+   "title": "Marques Brownlee (MKBHD) Shares Details of His New Tesla Cybercab [VIDEO]",
+   "url": "https://www.notateslaapp.com/news/5273/musk-says-mkbhd-has-his-tesla-cybercab-time-to-shave",
+   "source": "Not a Tesla App",
+   "published": "2026-12-29T20:35:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "NHTSA's Door Handle Probe Now Covers Nearly Every Tesla",
+   "url": "https://www.notateslaapp.com/news/5272/nhtsas-door-handle-probe-now-covers-nearly-every-tesla",
+   "source": "Not a Tesla App",
+   "published": "2026-12-29T20:15:00Z",
+   "category": "tesla"
+  },
   {
    "title": "Tesla FSD V15.2.1 Coming Before New Year With Speed & Parking Improvements",
    "url": "https://www.notateslaapp.com/news/5271/tesla-fsd-v1521-coming-before-new-year-with-speed-parking-improvements",
@@ -18,7 +46,7 @@
    "category": "tesla"
   },
   {
-   "title": "Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force",
+   "title": "Poor weather scrubs SpaceX Falcon 9 launch of data satellites for U.S. Space Force",
    "url": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/",
    "source": "Spaceflight Now",
    "published": "2026-12-29T17:56:06Z",
@@ -358,34 +386,6 @@
    "url": "https://www.notateslaapp.com/software-updates/version/2026.44.25.12/release-notes",
    "source": "Not a Tesla App",
    "published": "2026-12-23T07:30:06Z",
-   "category": "tesla"
-  },
-  {
-   "title": "US clean energy investment plans blew past 2025’s total in just 9 months",
-   "url": "https://electrek.co/2026/12/22/us-clean-energy-investment-plans-blew-past-2025s-total-in-just-9-months/",
-   "source": "Electrek",
-   "published": "2026-12-23T00:33:46Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher",
-   "url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
-   "source": "Spaceflight Now",
-   "published": "2026-12-22T23:26:38Z",
-   "category": "spacex"
-  },
-  {
-   "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
-   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
-   "source": "NASASpaceflight",
-   "published": "2026-12-22T22:59:33Z",
-   "category": "spacex"
-  },
-  {
-   "title": "Tesla Launches Robotaxi Referrals: Here’s What You Get",
-   "url": "https://www.notateslaapp.com/news/5242/tesla-launches-robotaxi-referrals-heres-what-you-get",
-   "source": "Not a Tesla App",
-   "published": "2026-12-22T20:26:00Z",
    "category": "tesla"
   }
  ]
