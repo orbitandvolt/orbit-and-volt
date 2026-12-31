@@ -1,8 +1,29 @@
 {
- "generated_at": "2026-12-31T10:36:45Z",
- "count": 56,
+ "generated_at": "2026-12-31T18:10:38Z",
+ "count": 59,
  "errors": [],
  "stories": [
+  {
+   "title": "Tesla flexes Optimus Gen 3 autonomy with soccer demo as Fremont robot line ramps",
+   "url": "https://www.teslarati.com/tesla-optimus-gen-3-autonomous/",
+   "source": "Teslarati",
+   "published": "2026-12-31T16:52:33Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Is Now Building Over A Million Cars Per Year In China",
+   "url": "https://insideevs.com/news/820541/tesla-china-one-million-cars/",
+   "source": "InsideEVs",
+   "published": "2026-12-31T15:46:38Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla Q4 2026 Deliveries: What to Expect on Jan. 2",
+   "url": "https://www.notateslaapp.com/news/5280/tesla-q4-2026-deliveries-what-to-expect-on-jan-2",
+   "source": "Not a Tesla App",
+   "published": "2026-12-31T14:00:00Z",
+   "category": "tesla"
+  },
   {
    "title": "Tesla Is Now Selling A Track-Optimized Wheel Option For The Refreshed Model 3 Performance",
    "url": "https://insideevs.com/news/820548/tesla-model-3-highland-track-wheel-pack/",
@@ -15,6 +36,13 @@
    "url": "https://www.teslarati.com/tesla-consumer-reports-owner-satisfaction/",
    "source": "Teslarati",
    "published": "2026-12-31T00:56:58Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Tesla FSD v15.2.1 Release Notes (Update 2026.44.25.16)",
+   "url": "https://www.notateslaapp.com/software-updates/version/2026.44.25.16/release-notes",
+   "source": "Not a Tesla App",
+   "published": "2026-12-30T23:59:07Z",
    "category": "tesla"
   },
   {
@@ -295,13 +323,6 @@
    "url": "https://www.notateslaapp.com/news/5265/first-look-at-grok-fsd-voice-controls-in-v152-videos",
    "source": "Not a Tesla App",
    "published": "2026-12-26T23:47:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla Tap to Go first look shows drivers picking a Supercharger stall",
-   "url": "https://www.teslarati.com/tesla-tap-to-go-supercharger-first-look/",
-   "source": "Teslarati",
-   "published": "2026-12-26T22:50:01Z",
    "category": "tesla"
   },
   {
