@@ -1,10 +1,24 @@
 {
- "generated_at": "2027-01-01T22:10:51Z",
- "count": 55,
+ "generated_at": "2027-01-02T02:53:41Z",
+ "count": 56,
  "errors": [
   "NASASpaceflight: HTTP Error 403: Forbidden"
  ],
  "stories": [
+  {
+   "title": "Texas Cybercab Crash Report: Police Cite Unsafe Lane Change",
+   "url": "https://www.notateslaapp.com/news/5287/texas-cybercab-crash-report-police-cite-unsafe-lane-change",
+   "source": "Not a Tesla App",
+   "published": "2027-01-01T23:52:00Z",
+   "category": "tesla"
+  },
+  {
+   "title": "What’s New in FSD V15.2.1: Faster Parking, Speed Improvements & More",
+   "url": "https://www.notateslaapp.com/news/5286/whats-new-in-fsd-v1521-faster-parking-speed-improvements-more",
+   "source": "Not a Tesla App",
+   "published": "2027-01-01T23:15:00Z",
+   "category": "tesla"
+  },
   {
    "title": "Tesla Patents Hybrid Wireless Charging System",
    "url": "https://www.notateslaapp.com/news/5285/tesla-patents-hybrid-wireless-charging-system",
@@ -381,13 +395,6 @@
    "url": "https://www.notateslaapp.com/news/5262/how-a-fans-roadster-game-ended-up-in-every-tesla",
    "source": "Not a Tesla App",
    "published": "2026-12-26T15:00:00Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla FSD V15.2 Release Notes (Update 2026.44.25.15)",
-   "url": "https://www.notateslaapp.com/software-updates/version/2026.44.25.15/release-notes",
-   "source": "Not a Tesla App",
-   "published": "2026-12-26T01:50:29Z",
    "category": "tesla"
   }
  ]
