@@ -1,10 +1,22 @@
 {
- "generated_at": "2027-01-02T02:53:41Z",
- "count": 56,
- "errors": [
-  "NASASpaceflight: HTTP Error 403: Forbidden"
- ],
+ "generated_at": "2027-01-02T10:11:02Z",
+ "count": 60,
+ "errors": [],
  "stories": [
+  {
+   "title": "Norway Registered Over 40,000 New Cars Last Month. Only 331 Weren't EVs",
+   "url": "https://insideevs.com/news/820615/norway-december-ev-sales-record/",
+   "source": "InsideEVs",
+   "published": "2027-01-02T09:56:12Z",
+   "category": "tesla"
+  },
+  {
+   "title": "Watch Tesla FSD v15.2.1 handle LA downpours in nearly zero visibility",
+   "url": "https://www.teslarati.com/tesla-fsd-v15-2-1-heavy-rain/",
+   "source": "Teslarati",
+   "published": "2027-01-02T07:41:54Z",
+   "category": "tesla"
+  },
   {
    "title": "Texas Cybercab Crash Report: Police Cite Unsafe Lane Change",
    "url": "https://www.notateslaapp.com/news/5287/texas-cybercab-crash-report-police-cite-unsafe-lane-change",
@@ -53,6 +65,13 @@
    "source": "Not a Tesla App",
    "published": "2026-12-31T22:47:00Z",
    "category": "tesla"
+  },
+  {
+   "title": "Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December",
+   "url": "https://www.nasaspaceflight.com/2026/12/iss-roundup-123126/",
+   "source": "NASASpaceflight",
+   "published": "2026-12-31T22:26:38Z",
+   "category": "spacex"
   },
   {
    "title": "Tesla Unveils Optimus 3 Playing Soccer on Its Own [VIDEO]",
@@ -209,6 +228,13 @@
    "category": "tesla"
   },
   {
+   "title": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
+   "url": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/",
+   "source": "NASASpaceflight",
+   "published": "2026-12-29T22:41:56Z",
+   "category": "spacex"
+  },
+  {
    "title": "SpaceX Plans Lunarlink, a Starlink-Like Network for the Moon",
    "url": "https://www.notateslaapp.com/news/5274/spacex-plans-lunarlink-a-starlink-like-network-for-the-moon",
    "source": "Not a Tesla App",
@@ -256,6 +282,13 @@
    "source": "InsideEVs",
    "published": "2026-12-29T17:09:06Z",
    "category": "tesla"
+  },
+  {
+   "title": "Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027",
+   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122926/",
+   "source": "NASASpaceflight",
+   "published": "2026-12-29T17:03:20Z",
+   "category": "spacex"
   },
   {
    "title": "Tesla is already improving its Tap to Park feature among other complaints",
@@ -332,13 +365,6 @@
    "url": "https://electrek.co/2026/12/28/tesla-ai4-self-driving-computer-backup-patents/",
    "source": "Electrek",
    "published": "2026-12-28T16:51:36Z",
-   "category": "tesla"
-  },
-  {
-   "title": "Tesla Cybercab flips a decade-long bear who said the stock was overvalued",
-   "url": "https://www.teslarati.com/tesla-cybercab-flips-decade-long-bear-stock-overvalued/",
-   "source": "Teslarati",
-   "published": "2026-12-28T15:46:53Z",
    "category": "tesla"
   },
   {
